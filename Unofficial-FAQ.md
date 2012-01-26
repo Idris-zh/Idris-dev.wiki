@@ -39,8 +39,14 @@ For example, `isCons l = True` in the following,
     head : (l : List a) -> (isCons l = True) -> a
     head (x::xs) p = x
 
-
 * (2012-01-26) Maybe in the future we can have a trivial tactic that fills in such things.
+
+* (later 2012-01-26) The future is here.
+
+The following should work:
+
+    head : (xs : List a) -> {auto p : isCons xs = True} -> a
+    head (x :: xs) = x
 
 **Why are there both Haskell-style and GADT/Agda-style `data` declarations? Doesn't the latter subsume the former?**
 
