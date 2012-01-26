@@ -21,9 +21,9 @@ For example,
     data Void : Set where {
     }
 
-**Where is Agda's () pattern and what is `impossible`?**
-
 * (2012-01-26) There is an empty type, `_|_`, and an eliminator `FalseElim`.
+
+**Where is Agda's () pattern and what is `impossible`?**
 
 * (2012-01-26) `impossible` can be used to make sure that a clause does not get type checked
 
