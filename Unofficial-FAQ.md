@@ -6,7 +6,18 @@ Based on conversations from the #idris IRC channel.
 
 **Where are records?**
 
-* (2012-01-26) not yet implemented
+* (2012-01-27) The 'record' keyword is just like the 'data' keyword except that you can only have one constructor, and you need to annotate the binders with names to get projection functions.
+
+Fpr example,
+
+    record Foo : Nat -> Set where
+         MkFoo : (name : String) ->
+                 (things : Vect a n) ->
+                 Foo n
+
+Now it is possible to instantiate a `Foo` record with `MkFoo someString someVect` and project the contents with `name` and `thing`.
+
+* (2012-01-27) Record updating syntax is not yet implemented.
 
 **Empty data declarations don't work?**
 
