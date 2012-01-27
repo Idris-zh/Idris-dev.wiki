@@ -8,7 +8,7 @@ Based on conversations from the #idris IRC channel.
 
 * (2012-01-27) The 'record' keyword is just like the 'data' keyword except that you can only have one constructor, and you need to annotate the binders with names to get projection functions.
 
-Fpr example,
+For example,
 
     record Foo : Nat -> Set where
          MkFoo : (name : String) ->
