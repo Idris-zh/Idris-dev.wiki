@@ -17,7 +17,7 @@ For example,
 
 Now it is possible to instantiate a `Foo` record with `MkFoo someString someVect` and project the contents with `name` and `thing`.
 
-* (2012-01-27) Records can be updated with the syntax record { field = val } x. 
+* (2012-01-27) Records can be updated with the syntax `record { field = val } x`. 
 
 For example,
 
