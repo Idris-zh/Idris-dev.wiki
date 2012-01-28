@@ -17,7 +17,19 @@ For example,
 
 Now it is possible to instantiate a `Foo` record with `MkFoo someString someVect` and project the contents with `name` and `thing`.
 
-* (2012-01-27) Record updating syntax is not yet implemented.
+* (2012-01-27) Records can be updated with the syntax record { field = val } x. For example,
+
+    record Person : Set where
+        MkPerson : (name : String) -> (age : Int) -> Person
+
+    newName : Person -> String -> Person 
+    newName p n = record { name = n } p
+
+Update syntax is first class, so record { name = n } is itself a function. Updates can change the type of fields, provided that they do not change the type of the record or update the values of other fields (except if those fields are implicit).
+
+* Field names live in their own sub-namespace. So in the above example, name and age live in the 'Person' namespace.
+
+    
 
 **Empty data declarations don't work?**
 
