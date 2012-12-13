@@ -4,6 +4,16 @@ Based on conversations from the #idris IRC channel.
 
 * http://idris-lang.org/documentation/faq
 
+**Why isn't Idris lazy?**
+
+Idris is a total language, which means it has the [Church-Rosser](https://en.wikipedia.org/wiki/Church%E2%80%93Rosser_theorem) property, therefore we can reduce expressions however we want, lazily or eagerly, and the result will be the same.
+
+However, in practice, laziness presents problems for reasoning about performance. In particular, laziness can make it hard to reason about the predictability of a program. Laziness can be made efficient as evidenced by Haskell compilers such as GHC. Furthermore, some of the benefits of laziness cannot be realized in total languages.
+
+In Haskell, we can define new operators with "short circuit" behavior (like C's boolean evaluation for if-statements). This allows undefined or non-terminating terms to not be evaluated when the result is not needed. However, in a total language we don't have undefined and non-terminating terms so we need not worry about evaluating them.
+
+To summarize, the choice lazy vs. eager does not make a theoretical difference, we don't need to worry about evaluating an undefined or non-terminating term, and eager evaluation is more predictable.
+
 **Where are records?**
 
 * (2012-01-27) The 'record' keyword is just like the 'data' keyword except that you can only have one constructor, and you need to annotate the binders with names to get projection functions.
@@ -76,4 +86,3 @@ The following should work:
 **Why are there both Haskell-style and GADT/Agda-style `data` declarations? Doesn't the latter subsume the former?**
 
 * Sometimes Haskell-style is less verbose. 
-
