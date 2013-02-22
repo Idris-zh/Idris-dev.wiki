@@ -14,6 +14,16 @@ In Haskell, we can define new operators with "short circuit" behavior (like C's 
 
 To summarize, the choice lazy vs. eager does not make a theoretical difference, we don't need to worry about evaluating an undefined or non-terminating term, and eager evaluation is more predictable.
 
+**Can I have lazy evaluation if I want it?**
+
+In a function declaration, a parameter can be made lazy be prefixing it with | (pipe character).  For example,
+
+    or : Bool -> |Bool -> Bool
+    or : True _     = True
+    or : False True = True
+
+only evaluates its second argument if the first is False.
+
 **Where are records?**
 
 * (2012-01-27) The 'record' keyword is just like the 'data' keyword except that you can only have one constructor, and you need to annotate the binders with names to get projection functions.
