@@ -96,3 +96,11 @@ The following should work:
 **Why are there both Haskell-style and GADT/Agda-style `data` declarations? Doesn't the latter subsume the former?**
 
 * Sometimes Haskell-style is less verbose. 
+
+**Why does my instance declaration give the error "Can't resolve instance"?**
+
+This can be a result of not having fulfilled the prerequisites for the instance. For example, if you try to implement ````Monad```` for your type ````F```` without first implementing Functor and Applicative, you may get the message:
+
+    Can't resolve type class Monad F
+
+on the line that begins your instance declaration. Inspect the type class definition to find out what prerequisites there are.
