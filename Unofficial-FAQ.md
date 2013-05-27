@@ -120,3 +120,11 @@ Users have reported success using Idris with Cygwin by doing the following:
      
 You should add ````%AppData%\cabal\bin```` to your Path environment variables so you can run idris
 from the console. Now you should be able to run Idris from Powershell and Cygwin.
+
+To use versions greater than 0.9.7, also install:
+
+* libffi-devel
+
+* pkg-config
+
+* libffi
