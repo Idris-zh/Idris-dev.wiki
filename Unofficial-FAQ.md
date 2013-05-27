@@ -104,3 +104,19 @@ This can be a result of not having fulfilled the prerequisites for the instance.
     Can't resolve type class Monad F
 
 on the line that begins your instance declaration. Inspect the type class definition to find out what prerequisites there are.
+
+**Does Idris work with Cygwin?**
+
+Users have reported success using Idris with Cygwin by doing the following:
+
+1. Install [Haskell Platform](http://www.haskell.org/platform/)
+
+2. Install [Cygwin](http://cygwin.com/setup.exe) then additionally install the following packages:
+   *  make
+   *  libgmp-devel
+   *  gcc-mingw
+     
+3. At the Cygwin console, run ````cabal install idris````
+     
+You should add ````%AppData%\cabal\bin```` to your Path environment variables so you can run idris
+from the console. Now you should be able to run Idris from Powershell and Cygwin.
