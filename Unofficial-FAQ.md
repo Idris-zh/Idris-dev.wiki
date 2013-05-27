@@ -72,9 +72,9 @@ For example,
 
 * (2012-01-26) `impossible` can be used to make sure that a clause does not get type checked
 
-For example, assuming the above `Void` declaration,
+For example,
 
-    foo : Void -> Unit
+    foo : _|_ -> Unit
     foo impossible
 
 **Can't propositional arguments be made implicit?**
