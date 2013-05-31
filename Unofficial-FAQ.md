@@ -139,3 +139,8 @@ In the commandline install the package then
     cabal install
 
 Then just run make in the folder that you downloaded Idris to.
+
+**Does Idris work on FreeBSD?**
+
+Yes. Well, no. There are some gmake specific operators in the Makefiles, and the -I and -L is not passed along properly. A preliminary patch to make Idris working on FreeBSD (including removing all gmake-specific stuff from the Makefiles) is available at:
+https://itu.dk/~hame/idris-freebsd.diff
