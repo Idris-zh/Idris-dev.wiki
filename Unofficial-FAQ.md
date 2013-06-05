@@ -144,3 +144,7 @@ Then just run make in the folder that you downloaded Idris to.
 
 Yes. Well, no. There are some gmake specific operators in the Makefiles, and the -I and -L is not passed along properly. A preliminary patch to make Idris working on FreeBSD (including removing all gmake-specific stuff from the Makefiles) is available at:
 https://itu.dk/~hame/idris-freebsd.diff
+
+**Can I use C structs directly when binding functions through the FFI?**
+
+Currently there is no support for this. It is technically feasible, but at the moment the focus has been on keeping the FFI simple. Patches implementing this functionality are likely to be accepted.
