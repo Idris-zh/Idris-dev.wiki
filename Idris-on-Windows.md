@@ -22,4 +22,6 @@ If you don't already have Haskell installed, you will of course need [the Haskel
 7. Run `cabal install`
 
 ### Install idris
-In a MSYS shell, run `cabal install idris`.
+In a MSYS shell, run `cabal install idris --ghc-options=-pgml=gcc`.
+
+The GHC option on the end serves to ensure that linking is done using the system MinGW instead of the Haskell platform MinGW, helping ensure that libraries built using the system MinGW are not linked against the wrong version of libgcc, libc, and/or libstdc++.
