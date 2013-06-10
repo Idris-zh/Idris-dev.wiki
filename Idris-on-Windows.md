@@ -15,11 +15,12 @@ If you don't already have Haskell installed, you will of course need [the Haskel
 ### Install libffi and Haskell bindings
 1. Download the latest source tarball of libffi from [the libffi website](http://sourceware.org/libffi/)
 2. Extract into a convenient location (for example C:/src/)
-3. Using the MSYS shell, cd to the extracted directory and run `./configure && make && make install`
-4. In the convenient location (for example C:/src/) run `cabal unpack libffi`. A directory named like `libffi-0.1` will be created.
-5. Delete the line `pkgconfig-depends: libffi` from libffi.cabal using your favorite editor
-6. Launch `<mingw root>/msys/1.0/msys.bat` or reuse the shell from the previous section, and cd into the directory containig libffi.cabal
-7. Run `cabal install`
+3. Launch `<mingw root>/msys/1.0/msys.bat` or reuse the shell from the previous section
+4. cd to the extracted directory and run `./configure && make && make install`
+5. cd back into the convenient location and run `cabal unpack libffi`. A directory named like `libffi-0.1` will be created.
+6. Delete the line `pkgconfig-depends: libffi` from libffi.cabal inside that directory using your favorite editor
+7. cd the MSYS shell into the directory containig libffi.cabal
+8. Run `cabal install`
 
 ### Install idris
 In a MSYS shell, run `cabal install idris --ghc-options=-pgml=gcc`.
