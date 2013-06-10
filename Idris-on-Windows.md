@@ -19,7 +19,7 @@ If you don't already have Haskell installed, you will of course need [the Haskel
 4. cd to the extracted directory and run `./configure && make && make install`
 5. cd back into the convenient location and run `cabal unpack libffi`. A directory named like `libffi-0.1` will be created.
 6. Delete the line `pkgconfig-depends: libffi` from libffi.cabal inside that directory using your favorite editor
-7. cd the MSYS shell into the directory containig libffi.cabal
+7. cd the MSYS shell into the directory containing libffi.cabal
 8. Run `cabal install`
 
 ### Install idris
