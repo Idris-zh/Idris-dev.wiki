@@ -1,0 +1,25 @@
+Idris works well on Windows using mingw. Installation requires several steps but is straightforward.
+
+### Install Haskell Platform
+If you don't already have Haskell installed, you will of course need [the Haskell platform](http://www.haskell.org/platform/windows.html)
+
+### Install MinGW and MSYS
+1. Download [mingw-get-inst](https://sourceforge.net/projects/mingw/files/Installer/mingw-get-inst/)
+2. Launch the installer and, when prompted, select the C compiler, C++ compiler, and MSYS components
+3. Complete installation
+
+### Install libgmp
+1. Launch `<mingw root>/msys/1.0/msys.bat`
+2. Run `mingw-get install mingw32-gmp`
+
+### Install libffi and Haskell bindings
+1. Download the latest source tarball of libffi from [the libffi website](http://sourceware.org/libffi/)
+2. Extract into a convenient location (for example C:/src/)
+3. Using the MSYS shell, cd to the extracted directory and run `./configure && make && make install`
+4. In the convenient location (for example C:/src/) run `cabal unpack libffi`. A directory named like `libffi-0.1` will be created.
+5. Delete the line `pkgconfig-depends: libffi` from libffi.cabal using your favorite editor
+6. Launch `<mingw root>/msys/1.0/msys.bat` or reuse the shell from the previous section, and cd into the directory containig libffi.cabal
+7. Run `cabal install`
+
+### Install idris
+In a MSYS shell, run `cabal install idris`.
