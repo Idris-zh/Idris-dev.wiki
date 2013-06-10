@@ -5,7 +5,7 @@ If you don't already have Haskell installed, you will of course need [the Haskel
 
 ### Install MinGW and MSYS
 1. Download [mingw-get-inst](https://sourceforge.net/projects/mingw/files/Installer/mingw-get-inst/)
-2. Launch the installer and, when prompted, select the C compiler, C++ compiler, and MSYS components
+2. Launch the installer and, when prompted, select the C compiler, C++ compiler, and MinGW Developer ToolKit components
 3. Complete installation
 
 ### Install libgmp
