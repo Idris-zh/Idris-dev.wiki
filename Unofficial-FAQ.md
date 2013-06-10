@@ -107,7 +107,7 @@ on the line that begins your instance declaration. Inspect the type class defini
 
 **Does Idris work with Cygwin?**
 
-Users have reported success using Idris with Cygwin by doing the following:
+Idris works well under MinGW: see [[Idris on Windows]]. Alternatively, users have reported success using Idris with Cygwin by doing the following:
 
 1. Install [Haskell Platform](http://www.haskell.org/platform/)
 
