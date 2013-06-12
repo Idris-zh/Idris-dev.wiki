@@ -22,7 +22,10 @@ If you don't already have Haskell installed, you will of course need [the Haskel
 7. cd the MSYS shell into the directory containing libffi.cabal
 8. Run `cabal install --extra-lib-dirs=/usr/local/lib --extra-include-dirs=/usr/local/include`
 
-### Install idris
+### Install Idris
 In a MSYS shell, run `cabal install idris --ghc-options=-pgml=gcc`.
 
 The GHC option on the end serves to ensure that linking is done using the system MinGW instead of the Haskell platform MinGW, helping ensure that libraries built using the system MinGW are not linked against the wrong version of libgcc, libc, and/or libstdc++.
+
+### Run Idris
+Idris is now installed and can be launched directly from a MSYS shell by entering `idris`. Note that Idris, compiled in this manner, depends on the libffi, libgmp, and pthread DLLs. After completing the above installation procedure, all of these will be available in locations in the MSYS PATH. If you need to run Idris outside of the MSYS path, copy the idris executable and each of the DLLs into a single directory and run it there, or place their locations in the system PATH.
