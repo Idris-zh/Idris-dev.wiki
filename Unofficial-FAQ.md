@@ -148,3 +148,6 @@ https://itu.dk/~hame/idris-freebsd.diff
 **Can I use C structs directly when binding functions through the FFI?**
 
 Currently there is no support for this. It is technically feasible, but at the moment the focus has been on keeping the FFI simple. Patches implementing this functionality will be considered, but there is no guarantee at this time. The best approach would be to contact edwinb and the other idris developers before starting in on the work.
+
+**Why is the module system so basic/limited?**
+> \<edwinb\> Doing modules right is a research problem I have almost no interest in. Not that I'm stopping anyone else.
