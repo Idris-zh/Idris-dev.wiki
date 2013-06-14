@@ -16,7 +16,7 @@ If you don't already have Haskell installed, you will of course need [the Haskel
 1. Download the latest source tarball of libffi from [the libffi website](http://sourceware.org/libffi/)
 2. Extract into a convenient location (for example C:/src/)
 3. Launch `<mingw root>/msys/1.0/msys.bat` or reuse the shell from the previous section
-4. cd to the extracted directory and run `./configure --prefix=/usr && make && make install`
+4. cd to the extracted directory and run `./configure && make && make install`
 5. cd back into the convenient location and run `cabal unpack libffi`. A directory named like `libffi-0.1` will be created.
 6. Delete the line `pkgconfig-depends: libffi` from libffi.cabal inside that directory using your favorite editor
 7. cd the MSYS shell into the directory containing libffi.cabal
