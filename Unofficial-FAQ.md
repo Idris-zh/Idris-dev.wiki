@@ -151,3 +151,21 @@ Currently there is no support for this. It is technically feasible, but at the m
 
 **Why is the module system so basic/limited?**
 > \<edwinb\> Doing modules right is a research problem I have almost no interest in. Not that I'm stopping anyone else.
+
+**My proof works in the file, but not interactively. What gives?**
+
+The following code type checks, but if you comment out the proof and try to do it in the interpreter via ````:p````, it needs an additional ````compute```` before intros or it won't work:
+
+    multOneRight : (left : Nat) -> left * 1 = left
+    multOneRight O        = refl
+    multOneRight (S left) =
+      let inductiveHypothesis = multOneRight left in
+          ?multOneRightStepCase
+
+    multOneRightStepCase = proof {
+      intros;
+      rewrite inductiveHypothesis;
+      trivial;
+    }
+
+This is because the type checker normalises the terms, while the proof shell requires the user to control normalisation by hand. This is to make it easier to use rewriting, which uses a purely syntactic match.
