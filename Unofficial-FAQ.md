@@ -169,3 +169,7 @@ The following code type checks, but if you comment out the proof and try to do i
     }
 
 This is because the type checker normalises the terms, while the proof shell requires the user to control normalisation by hand. This is to make it easier to use rewriting, which uses a purely syntactic match.
+
+**Where is mapM?**
+
+Because Monad inherits from Applicative, some duplicated operations are not present. See ````sequence````.
