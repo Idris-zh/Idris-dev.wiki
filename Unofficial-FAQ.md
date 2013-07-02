@@ -172,4 +172,4 @@ This is because the type checker normalises the terms, while the proof shell req
 
 **Where is mapM?**
 
-Because Monad inherits from Applicative, some duplicated operations are not present. See ````sequence````.
+Because Monad inherits from Applicative, some duplicated operations are not present. See ````traverse```` in ````Prelude.Applicative````.
