@@ -22,6 +22,11 @@ If you don't already have Haskell installed, you will of course need [the Haskel
 7. cd the MSYS shell into the directory containing libffi.cabal
 8. Run `cabal install --extra-lib-dirs=/usr/local/lib --extra-include-dirs=/usr/local/include`
 
+### Install LLVM 3.3
+1. Download [the LLVM 3.3 source](http://llvm.org/releases/3.3/llvm-3.3.src.tar.gz) and extract it.
+2. In the same directory you extracted it to, create a directory named `llvm-build`
+3. Using a MSYS shell, `cd` to `llvm-build` and run `../llvm-3.3.src/configure && make && make install`
+
 ### Install Idris
 In a MSYS shell, run `cabal install idris --ghc-options=-pgml=gcc`.
 
