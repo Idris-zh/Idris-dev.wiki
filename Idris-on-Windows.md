@@ -23,7 +23,8 @@ If you don't already have Haskell installed, you will of course need [the Haskel
 8. Run `cabal install --extra-lib-dirs=/usr/local/lib --extra-include-dirs=/usr/local/include`
 
 ### Install LLVM 3.3
-(Note: The LLVM build process requires Python 2 to be in PATH)
+Note: The LLVM build process requires Python 2 to be in PATH
+
 1. Download [the LLVM 3.3 source](http://llvm.org/releases/3.3/llvm-3.3.src.tar.gz) and extract it.
 2. In the same directory you extracted it to, create a directory named `llvm-build`
 3. Using a MSYS shell, `cd` to `llvm-build` and run `../llvm-3.3.src/configure && make && make install`
