@@ -1,7 +1,7 @@
 Installing Idris on OS X should be straightforward, but requires a few manual steps to satisfy all dependencies. This document assumes that you have the [Homebrew build system](http://brew.sh/) installed. It provides a package manager and simple installation system for packages and libraries that don't come standard with OS X.
 
 ### Install Haskell Platform
-If you don't already have Haskell installed, you will of course need [the Haskell platform](http://www.haskell.org/platform/windows.html)
+If you don't already have Haskell installed, you will of course need [the Haskell platform](http://www.haskell.org/platform/mac.html)
 
 ### Install GMP, libffi and pkg-config
 
