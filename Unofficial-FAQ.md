@@ -174,7 +174,7 @@ This is because the type checker normalises the terms, while the proof shell req
 
 Because Monad inherits from Applicative, some duplicated operations are not present. See ````traverse```` in ````Prelude.Applicative````.
 
-* Building Idris *
+***Building Idris***
 
 **Can Idris be built without the LLVM backend?**
 
