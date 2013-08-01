@@ -35,7 +35,7 @@ Note: The LLVM build process requires Python 2 to be in PATH
 3. Using a MSYS shell, `cd` to `gc-build` and run `../gc-7.2/configure && make && make install` (where 7.2 is the current version number)
 
 ### Install Idris
-1. In a MSYS shell, run `cabal unpack idris`
+1. In a MSYS shell, run `cabal unpack idris`. A directory named `idris-*` where `*` is the current Idris version number (e.g. `0.9.9`) will be created in the current directory.
 2. Open `idris-*/llvm/Makefile` in a text editor and add `-I/usr/local/include` to the end of the line that starts with CFLAGS, with a space between it and the previous option.
 3. `cd` the MSYS shell into `idris-*` and run `cabal install --ghc-options=-pgml=gcc`.
 
