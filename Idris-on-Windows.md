@@ -35,7 +35,9 @@ Note: The LLVM build process requires Python 2 to be in PATH
 3. Using a MSYS shell, `cd` to `gc-build` and run `../gc-7.2/configure && make && make install` (where 7.2 is the current version number)
 
 ### Install Idris
-In a MSYS shell, run `cabal install idris --ghc-options=-pgml=gcc`.
+1. In a MSYS shell, run `cabal unpack idris`
+2. Open `idris-*/llvm/Makefile` in a text editor and add `-I/usr/local/include` to the end of the line that starts with CFLAGS, with a space between it and the previous option.
+3. `cd` the MSYS shell into `idris-*` and run `cabal install --ghc-options=-pgml=gcc`.
 
 The GHC option on the end serves to ensure that linking is done using the system MinGW instead of the Haskell platform MinGW, helping ensure that libraries built using the system MinGW are not linked against the wrong version of libgcc, libc, and/or libstdc++.
 
