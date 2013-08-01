@@ -17,7 +17,8 @@ This should update Homebrew's package lists and pull in any required dependencie
 Idris currently depends on LLVM version 3.3. If you have already installed LLVM with brew, it might fail to update cleanly. In that case, you should remove and install it:
 
 ```
-brew rm llvm && brew install llvm
+brew rm llvm
+brew install llvm
 ``` 
 
 
