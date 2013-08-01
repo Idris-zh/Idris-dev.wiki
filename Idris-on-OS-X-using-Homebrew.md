@@ -3,12 +3,12 @@ Installing Idris on OS X should be straightforward, but requires a few manual st
 ### Install Haskell Platform
 If you don't already have Haskell installed, you will of course need [the Haskell platform](http://www.haskell.org/platform/mac.html)
 
-### Install GMP, libffi, Boehm GC and pkg-config
+### Install dependencies
 
-You can install [Boehm GC](http://www.hpl.hp.com/personal/Hans_Boehm/gc/), and the [GMP](http://gmplib.org/) and [FFI](http://sourceware.org/libffi/) library with the following command:
+You can install [Boehm GC](http://www.hpl.hp.com/personal/Hans_Boehm/gc/), [LLVM](http://llvm.org) and the [GMP](http://gmplib.org/) and [FFI](http://sourceware.org/libffi/) library with the following command:
 
 ```
-brew install pkg-config gmp libffi boehm-gc
+brew install pkg-config gmp libffi boehm-gc llvm
 ```
 
 This should pull in any required dependencies. 
