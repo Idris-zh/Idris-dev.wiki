@@ -5,13 +5,21 @@ If you don't already have Haskell installed, you will of course need [the Haskel
 
 ### Install dependencies
 
-You can install [Boehm GC](http://www.hpl.hp.com/personal/Hans_Boehm/gc/), [LLVM](http://llvm.org) and the [GMP](http://gmplib.org/) and [FFI](http://sourceware.org/libffi/) library with the following command:
+You can install [Boehm GC](http://www.hpl.hp.com/personal/Hans_Boehm/gc/), [LLVM](http://llvm.org) and the [GMP](http://gmplib.org/) and [FFI](http://sourceware.org/libffi/) library with the following commands. Depending on your brew setup, you might have to execute them as `sudo`:
 
 ```
+brew update
 brew install pkg-config gmp libffi boehmgc llvm
 ```
 
-This should pull in any required dependencies. 
+This should update Homebrew's package lists and pull in any required dependencies. 
+
+Idris currently depends on LLVM version 3.3. If you have already installed LLVM with brew, it might fail to update cleanly. In that case, you should remove and install it:
+
+```
+brew rm llvm && brew install llvm
+``` 
+
 
 During the `libffi` installation, you may get a warning similar to the following:
 
