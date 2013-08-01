@@ -8,7 +8,7 @@ If you don't already have Haskell installed, you will of course need [the Haskel
 You can install [Boehm GC](http://www.hpl.hp.com/personal/Hans_Boehm/gc/), [LLVM](http://llvm.org) and the [GMP](http://gmplib.org/) and [FFI](http://sourceware.org/libffi/) library with the following command:
 
 ```
-brew install pkg-config gmp libffi boehm-gc llvm
+brew install pkg-config gmp libffi boehmgc llvm
 ```
 
 This should pull in any required dependencies. 
