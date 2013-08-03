@@ -25,6 +25,6 @@ sudo apt-get install libgc-dev
 Then I believe a fresh raring install (assuming you've already managed to get the latest haskell platform) should be able to:
 
 ```bash
-cabal install idris
+PATH=/usr/lib/llvm-3.3/bin:$PATH cabal install idris
 ```
-without further complaint.
+without further complaint. (The PATH environment variable is necessary so that the correct version of llvm is found, so that the Cabal LLVM library compiles. Unfortunately, the default LLVM on Raring is still 3.2, so without this line it will fail.)
