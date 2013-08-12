@@ -44,4 +44,4 @@ The GHC option on the end serves to ensure that linking is done using the system
 ### Run Idris
 Idris is now installed and can be launched directly from a MSYS shell by entering `idris`.
 
-Note that Idris, compiled in this manner, depends on the libffi, libgmp, and pthread DLLs. After completing the above installation procedure, all of these will be available in locations in the MSYS PATH. If you need to run Idris outside of the MSYS path, copy the idris executable and each of the DLLs into a single directory and run it there, or place their locations in the system PATH. The C backend will still require GCC to be in PATH to produce executables.
+Note that Idris, compiled in this manner, depends on the libffi, libgmp, and pthread DLLs. After completing the above installation procedure, all of these will be available in locations in the MSYS PATH. If you need to run Idris outside of the MSYS path, copy the idris executable and each of the DLLs into a single directory and run it there, or place their locations in the system PATH. The native backends will still require GCC to be in PATH to produce executables.
