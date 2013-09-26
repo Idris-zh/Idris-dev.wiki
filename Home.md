@@ -5,6 +5,8 @@ Go ahead and start hacking! We're generally open to useful contributions.
 
 If you'd like an easy place to get started, issues tagged [low-hanging fruit](https://github.com/idris-lang/Idris-dev/issues?labels=Low+hanging+fruit&page=1&state=open) in the issue tracker are those that we think will be fairly straightforward to implement, without requiring knowledge of the whole Idris system. Issues tagged [patches welcome!](https://github.com/idris-lang/Idris-dev/issues?labels=Patches+welcome!&page=1&state=open) are issues that are acknowledged but are not priorities of the core developers at this time. If you're in doubt, please ask a question on IRC or the [mailing list](http://groups.google.com/group/idris-lang).
 
+If you need to be added to the organization (so you can have bugs assigned to you and the like), contact David Christiansen ([github](https://github.com/david-christiansen), [mail](mailto:drc@itu.dk)).
+
 # HELP!
 * [Official Idris tutorial](http://www.cs.st-andrews.ac.uk/~eb/writings/idris-tutorial.pdf)
 * [Official Idris FAQ (maintained by Edwin Brady)](http://www.idris-lang.org/documentation/faq)
