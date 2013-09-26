@@ -10,7 +10,7 @@ One of the best ways to get involved is writing documentation. That would be a h
 If you need to be added to the organization (so you can have bugs assigned to you and the like), contact David Christiansen ([github](https://github.com/david-christiansen), [mail](mailto:drc@itu.dk)).
 
 # HELP!
-* [Official Idris tutorial](http://www.cs.st-andrews.ac.uk/~eb/writings/idris-tutorial.pdf)
+* [Official Idris tutorial](http://eb.host.cs.st-andrews.ac.uk/writings/idris-tutorial.pdf)
 * [Official Idris FAQ (maintained by Edwin Brady)](http://www.idris-lang.org/documentation/faq)
 * [Unofficial FAQ (maintained by anyone who wants to)](https://github.com/idris-lang/Idris-dev/wiki/Unofficial-FAQ)
 * You can post questions to the [mailing list](http://groups.google.com/group/idris-lang), and #idris on Freenode is generally fairly active.
