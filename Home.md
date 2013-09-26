@@ -1,1 +1,17 @@
-Welcome to the MiniIdris wiki!
+Welcome to the Idris wiki!
+
+# Getting involved
+Go ahead and start hacking! We're generally open to useful contributions.
+
+If you'd like an easy place to get started, issues tagged [low-hanging fruit](https://github.com/idris-lang/Idris-dev/issues?labels=Low+hanging+fruit&page=1&state=open) in the issue tracker are those that we think will be fairly straightforward to implement, without requiring knowledge of the whole Idris system. Issues tagged [patches welcome!](https://github.com/idris-lang/Idris-dev/issues?labels=Patches+welcome!&page=1&state=open) are issues that are acknowledged but are not priorities of the core developers at this time. If you're in doubt, please ask a question on IRC or the [mailing list](http://groups.google.com/group/idris-lang).
+
+# HELP!
+* [Official Idris tutorial](http://www.cs.st-andrews.ac.uk/~eb/writings/idris-tutorial.pdf)
+* [Official Idris FAQ (maintained by Edwin Brady)](http://www.idris-lang.org/documentation/faq)
+* [Unofficial FAQ (maintained by anyone who wants to)](https://github.com/idris-lang/Idris-dev/wiki/Unofficial-FAQ)
+* You can post questions to the [mailing list](http://groups.google.com/group/idris-lang), and #idris on Freenode is generally fairly active.
+
+## Installation
+* [Mac OS X](https://github.com/idris-lang/Idris-dev/wiki/Idris-on-OS-X-using-Homebrew)
+* [Ubuntu](https://github.com/idris-lang/Idris-dev/wiki/Idris-on-Ubuntu)
+* [Windows](https://github.com/idris-lang/Idris-dev/wiki/Idris-on-Windows)
