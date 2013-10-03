@@ -15,6 +15,9 @@ If you need to be added to the organization (so you can have bugs assigned to yo
 * [Unofficial FAQ (maintained by anyone who wants to)](https://github.com/idris-lang/Idris-dev/wiki/Unofficial-FAQ)
 * You can post questions to the [mailing list](http://groups.google.com/group/idris-lang), and #idris on Freenode is generally fairly active.
 
+## Feature proposals
+To see proposals and development for new features please view [this page](https://github.com/idris-lang/Idris-dev/wiki/Feature-proposals).
+
 ## Installation
 * [Mac OS X](https://github.com/idris-lang/Idris-dev/wiki/Idris-on-OS-X-using-Homebrew)
 * [Ubuntu](https://github.com/idris-lang/Idris-dev/wiki/Idris-on-Ubuntu)
