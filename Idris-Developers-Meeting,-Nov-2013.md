@@ -1,0 +1,29 @@
+There will be an Idris Developers Meeting in St Andrews, Scotland, from Monday 18th-Friday 22nd November 2013. It will be hosted by the [School of Computer Science](http://www.cs.st-andrews.ac.uk/) at the [University of St Andrews](http://www.st-andrews.ac.uk/).
+
+The meeting is open to anyone who is interested in contributing to Idris, implementing libraries or applications in Idris, or just interested in watching progress. There will be:
+
+* Talks (Please add to this list)
+  + An overview of Idris internals ([Edwin Brady](http://edwinb.wordpress.com))
+  + ...
+* Discussion (Please add to this list)
+  + Library design (class hierarchy, effects, ...)
+  + Copatterns
+  + ...
+* Focussed hacking sessions (Please add to this list)
+  + Bug squashing (from the [issue tracker](https://github.com/idris-lang/Idris-dev/issues))
+  + ...
+
+Registration
+------------
+
+Space will be fairly limited, so if you plan to attend, please send an email to [Edwin Brady](mailto:edwin.brady@gmail.com) stating:
+
+* Which days you will be attending
+* Whether you'd like to give a talk (please also add this to the list above)
+
+Optionally, you can also add your name to the list below.
+
+Attendees
+---------
+
+* Edwin Brady
