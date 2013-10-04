@@ -27,3 +27,4 @@ Attendees
 ---------
 
 * Edwin Brady
+* Markus Pfeiffer
