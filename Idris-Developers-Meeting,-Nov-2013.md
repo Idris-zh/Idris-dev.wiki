@@ -29,3 +29,4 @@ Attendees
 * Edwin Brady
 * Markus Pfeiffer
 * Simon Fowler
+* Franziska Schmidt
