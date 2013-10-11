@@ -33,3 +33,7 @@ Attendees
 * Simon Fowler
 * Franziska Schmidt
 * David Christiansen
+
+Practicalities
+-------------
+There is a [hostel](http://www.standrewshostel.com)
