@@ -4,10 +4,12 @@ The meeting is open to anyone who is interested in contributing to Idris, implem
 
 * Talks (Please add to this list)
   + An overview of Idris internals ([Edwin Brady](http://edwinb.wordpress.com))
+  + Idris type providers ([David Christiansen](http://www.itu.dk/people/drc))
   + ...
 * Discussion (Please add to this list)
   + Library design (class hierarchy, effects, ...)
   + Copatterns
+  + Error reflection (might turn into talk)
   + ...
 * Focussed hacking sessions (Please add to this list)
   + Bug squashing (from the [issue tracker](https://github.com/idris-lang/Idris-dev/issues))
@@ -30,3 +32,4 @@ Attendees
 * Markus Pfeiffer
 * Simon Fowler
 * Franziska Schmidt
+* David Christiansen
