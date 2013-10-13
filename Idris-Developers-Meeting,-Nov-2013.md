@@ -10,8 +10,13 @@ The meeting is open to anyone who is interested in contributing to Idris, implem
   + Library design (class hierarchy, effects, ...)
   + Copatterns
   + Error reflection (might turn into talk)
+  + Interactive editing
+  + Generic programming, 'deriving'
+  + What is required for version 1.0?
   + ...
 * Focussed hacking sessions (Please add to this list)
+  + Type classes as dependent records
+  + Optimisation: better inlining, partial evaluation
   + Bug squashing (from the [issue tracker](https://github.com/idris-lang/Idris-dev/issues))
   + ...
 
