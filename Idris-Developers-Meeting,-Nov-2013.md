@@ -5,6 +5,7 @@ The meeting is open to anyone who is interested in contributing to Idris, implem
 * Talks (Please add to this list)
   + An overview of Idris internals ([Edwin Brady](http://edwinb.wordpress.com))
   + Idris type providers ([David Christiansen](http://www.itu.dk/people/drc))
+  + JavaScript code generation ([raichoo](http://raichoo.github.io))
   + ...
 * Discussion (Please add to this list)
   + Library design (class hierarchy, effects, ...)
@@ -38,6 +39,7 @@ Attendees
 * Simon Fowler
 * Franziska Schmidt
 * David Christiansen
+* raichoo
 
 Practicalities
 -------------
