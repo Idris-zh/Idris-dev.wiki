@@ -19,6 +19,7 @@ The meeting is open to anyone who is interested in contributing to Idris, implem
   + Type classes as dependent records
   + Optimisation: better inlining, partial evaluation
   + Bug squashing (from the [issue tracker](https://github.com/idris-lang/Idris-dev/issues))
+  + Improving laziness in executor (the thing that does :x)
   + ...
 
 Registration
