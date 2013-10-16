@@ -10,7 +10,7 @@ The meeting is open to anyone who is interested in contributing to Idris, implem
 * Discussion (Please add to this list)
   + Library design (class hierarchy, effects, ...)
   + Copatterns
-  + Error reflection (might turn into talk)
+  + Error reflection (might turn into talk by [David Christiansen](http://www.itu.dk/people/drc))
   + Interactive editing
   + Generic programming, 'deriving'
   + What is required for version 1.0?
