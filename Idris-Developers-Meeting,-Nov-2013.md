@@ -6,6 +6,7 @@ The meeting is open to anyone who is interested in contributing to Idris, implem
   + An overview of Idris internals ([Edwin Brady](http://edwinb.wordpress.com))
   + Idris type providers ([David Christiansen](http://www.itu.dk/people/drc))
   + JavaScript code generation ([raichoo](http://raichoo.github.io))
+  + Ideslave mode (structured input and output to idris, to be used by development environments) hannes
   + ...
 * Discussion (Please add to this list)
   + Library design (class hierarchy, effects, ...)
