@@ -42,6 +42,7 @@ Attendees
 * Franziska Schmidt
 * David Christiansen
 * raichoo
+* Hannes Mehnert
 
 Practicalities
 -------------
