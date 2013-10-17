@@ -9,6 +9,7 @@ The meeting is open to anyone who is interested in contributing to Idris, implem
   + ...
 * Discussion (Please add to this list)
   + Library design (class hierarchy, effects, ...)
+    - In particular, what should be in the Prelude? A dependent Prelude?
   + Copatterns
   + Error reflection (might turn into talk by [David Christiansen](http://www.itu.dk/people/drc))
   + Interactive editing
