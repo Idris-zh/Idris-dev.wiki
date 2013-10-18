@@ -18,7 +18,6 @@ The meeting is open to anyone who is interested in contributing to Idris, implem
   + Generic programming, 'deriving'
   + What is required for version 1.0?
   + Abstraction classes
-  + Row-polymorphic records
   + ...
 * Focussed hacking sessions (Please add to this list)
   + Type classes as dependent records
