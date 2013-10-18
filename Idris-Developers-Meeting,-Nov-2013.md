@@ -7,6 +7,7 @@ The meeting is open to anyone who is interested in contributing to Idris, implem
   + Idris type providers ([David Christiansen](http://www.itu.dk/people/drc))
   + JavaScript code generation ([raichoo](http://raichoo.github.io))
   + Ideslave mode (structured input and output to idris, to be used by development environments) hannes
+  + Abstraction classes (why they should be included, somewhat short presentation) - Ahmad Salim Al-Sibahi
   + ...
 * Discussion (Please add to this list)
   + Library design (class hierarchy, effects, ...)
@@ -16,6 +17,8 @@ The meeting is open to anyone who is interested in contributing to Idris, implem
   + Interactive editing
   + Generic programming, 'deriving'
   + What is required for version 1.0?
+  + Abstraction classes
+  + Row-polymorphic records
   + ...
 * Focussed hacking sessions (Please add to this list)
   + Type classes as dependent records
@@ -44,6 +47,7 @@ Attendees
 * David Christiansen
 * raichoo
 * Hannes Mehnert
+* Ahmad Salim Al-Sibahi
 
 Practicalities
 -------------
