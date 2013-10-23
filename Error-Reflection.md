@@ -10,7 +10,11 @@ When the extension is enabled, functions with type ````List (TTName, TT) -> List
 
 # Implementation
 
-TODO
+Steps:
+1. Refactor the Idris monad to an ErrorT - this ensures that all errors have the same type. Done, but needs debugging and polish.
+2. Add a way to register functions as handlers. Done.
+3. Actually call the functions with reflected errors. Remains to be done.
+4. Consider performance.
 
 # Status
 
