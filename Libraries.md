@@ -18,5 +18,6 @@ Here are some third-party libraries for Idris:
 
 <table>
 <tr><th>Package</th><th>Description</th><th>Repository</th></tr>
+<tr><td>Type providers demos</td><td>Demos of the type providers feature: CSV and SQLite</td><td>[https://github.com/david-christiansen/idris-type-providers](https://github.com/david-christiansen/idris-type-providers)</td></tr>
 <tr><td>FILL ME IN</td><td>FILL ME IN</td><td>FILL ME IN</td></tr>
 </table>
