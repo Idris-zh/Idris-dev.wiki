@@ -1,0 +1,1 @@
+This is the in-progress, unofficial user manual for Idris.
