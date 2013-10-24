@@ -2,4 +2,5 @@ This is the in-progress, unofficial user manual for Idris. Contributions are wel
 
 # Using the REPL
 ## REPL commands
-## Initialization scripts
+## Colours
+## Initialisation scripts
