@@ -18,5 +18,5 @@ If you run out of memory while attempting to link Idris, try using ld.gold, by d
 
 ```bash
 sudo aptitude install binutils-gold
-PATH=/usr/lib/llvm-3.3/bin:$PATH cabal install idris --with-ld=ld.gold
+cabal install idris --with-ld=ld.gold
 ```
