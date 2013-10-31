@@ -7,7 +7,7 @@ sudo aptitude install llvm-3.3
 sudo aptitude install libgc-dev
 ```
 
-Then I believe a fresh raring install (assuming you've already managed to get the latest haskell platform) should be able to:
+Then I believe a fresh Ubuntu install (assuming you've already managed to get the latest haskell platform) should be able to:
 
 ```bash
 cabal install idris
