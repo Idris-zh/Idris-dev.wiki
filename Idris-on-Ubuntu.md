@@ -1,24 +1,9 @@
-For Ubuntu "raring" users (the April 2013 release) that don't grok such magicks and just want step-by-step instructions of the dark ritual (for installing Idris 0.9.9):
-
-* type "repositories" into the Unity searchy thingey (you know, the Start menu wannabe).
-* Choose the only option, this should lead you to a config-y window.
-* Find the correct tab that lists repositories, and click "Add"
-
-The magic incantation to paste into the box is:
-
-```
-deb http://llvm.org/apt/raring/ llvm-toolchain-raring main
-```
-
-now you can go to a terminal and:
+For Ubuntu that don't grok such magicks and just want step-by-step instructions of the dark ritual (for installing Idris 0.9.9), open a terminal and type:
 
 ```bash
-sudo aptitude update && sudo aptitude install llvm-3.3
-```
-
-While you're at it, also be sure to:
-
-```bash
+sudo add-apt-repository --yes ppa:h-rayflood/llvm
+sudo aptitude update
+sudo aptitude install llvm-3.3
 sudo aptitude install libgc-dev
 ```
 
