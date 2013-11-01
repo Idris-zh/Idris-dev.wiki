@@ -28,6 +28,8 @@ The meeting is open to anyone who is interested in contributing to Idris, implem
   + Optimisation: better inlining, partial evaluation
   + Bug squashing (from the [issue tracker](https://github.com/idris-lang/Idris-dev/issues))
   + Improving laziness in executor (the thing that does :x)
+  + Improving proof search
+  + Making binary packages for various OSes
   + ...
 
 Registration
