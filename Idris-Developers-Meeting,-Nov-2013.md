@@ -9,6 +9,7 @@ The meeting is open to anyone who is interested in contributing to Idris, implem
   + Ideslave mode (structured input and output to idris, to be used by development environments) hannes
   + Abstraction classes (why they should be included, somewhat short presentation) - Ahmad Salim Al-Sibahi
   + Computational Mathematics and Idris/Dependent Types - Markus Pfeiffer
+  + Idris and, Modern and Modern Modern Cryptography - Jan de Muijnck-Hughes
   + ...
 * Discussion (Please add to this list)
   + Library design (class hierarchy, effects, ...)
@@ -20,6 +21,7 @@ The meeting is open to anyone who is interested in contributing to Idris, implem
   + What is required for version 1.0?
   + Abstraction classes
   + Computational Mathematics and Idris/Dependent Types
+  + Crypto Bindings
   + ...
 * Focussed hacking sessions (Please add to this list)
   + Type classes as dependent records
@@ -49,6 +51,7 @@ Attendees
 * raichoo
 * Hannes Mehnert
 * Ahmad Salim Al-Sibahi
+* Jan de Muijnck-Hughes
 
 Practicalities
 -------------
