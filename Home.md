@@ -21,6 +21,7 @@ To see proposals and development for new features please view [this page](https:
 ## Installation
 * [Mac OS X](https://github.com/idris-lang/Idris-dev/wiki/Idris-on-OS-X-using-Homebrew)
 * [Ubuntu](https://github.com/idris-lang/Idris-dev/wiki/Idris-on-Ubuntu)
+* [Debian](https://github.com/idris-lang/Idris-dev/wiki/Idris-on-Debian)
 * [Windows](https://github.com/idris-lang/Idris-dev/wiki/Idris-on-Windows)
 
 ## Getting more
