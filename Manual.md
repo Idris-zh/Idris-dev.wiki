@@ -47,6 +47,16 @@ Once a proof is complete, the command `:addproof` will append the proof to the c
 ### Editing files
 The command `:e` launches your default editor on the current module. After control returns to Idris, the file is reloaded.
 
+### Invoking the compiler
+
+The current module can be compiled to an executable using the command `:c <FILENAME>`. JavaScript can be generated using `:js <FILENAME>`. The `:exec` command will compile the program to a temporary file and run the resulting executable.
+
+### IO actions
+Unlike GHCI, the Idris REPL is not inside of an implicit IO monad. This means that a special command must be used to execute IO actions. `:x tm` will execute the IO action `tm` in an Idris interpreter.
+
+### Dynamically loading C libraries
+Sometimes, an Idris program will depend on external libraries written in C. In order to use these libraries from the Idris interpreter, they must first be dynamically loaded. This is achieved through the `%dynamic <LIB>` directive in Idris source files or through the `:dynamic <LIB>` command at the REPL. The current set of dynamically loaded libraries can be viewed by executing `:dynamic` with no arguments. These libraries are available through the Idris FFI in [type providers](#type-providers) and `:exec`.
+
 ## Colours
 
 Idris terms are available in amazing colour! By default, the Idris REPL uses colour to distinguish between data constructors, types or type constructors, operators, bound variables, and implicit arguments. This feature is available on all POSIX-like systems, and there are plans to allow it to work on Windows as well.
