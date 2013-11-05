@@ -32,7 +32,17 @@ Idris> :t plus 4
 plus (Builtins.fromInteger 4) : Nat -> Nat
 ````
 
+### Loading and reloading Idris code
+The command `:l File.idr` will load File.idr into the currently-running REPL, and `:r` will reload the last file that was loaded.
+
 ### Metavariables and the prover
+To list all unproven metavariables, use the command `:m`. This will display their qualified names and the expected types. To interactively prove a metavariable, use the command `:p name` where `name` is the metavariable.
+
+In the prover, the following tactics are available:
+
+TODO: LIST TACTICS AND DESCRIBE
+
+
 ## Colours
 
 Idris terms are available in amazing colour! By default, the Idris REPL uses colour to distinguish between data constructors, types or type constructors, operators, bound variables, and implicit arguments. This feature is available on all POSIX-like systems, and there are plans to allow it to work on Windows as well.
