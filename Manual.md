@@ -75,7 +75,7 @@ To modify a colour, use the command
 ````
 where `<CATEGORY` is one of `keyword`, `boundvar`, `implicit`, `function`, `type`, `data`, or `prompt`, and <OPTIONS> is a space-separated list drawn from the colours and the font options. The available colours are `black`, `yellow`, `cyan`, `red`, `blue`, `white`, `green`, and `magenta`. If more than one colour is specified, the last one takes precedence. The available options are `dull` and `vivid`, `bold` and `nobold`, `italic` and `noitalic`, `underline` and `nounderline`, forming pairs of opposites.
 
-The colour settings are available in [REPL initialisation scripts](#initialisation-scripts).
+The colours used at startup can be changed using [REPL initialisation scripts](#initialisation-scripts).
 
 Colour can be disabled at startup by the `--nocolour` command-line option.
 
