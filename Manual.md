@@ -3,6 +3,9 @@ This is the in-progress, unofficial user manual for Idris. Contributions are wel
 # Using the REPL
 ## REPL commands
 
+### Getting help
+The command `:help` (or `:h` or `:?`) prints a short summary of the available commands.
+
 ### Evaluating expressions
 To evaluate an expression, simply type it. If Idris is unable to infer the type, it can be helpful to use the operator `the` to manually provide one, as Idris's syntax does not allow for direct type annotations. Examples of `the` include:
 ````
