@@ -42,6 +42,10 @@ In the prover, the following tactics are available:
 
 TODO: LIST TACTICS AND DESCRIBE
 
+Once a proof is complete, the command `:addproof` will append the proof to the current module.
+
+### Editing files
+The command `:e` launches your default editor on the current module. After control returns to Idris, the file is reloaded.
 
 ## Colours
 
