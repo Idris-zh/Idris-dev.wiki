@@ -1,5 +1,13 @@
 This is the in-progress, unofficial user manual for Idris. Contributions are welcome!
 
+# Table of contents
+* [Using the REPL](#using-the-REPL)
+  - [REPL commands](#repl-commands)
+  - [Colours](#colours)
+  - [Initialisation scripts](#initialisation-scripts)
+* [Language extensions](#language-extensions)
+  - [Type providers](#type-providers)
+
 # Using the REPL
 ## REPL commands
 
