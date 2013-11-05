@@ -2,6 +2,37 @@ This is the in-progress, unofficial user manual for Idris. Contributions are wel
 
 # Using the REPL
 ## REPL commands
+
+### Evaluating expressions
+To evaluate an expression, simply type it. If Idris is unable to infer the type, it can be helpful to use the operator `the` to manually provide one, as Idris's syntax does not allow for direct type annotations. Examples of `the` include:
+````
+Idris> the Nat 4
+4 : Nat
+Idris> the Int 4
+4 : Int
+Idris> the (List Nat) [1,2]
+[1,2] : List Nat
+Idris> the (Vect _ Nat) [1,2]
+[1,2] : Vect 2 Nat
+````
+
+### Types
+
+To ask Idris for the type of some expression, use the `:t` command. Additionally, if used with an overloaded name, Idris will provide all overloadings and their types. To ask for the type of an infix operator, surround it in parentheses.
+````
+Idris> :t "foo"
+"foo" : String
+Idris> :t plus
+Prelude.Nat.plus : Nat -> Nat -> Nat
+Idris> :t (++)
+Builtins.++ : String -> String -> String
+Prelude.List.++ : (List a) -> (List a) -> List a
+Prelude.Vect.++ : (Vect m a) -> (Vect n a) -> Vect (m + n) a
+Idris> :t plus 4
+plus (Builtins.fromInteger 4) : Nat -> Nat
+````
+
+### Metavariables and the prover
 ## Colours
 
 Idris terms are available in amazing colour! By default, the Idris REPL uses colour to distinguish between data constructors, types or type constructors, operators, bound variables, and implicit arguments. This feature is available on all POSIX-like systems, and there are plans to allow it to work on Windows as well.
