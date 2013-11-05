@@ -30,5 +30,11 @@ When the Idris REPL starts up, it will attempt to open the file repl/init in Idr
 
 The file repl/init is a newline-separate list of REPL commands. Not all commands are supported in initialisation scripts — only the subset that will not interfere with the normal operation of the REPL. In particular, setting colours, display options such as showing implicits, and log levels are supported.
 
+### Example initialisation script
+````
+:colour prompt white italic bold
+:colour implicit magenta italic
+````
+
 # Language Extensions
 ## Type Providers
