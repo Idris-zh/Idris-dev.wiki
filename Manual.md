@@ -35,6 +35,9 @@ plus (Builtins.fromInteger 4) : Nat -> Nat
 ### Loading and reloading Idris code
 The command `:l File.idr` will load File.idr into the currently-running REPL, and `:r` will reload the last file that was loaded.
 
+### Totality
+All Idris definitions are checked for totality. The command `:total <NAME>` will display the result of that check. If a definition is not total, this may be due to an incomplete pattern match. If that is the case, `:missing` or `:miss` will display the missing cases.
+
 ### Metavariables and the prover
 To list all unproven metavariables, use the command `:m`. This will display their qualified names and the expected types. To interactively prove a metavariable, use the command `:p name` where `name` is the metavariable.
 
