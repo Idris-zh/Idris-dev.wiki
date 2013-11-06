@@ -45,7 +45,23 @@ case <test> of
     otherwise => <expr>
 ```
 ## Functions
+### Named
 ```
 <id> : (<argument type> ->)* <return type>
 <id> (args)* = <expr>
+```
+### Anonymous
+```
+\x => <expr>
+```
+## Misc
+### Comments
+```
+-- Single Line
+{- Multiline -}
+### Modifiers
+```
+public
+abstract
+private
 ```
