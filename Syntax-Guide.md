@@ -20,6 +20,7 @@ x / y
 ### Equality and Relational
 ```
 x == y
+x /= y
 x >= y
 x > y
 x <= y
