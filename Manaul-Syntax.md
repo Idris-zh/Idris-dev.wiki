@@ -59,6 +59,7 @@ case <test> of
 ```
 -- Single Line
 {- Multiline -}
+```
 ### Modifiers
 ```
 public
