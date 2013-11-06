@@ -37,6 +37,10 @@ not x
 ```
 if <test> then <true> else <false>
 ```
+### Ternary Statements
+```
+(<test>) ? <true> : <false>
+```
 ### Case Expressions
 ```
 case <test> of
