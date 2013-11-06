@@ -7,6 +7,7 @@ This is the in-progress, unofficial user manual for Idris. Contributions are wel
   - [Initialisation scripts](#initialisation-scripts)
 * [Language extensions](#language-extensions)
   - [Type providers](#type-providers)
+* [Syntax Guide]
 
 # Using the REPL
 ## REPL commands
