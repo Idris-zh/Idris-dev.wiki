@@ -9,7 +9,7 @@ The meeting is open to anyone who is interested in contributing to Idris, implem
   + Ideslave mode (structured input and output to idris, to be used by development environments) hannes
   + Abstraction classes (why they should be included, somewhat short presentation) - Ahmad Salim Al-Sibahi
   + Computational Mathematics and Idris/Dependent Types - Markus Pfeiffer
-  + Idris and, Modern and Modern Modern Cryptography - Jan de Muijnck-Hughes
+  + Idris and, Modern and Modern Modern Encryption - Jan de Muijnck-Hughes
   + ...
 * Discussion (Please add to this list)
   + Library design (class hierarchy, effects, ...)
