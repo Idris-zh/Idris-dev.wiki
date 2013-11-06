@@ -56,8 +56,10 @@ case <test> of
 <id> arg = <expr>
 ```
 ### Anonymous
+Arguments in anonymous functions are separated by comma.
 ```
-\x => <expr>
+(\x => <expr>)
+(\x, y => <expr>)
 ```
 ## Misc
 ### Comments
