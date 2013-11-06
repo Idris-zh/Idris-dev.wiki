@@ -1,0 +1,51 @@
+Here the syntax of `Idris` is described.
+As with the manual this guide is in-progress and unofficial, and naturally contributions are most welcome!
+
+Examples are mostly adapted from the Idris tutorial.
+
+## Variables
+```
+<id> : <type>
+<id> = <value>
+```
+## Operators
+### Arithmetic
+```
+x + y
+x - y
+x * y
+x / y
+(x * y) + (a / b)
+```
+### Equality and Relational
+```
+x == y
+x >= y
+x > y
+x <= y
+x < y
+```
+### Conditional
+```
+x && y
+x || y
+not x
+```
+## Conditionals
+### If Then Else
+```
+if <test> then <true> else <false>
+```
+### Case Expressions
+```
+case <test> of
+    <case 1>  => <expr>
+    <case 2>  => <expr>
+    ...
+    otherwise => <expr>
+```
+## Functions
+```
+<id> : (<argument type> ->)* <return type>
+<id> (args)* = <expr>
+```
