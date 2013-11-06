@@ -48,8 +48,8 @@ case <test> of
 ## Functions
 ### Named
 ```
-<id> : (<argument type> ->)* <return type>
-<id> (args)* = <expr>
+<id> : <argument type> -> <return type>
+<id> arg = <expr>
 ```
 ### Anonymous
 ```
