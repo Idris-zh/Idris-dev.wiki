@@ -1,5 +1,5 @@
 Here the syntax of `Idris` is described.
-As with the manual this guide is in-progress and unofficial, and naturally contributions are most welcome!
+As with the [[Manual]] this guide is in-progress and unofficial, and naturally contributions are most welcome!
 
 Examples are mostly adapted from the Idris tutorial.
 
