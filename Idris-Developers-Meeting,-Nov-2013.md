@@ -26,6 +26,7 @@ The meeting is open to anyone who is interested in contributing to Idris, implem
 * Focussed hacking sessions (Please add to this list)
   + Type classes as dependent records
   + Optimisation: better inlining, partial evaluation
+  + Library optimisations: string processing is particularly bad
   + Bug squashing (from the [issue tracker](https://github.com/idris-lang/Idris-dev/issues))
   + Improving laziness in executor (the thing that does :x)
   + Improving proof search
