@@ -31,6 +31,8 @@ The meeting is open to anyone who is interested in contributing to Idris, implem
   + Improving laziness in executor (the thing that does :x)
   + Improving proof search
   + Making binary packages for various OSes
+  + Std Library and Prelude Documentation
+  + Tutorial Updates and Improvements
   + ...
 
 Registration
