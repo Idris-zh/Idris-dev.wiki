@@ -3,7 +3,7 @@ There will be an Idris Developers Meeting in St Andrews, Scotland, from Monday 1
 Location
 --------
 
-It will be hosted by the [School of Computer Science](http://www.cs.st-andrews.ac.uk/) at the [University of St Andrews](http://www.st-andrews.ac.uk/). 
+It will be hosted by the [School of Computer Science](http://www.cs.st-andrews.ac.uk/) at the [University of St Andrews](http://www.st-andrews.ac.uk/). ([map](http://osm.org/go/e6gEAExX?way=27027491))
 
 * We will be in room 1.04 in the Jack Cole Building all week, except:
   + 10-11 Monday 18th, Jack Cole 1.33b
