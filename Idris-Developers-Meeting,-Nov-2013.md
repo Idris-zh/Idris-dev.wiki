@@ -22,7 +22,6 @@ Watch this space for updates as the week progresses. There will be:
 * Talks (Please add to this list)
   + An overview of Idris internals ([Edwin Brady](http://edwinb.wordpress.com))
   + Idris type providers ([David Christiansen](http://www.itu.dk/people/drc))
-  + JavaScript code generation ([raichoo](http://raichoo.github.io))
   + Ideslave mode (structured input and output to idris, to be used by development environments) hannes
   + Abstraction classes (why they should be included, somewhat short presentation) - Ahmad Salim Al-Sibahi
   + Computational Mathematics and Idris/Dependent Types - Markus Pfeiffer
@@ -70,7 +69,6 @@ Attendees
 * Simon Fowler
 * Franziska Schmidt
 * David Christiansen
-* raichoo
 * Hannes Mehnert
 * Ahmad Salim Al-Sibahi
 * Jan de Muijnck-Hughes
