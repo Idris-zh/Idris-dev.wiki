@@ -72,6 +72,7 @@ Attendees
 * Hannes Mehnert
 * Ahmad Salim Al-Sibahi
 * Jan de Muijnck-Hughes
+* Matúš Tejiščák
 
 Practicalities
 -------------
