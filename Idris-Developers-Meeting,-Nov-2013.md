@@ -11,7 +11,7 @@ It will be hosted by the [School of Computer Science](http://www.cs.st-andrews.a
   + 11-1pm Wednesday 20th, Jack Cole 0.29
   + 11-12 Friday 22nd, Jack Cole 1.33a
   + 12-1pm Friday 22nd, Jack Cole 1.33b
-* We will being at 9:30am on Monday, meeting in the coffee area in the Jack Cole Building
+* We will begin at 9:30am on Monday, meeting in the coffee area in the Jack Cole Building
 * For those arriving on Sunday evening, we will meet at 8pm in Aikman's on Bell Street ([map](http://www.openstreetmap.org/#map=19/56.33928/-2.79896))
 
 Content
