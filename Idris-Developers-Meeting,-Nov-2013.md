@@ -1,6 +1,23 @@
-There will be an Idris Developers Meeting in St Andrews, Scotland, from Monday 18th-Friday 22nd November 2013. It will be hosted by the [School of Computer Science](http://www.cs.st-andrews.ac.uk/) at the [University of St Andrews](http://www.st-andrews.ac.uk/).
+There will be an Idris Developers Meeting in St Andrews, Scotland, from Monday 18th-Friday 22nd November 2013. The meeting is open to anyone who is interested in contributing to Idris, implementing libraries or applications in Idris, or just interested in watching progress. 
 
-The meeting is open to anyone who is interested in contributing to Idris, implementing libraries or applications in Idris, or just interested in watching progress. There will be:
+Location
+--------
+
+It will be hosted by the [School of Computer Science](http://www.cs.st-andrews.ac.uk/) at the [University of St Andrews](http://www.st-andrews.ac.uk/). 
+
+* We will be in room 1.04 in the Jack Cole Building all week, except:
+  + 10-11 Monday 18th, Jack Cole 1.33b
+  + 11-12 Monday 18th, John Honey Building, Goldfish Bowl
+  + 11-1pm Wednesday 20th, Jack Cole 0.29
+  + 11-12 Friday 22nd, Jack Cole 1.33a
+  + 12-1pm Friday 22nd, Jack Cole 1.33b
+* We will being at 9:30am on Monday, meeting in the coffee area in the Jack Cole Building
+* For those arriving on Sunday evening, we will meet at 8pm in Aikman's on Bell Street ([map](http://www.openstreetmap.org/#map=19/56.33928/-2.79896))
+
+Content
+-------
+
+Watch this space for updates as the week progresses. There will be:
 
 * Talks (Please add to this list)
   + An overview of Idris internals ([Edwin Brady](http://edwinb.wordpress.com))
