@@ -30,6 +30,7 @@ Watch this space for updates as the week progresses. There will be:
 * Discussion (Please add to this list)
   + Library design (class hierarchy, effects, ...)
     - In particular, what should be in the Prelude? A dependent Prelude?
+  + Module system
   + Copatterns
   + Error reflection (might turn into talk by [David Christiansen](http://www.itu.dk/people/drc))
   + Interactive editing
