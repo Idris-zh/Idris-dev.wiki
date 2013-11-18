@@ -34,6 +34,7 @@ Watch this space for updates as the week progresses. There will be:
   + Copatterns
   + Error reflection (might turn into talk by [David Christiansen](http://www.itu.dk/people/drc))
   + Interactive editing
+  + Projects for GSoC, grants, funding, papers, ...
   + Generic programming, 'deriving'
   + What is required for version 1.0?
   + Abstraction classes
