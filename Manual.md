@@ -5,6 +5,7 @@ This is the in-progress, unofficial user manual for Idris. Contributions are wel
   - [REPL commands](#repl-commands)
   - [Colours](#colours)
   - [Initialisation scripts](#initialisation-scripts)
+* Advanced
 * [Language extensions](#language-extensions)
   - [Type providers](#type-providers)
 * [[Syntax Guide]]
@@ -111,6 +112,10 @@ The file repl/init is a newline-separate list of REPL commands. Not all commands
 :colour prompt white italic bold
 :colour implicit magenta italic
 ````
+
+# Advanced
+## Alternatives
+The syntax `(| x, y, z |)` means to try elaborating all three options and keep the one that works. This is used, for example, when translating integer literals.
 
 # Language Extensions
 ## Type Providers
