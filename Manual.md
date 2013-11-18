@@ -116,6 +116,10 @@ The file repl/init is a newline-separate list of REPL commands. Not all commands
 # Advanced
 ## Alternatives
 The syntax `(| x, y, z |)` means to try elaborating all three options and keep the one that works. This is used, for example, when translating integer literals.
+````
+Idris> the Nat (| "foo", Z, (-3) |)
+0 : Nat
+````
 
 # Language Extensions
 ## Type Providers
