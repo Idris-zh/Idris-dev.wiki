@@ -103,3 +103,6 @@ Jan:
 David:
  * Closed #607
  * Worked with Hannes on proper support for interactive editing in ideslave and the Emacs mode
+
+Ahmad:
+ * Finishing eliminators (started to work)
