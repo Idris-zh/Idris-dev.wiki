@@ -86,3 +86,7 @@ There is a [hostel](http://www.standrewshostel.com)
 Markus: 
  * Added floating point primitives, and finally managed to open a proper pull request, #627
  * While being around tests, I patched test scripts to use #!/usr/bin/env.
+
+Matúš:
+ * Figuring out collapsibility and forceable arguments of data constructors
+ * Constructor disjointness check fully recursive now
