@@ -95,3 +95,7 @@ Edwin:
  * Talked about internals
  * Started work on reimplementing partial evaluation
  * Answered lots of questions :)
+
+Jan:
+ * Started work on a logo.
+ * Started working on tutorials, one result is [Idris Koans](https://github.com/idris-hackers/idris-koans).
