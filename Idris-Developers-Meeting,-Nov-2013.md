@@ -106,3 +106,7 @@ David:
 
 Ahmad:
  * Finishing eliminators (started to work)
+
+Hannes
+ * Worked with David on interactive editing and ideslave
+ * started cleanups to support building on FreeBSD out of the box
