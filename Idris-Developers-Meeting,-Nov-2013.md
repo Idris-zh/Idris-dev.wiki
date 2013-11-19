@@ -99,3 +99,7 @@ Edwin:
 Jan:
  * Started work on a logo.
  * Started working on tutorials, one result is [Idris Koans](https://github.com/idris-hackers/idris-koans).
+
+David:
+ * Closed #607
+ * Worked with Hannes on proper support for interactive editing in ideslave and the Emacs mode
