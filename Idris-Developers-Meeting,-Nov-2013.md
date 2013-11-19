@@ -79,3 +79,10 @@ Attendees
 Practicalities
 -------------
 There is a [hostel](http://www.standrewshostel.com)
+
+18. November 2013
+-------------
+
+Markus: 
+ * Added floating point primitives, and finally managed to open a proper pull request, #627
+ * While being around tests, I patched test scripts to use #!/usr/bin/env.
