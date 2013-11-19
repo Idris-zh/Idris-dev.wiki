@@ -1,6 +1,6 @@
 There will be an Idris Developers Meeting in St Andrews, Scotland, from Monday 18th-Friday 22nd November 2013. The meeting is open to anyone who is interested in contributing to Idris, implementing libraries or applications in Idris, or just interested in watching progress. 
 
-[Progress so far](https://github.com/idris-lang/Idris-dev/wiki/Idris-Developers-MeetingIdris-Developers-Meeting#18-november-2013)
+[Progress so far](#18-november-2013)
 
 Location
 --------
