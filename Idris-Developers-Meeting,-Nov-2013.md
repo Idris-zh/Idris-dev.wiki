@@ -90,3 +90,8 @@ Markus:
 Matúš:
  * Figuring out collapsibility and forceable arguments of data constructors
  * Constructor disjointness check fully recursive now
+
+Edwin:
+ * Talked about internals
+ * Started work on reimplementing partial evaluation
+ * Answered lots of questions :)
