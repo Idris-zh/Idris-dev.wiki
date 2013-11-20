@@ -130,3 +130,6 @@ Jan
 
 Jan
  * Gave talk: Idris, Modern and Modern Modern Cryptography.
+
+Matúš
+ * forceability check rewritten from the ground up (runtime reconstructing projections pending)
