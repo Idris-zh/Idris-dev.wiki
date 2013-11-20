@@ -111,7 +111,7 @@ Hannes
  * Worked with David on interactive editing and ideslave
  * started cleanups to support building on FreeBSD out of the box
 
-18. November 2013
+19. November 2013
 -------------
 
 Markus
