@@ -120,3 +120,6 @@ Markus
 
 Matúš
  * extending forceability to recursive applications of a datatype
+
+Hannes
+ * polished patches for FreeBSD support
