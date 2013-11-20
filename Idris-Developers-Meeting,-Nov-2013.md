@@ -80,8 +80,8 @@ Practicalities
 -------------
 There is a [hostel](http://www.standrewshostel.com)
 
-18. November 2013
--------------
+## Progress Log
+### 18. November 2013
 
 Markus: 
  * Added floating point primitives, and finally managed to open a proper pull request, #627
@@ -111,8 +111,7 @@ Hannes
  * Worked with David on interactive editing and ideslave
  * started cleanups to support building on FreeBSD out of the box
 
-19. November 2013
--------------
+### 19. November 2013
 
 Markus
  * Fixed tests for presence of floating point primitives and fix the pull request
@@ -127,8 +126,7 @@ Hannes
 Jan
  * Worked more on Idris-Koans and improved tutorials using meta variables.
 
-20. November 2013
-_________________
+### 20. November 2013
 
 Jan
  * Gave talk: Idris, Modern and Modern Modern Cryptography.
