@@ -133,3 +133,6 @@ Jan
 
 Matúš
  * forceability check rewritten from the ground up (runtime reconstructing projections pending)
+
+Markus
+ * worked on libusb bindings, successfully opened usb devices
