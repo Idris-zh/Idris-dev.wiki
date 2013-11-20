@@ -119,4 +119,4 @@ Markus
  * setup idris bindings to libusb, the repository lives at https://github.com/idris-hackers/usb
 
 Matúš
- * work on extending forceability to recursive applications of a datatype
+ * extending forceability to recursive applications of a datatype
