@@ -117,3 +117,6 @@ Hannes
 Markus
  * Fixed tests for presence of floating point primitives and fix the pull request
  * setup idris bindings to libusb, the repository lives at https://github.com/idris-hackers/usb
+
+Matúš
+ * work on extending forceability to recursive applications of a datatype
