@@ -110,3 +110,10 @@ Ahmad:
 Hannes
  * Worked with David on interactive editing and ideslave
  * started cleanups to support building on FreeBSD out of the box
+
+18. November 2013
+-------------
+
+Markus
+ * Fixed tests for presence of floating point primitives and fix the pull request
+ * setup idris bindings to libusb, the repository lives at https://github.com/idris-hackers/usb
