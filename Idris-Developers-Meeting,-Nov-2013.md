@@ -123,3 +123,12 @@ Matúš
 
 Hannes
  * polished patches for FreeBSD support
+
+Jan
+ * Worked more on Idris-Koans and improved tutorials using meta variables.
+
+20. November 2013
+_________________
+
+Jan
+ * Gave talk: Idris, Modern and Modern Modern Cryptography.
