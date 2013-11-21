@@ -136,3 +136,8 @@ Matúš
 
 Markus
  * worked on libusb bindings, successfully opened usb devices
+
+### 21. November 2013
+
+Jan
+ * Updated [Idris Hackers Blog](http://idris-hackers.github.io) and worked on Tutorial.
