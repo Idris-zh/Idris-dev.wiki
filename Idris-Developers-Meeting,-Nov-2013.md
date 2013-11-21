@@ -141,3 +141,7 @@ Markus
 
 Jan
  * Updated [Idris Hackers Blog](http://idris-hackers.github.io) and worked on Tutorial.
+
+Edwin
+ * Improved type class implementation using dependent records
+ * Reorganisation of the libraries, separating the prelude from the base libraries
