@@ -163,3 +163,10 @@ Hannes
  * Wrote up documentation for ideslave and idris-mode
  * Minor bug fixes for idris-mode
  * Error reporting in ideslave
+
+Matúš
+ * wrestling with the Binary instance of IntMap
+ * refactors finished
+ * the recursive case of forceability added (3 LOC)
+ * collapsibility and forceability seem to be recognised correctly, at last
+ * (runtime reconstruction functions still pending)
