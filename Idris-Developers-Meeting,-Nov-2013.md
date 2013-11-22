@@ -145,3 +145,6 @@ Jan
 Edwin
  * Improved type class implementation using dependent records
  * Reorganisation of the libraries, separating the prelude from the base libraries
+
+Matúš
+ * Collapsibility check rewritten
