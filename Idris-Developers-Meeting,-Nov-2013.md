@@ -160,7 +160,7 @@ Edwin
  * Finished initial library reorganisation
 
 Hannes
- * Wrote up documentation for ideslave and idris-mode
+ * Wrote up documentation for ideslave and idris-mode [here](http://itu.dk/~hame/idris-mode.pdf)
  * Minor bug fixes for idris-mode
  * Error reporting in ideslave
 
