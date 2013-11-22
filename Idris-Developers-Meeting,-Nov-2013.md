@@ -149,9 +149,17 @@ Edwin
 Matúš
  * Collapsibility check rewritten
 
+Hannes
+ * Implement logging for ideslave
+
 ### 22. November 2013
 
 Edwin
  * Fixed space leak in elaborator and REPL
  * Closed some long-standing issues regarding matching on functions
  * Finished initial library reorganisation
+
+Hannes
+ * Wrote up documentation for ideslave and idris-mode
+ * Minor bug fixes for idris-mode
+ * Error reporting in ideslave
