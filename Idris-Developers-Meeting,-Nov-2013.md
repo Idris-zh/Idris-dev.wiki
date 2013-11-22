@@ -148,3 +148,10 @@ Edwin
 
 Matúš
  * Collapsibility check rewritten
+
+### 22. November 2013
+
+Edwin
+ * Fixed space leak in elaborator and REPL
+ * Closed some long-standing issues regarding matching on functions
+ * Finished initial library reorganisation
