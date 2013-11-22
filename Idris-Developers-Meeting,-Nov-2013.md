@@ -165,8 +165,5 @@ Hannes
  * Error reporting in ideslave
 
 Matúš
- * wrestling with the Binary instance of IntMap
- * refactors finished
- * the recursive case of forceability added (3 LOC)
- * collapsibility and forceability seem to be recognised correctly, at last
+ * collapsibility and forceability seem to be recognised correctly, at last, including recursive disjointness and forceability of recursive occurrences
  * (runtime reconstruction functions still pending)
