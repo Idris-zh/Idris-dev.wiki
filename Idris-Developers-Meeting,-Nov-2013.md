@@ -83,28 +83,28 @@ There is a [hostel](http://www.standrewshostel.com)
 ## Progress Log
 ### 18. November 2013
 
-Markus: 
+Markus
  * Added floating point primitives, and finally managed to open a proper pull request, #627
  * While being around tests, I patched test scripts to use #!/usr/bin/env.
 
-Matúš:
+Matúš
  * Figuring out collapsibility and forceable arguments of data constructors
  * Constructor disjointness check fully recursive now
 
-Edwin:
+Edwin
  * Talked about internals
  * Started work on reimplementing partial evaluation
  * Answered lots of questions :)
 
-Jan:
+Jan
  * Started work on a logo.
  * Started working on tutorials, one result is [Idris Koans](https://github.com/idris-hackers/idris-koans).
 
-David:
+David
  * Closed #607
  * Worked with Hannes on proper support for interactive editing in ideslave and the Emacs mode
 
-Ahmad:
+Ahmad
  * Finishing eliminators (started to work)
 
 Hannes
@@ -124,12 +124,18 @@ Hannes
  * polished patches for FreeBSD support
 
 Jan
- * Worked more on Idris-Koans and improved tutorials using meta variables.
+ * Worked more on Idris-Koans and improved tutorials using meta variables
+
+Ahmad
+ * Further development on eliminator generation
+ * Cleaned up parsers, and rewrote package parser and ide-slave sexpr parsers to Trifecta
+ * Removed C warnings (with help from Hannes)
+ * Made proofs only work on meta variables
 
 ### 20. November 2013
 
 Jan
- * Gave talk: Idris, Modern and Modern Modern Cryptography.
+ * Gave talk: Idris, Modern and Modern Modern Cryptography
 
 Matúš
  * forceability check rewritten from the ground up (runtime reconstructing projections pending)
@@ -137,10 +143,13 @@ Matúš
 Markus
  * worked on libusb bindings, successfully opened usb devices
 
+Ahmad
+ * Finished up eliminators such that they work for most inductive types now (a bit of work is needed to merge with the upstream version)
+
 ### 21. November 2013
 
 Jan
- * Updated [Idris Hackers Blog](http://idris-hackers.github.io) and worked on Tutorial.
+ * Updated [Idris Hackers Blog](http://idris-hackers.github.io) and worked on Tutorial
 
 Edwin
  * Improved type class implementation using dependent records
