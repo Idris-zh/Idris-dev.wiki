@@ -121,6 +121,9 @@ Idris> the Nat (| "foo", Z, (-3) |)
 0 : Nat
 ````
 
+## The Unifier Log
+If you're having a hard time debugging why the unifier won't accept something (often while debugging the compiler itself), try applying the special operator `%unify_log` to the expression in question. This will cause the type checker to spit out all sorts of informative messages.
+
 # Language Extensions
 ## Type Providers
 Idris type providers are a way to get the type system to reflect observations about the world outside of Idris. Similarly to [F# type providers](http://msdn.microsoft.com/en-us/library/vstudio/hh156509.aspx), they cause effectful computations to run during type checking, returning information that the type checker can use when checking the rest of the program. While F# type providers are based on code generation, Idris type providers use only the ordinary execution semantics of Idris to generate the information.
