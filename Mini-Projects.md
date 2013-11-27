@@ -1,8 +1,8 @@
 If you’re interested in contributing to Idris, there are several jobs and mini-projects which would help.
 For example:
 
-+ Adding libraries and functions to the prelude.
-+ A new totality checker: the current implementation is really just a placeholder for something which works properly. In particular, it can’t handle mutual recursion.
++ Adding libraries and functions to the base package.
++ Improving the termination and productivity checkers. The current version works in principle, but has a number of issues which need addressing.
 + Expanding the tutorial with detailed examples and exercises (or even writing a new one)
 + Investigating and fixing the reports on the issue tracker
 + Refactoring the parser.
@@ -16,5 +16,4 @@ For example:
 + Proof automation, for example:
  + A Presburger arithmetic solver.
  + Commutative ring rewriting.
-+ A better interface, e.g. type-directed editing (Agda/Epigram style)
 + Packaging for Mac, for ease of installation (ideally not requiring a Haskell platform installed)
