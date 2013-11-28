@@ -116,9 +116,6 @@ Arguments:
 ### Loading and reloading Idris code
 The command `:l File.idr` will load File.idr into the currently-running REPL, and `:r` will reload the last file that was loaded.
 
-### Documentation
-To access the internal documentation comments attached to a name, use the `:doc <NAME>` command.
-
 ### Totality
 All Idris definitions are checked for totality. The command `:total <NAME>` will display the result of that check. If a definition is not total, this may be due to an incomplete pattern match. If that is the case, `:missing` or `:miss` will display the missing cases.
 
