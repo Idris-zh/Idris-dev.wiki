@@ -60,30 +60,124 @@ All Idris definitions are checked for totality. The command `:total <NAME>` will
 ### Metavariables and the prover
 To list all unproven metavariables, use the command `:m`. This will display their qualified names and the expected types. To interactively prove a metavariable, use the command `:p name` where `name` is the metavariable.
 
-In the prover, the following tactics are available:
+Once in the interactive prover, the following commands are available:
 
-* **:q** - quit the prover (give up on proving current lemma)
+#### Basic commands
+* **:q** - Quits the prover (gives up on proving current lemma).
 * **abandon** - same as :q
+* **state** - Displays the current state of the proof.
+* **term** - Displays the current proof term complete with its yet-to-be-filled holes (is only really useful for debugging).
+* **undo** - Undoes the last tactic.
+* **qed** - Once the interactive theorem prover tells you "No more goals," you get to type this in celebration! (Completes the proof and exits the prover)
+
+#### Most common tactics
+* **compute** - Normalizes all terms in the goal (note: does not normalize assumptions)
+
+````
+----------                 Goal:                  ----------
+ (Vect (S (S Z + (S Z) + (S n))) Nat) -> Vect (S (S (S (S n)))) Nat
+-lemma> compute
+----------                 Goal:                  ----------
+ (Vect (S (S (S (S n)))) Nat) -> Vect (S (S (S (S n)))) Nat
+-lemma>
+````
+
+* **trivial** - Satisfies the goal using an assumption of that matches its type.
+
+````
+----------              Assumptions:              ----------
+ value : Nat
+----------                 Goal:                  ----------
+ Nat
+-lemma> trivial
+lemma: No more goals.
+-lemma>
+````
+
+* **intro** - If your goal is an arrow, turn the left term into an assumption.
+
+````
+----------                 Goal:                  ----------
+ Nat -> Nat -> Nat
+-lemma> intro
+----------              Assumptions:              ----------
+ n : Nat
+----------                 Goal:                  ----------
+ Nat -> Nat
+-lemma>
+````
+
+* **intros** - Exactly like intro, but it operates on all left terms at once.
+
+````
+----------                 Goal:                  ----------
+ Nat -> Nat -> Nat
+-lemma> intros
+----------              Assumptions:              ----------
+ n : Nat
+ m : Nat
+----------                 Goal:                  ----------
+ Nat
+-lemma>
+````
+
+* **let** - Introduces a new assumption; you may use current assumptions to define the new one.
+
+````
+----------              Assumptions:              ----------
+ n : Nat
+----------                 Goal:                  ----------
+ BigInt
+-lemma> let x = toIntegerNat n
+----------              Assumptions:              ----------
+ n : Nat
+  x = toIntegerNat n: BigInt
+----------                 Goal:                  ----------
+ BigInt
+-lemma>
+````
+
+* **rewrite** - Takes an expression with an equality type (x = y), and replaces all instances of x in the goal with y. Is often useful in combination with 'sym'. 
+
+````
+----------              Assumptions:              ----------
+ n : Nat
+ a : Type
+ n1 : Nat
+ value : Vect Z a
+----------                 Goal:                  ----------
+ Vect (mult n Z) a
+-lemma> rewrite sym (multZeroRightZero n)
+----------              Assumptions:              ----------
+ n : Nat
+ a : Type
+ n1 : Nat
+ value : Vect Z a
+----------                 Goal:                  ----------
+ Vect Z a
+-lemma> 
+````
+
+#### Less commonly-used tactics
 * **applyTactic** - Apply a user-defined tactic. This should be a function of type `List (TTName, Binder TT) -> TT -> Tactic`, where the first argument represents the proof context and the second represents the goal. If your tactic will produce a proof term directly, use the `Exact` constructor from `Tactic`.
 * **attack** - ?
-* **compute** - Normalizes all terms in the goal
-* **exact** - Provide a term of the goal type directly. For example, if the goal is `Nat`, one could solve it using `exact Z`.
+* **exact** - Provide a term of the goal type directly.
+
+````
+----------                 Goal:                  ----------
+ Nat
+-lemma> exact Z
+lemma: No more goals.
+-lemma>
+````
+
 * **fill** - ?
 * **focus** - ?
-* **intro** - If your goal is an arrow, turn the left term into an assumption. (e.g.: **Assumptions**: **Goal**: a -> b -> c _becomes_ **Assumptions**: a **Goal**: b -> c)
-* **intros** - If your goal is a sequence of arrows, turn all left terms into assumption. (e.g.: **Assumptions**: , **Goal**: a -> b -> c becomes **Assumptions**: a, b **Goal**: c)
-* **let** - Introduce a new assumption, you may use current assumptions in your definition. (e.g.: let x = toIntegerNat n -- **Assumptions**: (n : Nat) **Goal**: BigInt _becomes_ **Assumptions**: (n : Nat), (x = toIntegerNat n : BigInt) **Goal**: BigInt)
 * **mrefine** - ?
-* **qed** - Once the interactive theorem prover tells you "No more goals," you get to type this in celebration.
 * **refine** - ?
 * **reflect** - ?
-* **rewrite** - Takes an expression with an equality type (x = y), and replaces all instances of x in the goal with y. Is often useful in combination with 'sym'. (e.g.: (rewrite sym (multZeroRightZero n)) -- **Assumptions**: (n : Nat), (a : Type), (value : Vect Z a) **Goal**: (Vect (mult n Z) a) _becomes_ **Assumptions**: (n : Nat), (a : Type), (value : Vect Z a) **Goal**: (Vect Z a))
 * **solve** - ?
-* **state** - Displays the current state of the proof
-* **term** - Displays the current proof term complete with yet-to-be-filled holes (is only really useful for debugging).
-* **trivial** - Satisfies the goal using an assumption of matching type
 * **try** - ?
-* **undo** - Undoes the last tactic
 
 Once a proof is complete, the command `:addproof` will append the proof to the current module.
 
