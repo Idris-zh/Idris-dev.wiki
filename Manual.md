@@ -62,7 +62,28 @@ To list all unproven metavariables, use the command `:m`. This will display thei
 
 In the prover, the following tactics are available:
 
-TODO: LIST TACTICS AND DESCRIBE
+* **:q** - quit the prover (give up on proving current lemma)
+* **abandon** - same as :q
+* **applyTactic** - ?
+* **attack** - ?
+* **compute** - Normalizes all terms in the goal
+* **exact** - ?
+* **fill** - ?
+* **focus** - ?
+* **intro** - If your goal is an arrow, turn the left term into an assumption. (e.g.: **Assumptions**: **Goal**: a -> b -> c _becomes_ **Assumptions**: a **Goal**: b -> c)
+* **intros** - If your goal is a sequence of arrows, turn all left terms into assumption. (e.g.: **Assumptions**: , **Goal**: a -> b -> c becomes **Assumptions**: a, b **Goal**: c)
+* **let** - Introduce a new assumption, you may use current assumptions in your definition. (e.g.: let x = toIntegerNat n -- **Assumptions**: (n : Nat) **Goal**: BigInt _becomes_ **Assumptions**: (n : Nat), (x = toIntegerNat n : BigInt) **Goal**: BigInt)
+* **mrefine** - ?
+* **qed** - Once the interactive theorem prover tells you "No more goals," you get to type this in celebration.
+* **refine** - ?
+* **reflect** - ?
+* **rewrite** - Takes an expression with an equality type (x = y), and replaces all instances of x in the goal with y. Is often useful in combination with 'sym'. (e.g.: (rewrite sym (multZeroRightZero n)) -- **Assumptions**: (n : Nat), (a : Type), (value : Vect Z a) **Goal**: (Vect (mult n Z) a) _becomes_ **Assumptions**: (n : Nat), (a : Type), (value : Vect Z a) **Goal**: (Vect Z a))
+* **solve** - ?
+* **state** - Displays the current state of the proof
+* **term** - Displays the current proof term complete with yet-to-be-filled holes (is only really useful for debugging).
+* **trivial** - Satisfies the goal using an assumption of matching type
+* **try** - ?
+* **undo** - Undoes the last tactic
 
 Once a proof is complete, the command `:addproof` will append the proof to the current module.
 
