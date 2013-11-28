@@ -58,7 +58,7 @@ To access the internal documentation comments attached to a name, use the `:doc 
 All Idris definitions are checked for totality. The command `:total <NAME>` will display the result of that check. If a definition is not total, this may be due to an incomplete pattern match. If that is the case, `:missing` or `:miss` will display the missing cases.
 
 ### Metavariables and the prover
-To list all unproven metavariables, use the command `:m`. This will display their qualified names and the expected types. To interactively prove a metavariable, use the command `:p name` where `name` is the metavariable.
+To list all unproven metavariables, use the command `:m`. This will display their qualified names and the expected types. To interactively prove a metavariable, use the command `:p name` where `name` is the metavariable. Once the proof is complete, the command `:a` will append it to the current module.
 
 Once in the interactive prover, the following commands are available:
 
@@ -176,8 +176,6 @@ lemma: No more goals.
 * **reflect** - ?
 * **solve** - ?
 * **try** - ?
-
-Once a proof is complete, the command `:addproof` will append the proof to the current module.
 
 ### Editing files
 The command `:e` launches your default editor on the current module. After control returns to Idris, the file is reloaded.
