@@ -67,7 +67,7 @@ In the prover, the following tactics are available:
 * **applyTactic** - Apply a user-defined tactic. This should be a function of type `List (TTName, Binder TT) -> TT -> Tactic`, where the first argument represents the proof context and the second represents the goal. If your tactic will produce a proof term directly, use the `Exact` constructor from `Tactic`.
 * **attack** - ?
 * **compute** - Normalizes all terms in the goal
-* **exact** - ?
+* **exact** - Provide a term of the goal type directly. For example, if the goal is `Nat`, one could solve it using `exact Z`.
 * **fill** - ?
 * **focus** - ?
 * **intro** - If your goal is an arrow, turn the left term into an assumption. (e.g.: **Assumptions**: **Goal**: a -> b -> c _becomes_ **Assumptions**: a **Goal**: b -> c)
