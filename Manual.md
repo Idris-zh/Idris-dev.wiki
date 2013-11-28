@@ -143,7 +143,6 @@ lemma: No more goals.
 ----------              Assumptions:              ----------
  n : Nat
  a : Type
- n1 : Nat
  value : Vect Z a
 ----------                 Goal:                  ----------
  Vect (mult n Z) a
@@ -151,7 +150,6 @@ lemma: No more goals.
 ----------              Assumptions:              ----------
  n : Nat
  a : Type
- n1 : Nat
  value : Vect Z a
 ----------                 Goal:                  ----------
  Vect Z a
