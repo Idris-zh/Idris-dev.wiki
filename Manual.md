@@ -82,6 +82,16 @@ Once in the interactive prover, the following commands are available:
 -lemma>
 ````
 
+* **exact** - Provide a term of the goal type directly.
+
+````
+----------                 Goal:                  ----------
+ Nat
+-lemma> exact Z
+lemma: No more goals.
+-lemma>
+````
+
 * **trivial** - Satisfies the goal using an assumption that matches its type.
 
 ````
@@ -159,16 +169,6 @@ lemma: No more goals.
 #### Less commonly-used tactics
 * **applyTactic** - Apply a user-defined tactic. This should be a function of type `List (TTName, Binder TT) -> TT -> Tactic`, where the first argument represents the proof context and the second represents the goal. If your tactic will produce a proof term directly, use the `Exact` constructor from `Tactic`.
 * **attack** - ?
-* **exact** - Provide a term of the goal type directly.
-
-````
-----------                 Goal:                  ----------
- Nat
--lemma> exact Z
-lemma: No more goals.
--lemma>
-````
-
 * **fill** - ?
 * **focus** - ?
 * **mrefine** - ?
