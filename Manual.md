@@ -174,7 +174,7 @@ lemma: No more goals.
 * **mrefine** - ?
 * **refine** - ?
 * **reflect** - ?
-* **solve** - ?
+* **solve** - Takes a guess with the correct type and fills a hole with it, closing a proof obligation. This happens automatically in the interactive prover, so `solve` is really only relevant in tactic scripts used for helping implicit argument resolution.
 * **try** - ?
 
 ### Editing files
