@@ -32,7 +32,7 @@ Idris> the (Vect _ Nat) [1,2]
 [1,2] : Vect 2 Nat
 ````
 
-### Types
+### Getting type information
 
 To ask Idris for the type of some expression, use the `:t` command. Additionally, if used with an overloaded name, Idris will provide all overloadings and their types. To ask for the type of an infix operator, surround it in parentheses.
 ````
@@ -46,6 +46,71 @@ Prelude.List.++ : (List a) -> (List a) -> List a
 Prelude.Vect.++ : (Vect m a) -> (Vect n a) -> Vect (m + n) a
 Idris> :t plus 4
 plus (Builtins.fromInteger 4) : Nat -> Nat
+````
+
+You can also ask for basic information about typeclasses with :i
+````
+Idris> :i Monad
+Methods:
+
+Prelude.Monad.>>= : (m a) -> (a -> m b) -> m b
+
+Instances:
+
+Monad PrimIO
+Monad IO
+Monad Maybe
+...
+````
+
+For even more detailed information, including implicit arguments and fixity, use :doc
+````
+Idris> :doc (+)
+Prelude.Classes.+ : (a : Type) -> (Num a) -> a -> a -> a
+
+infixl 8
+
+Arguments:
+        Class constraint Prelude.Classes.Num a
+        __pi_arg : a
+        __pi_arg1 : a
+````
+
+````
+Idris> :doc Vect
+Data type Prelude.Vect.Vect : Nat -> Type -> Type
+
+Arguments:
+        Nat
+        Type
+
+Constructors:
+
+Prelude.Vect.Nil : (a : Type) -> Vect 0 a
+
+
+Prelude.Vect.:: : (a : Type) -> (n : Nat) -> a -> (Vect n a) -> Vect (S n) a
+
+infixr 7
+
+Arguments:
+        a
+        Vect n a
+````
+
+````
+Idris> :doc Monad
+Type class Prelude.Monad.Monad
+Methods:
+
+Prelude.Monad.>>= : (m : Type -> Type) -> (a : Type) -> (b : Type) -> (Monad m) -> (m a) -> (a -> m b) -> m b
+
+infixl 5
+
+Arguments:
+        Class constraint Prelude.Monad.Monad m
+        __pi_arg : m a
+        __pi_arg1 : a -> m b
 ````
 
 ### Loading and reloading Idris code
