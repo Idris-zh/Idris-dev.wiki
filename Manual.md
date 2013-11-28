@@ -82,7 +82,7 @@ Once in the interactive prover, the following commands are available:
 -lemma>
 ````
 
-* **trivial** - Satisfies the goal using an assumption of that matches its type.
+* **trivial** - Satisfies the goal using an assumption that matches its type.
 
 ````
 ----------              Assumptions:              ----------
