@@ -94,7 +94,7 @@ lemma: No more goals.
 -lemma>
 ````
 
-* **intro** - If your goal is an arrow, turn the left term into an assumption.
+* **intro** - If your goal is an arrow, turns the left term into an assumption.
 
 ````
 ----------                 Goal:                  ----------
