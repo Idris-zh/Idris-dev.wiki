@@ -64,7 +64,7 @@ In the prover, the following tactics are available:
 
 * **:q** - quit the prover (give up on proving current lemma)
 * **abandon** - same as :q
-* **applyTactic** - ?
+* **applyTactic** - Apply a user-defined tactic. This should be a function of type `List (TTName, Binder TT) -> TT -> Tactic`, where the first argument represents the proof context and the second represents the goal. If your tactic will produce a proof term directly, use the `Exact` constructor from `Tactic`.
 * **attack** - ?
 * **compute** - Normalizes all terms in the goal
 * **exact** - ?
