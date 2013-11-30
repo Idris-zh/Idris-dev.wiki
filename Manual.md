@@ -126,7 +126,7 @@ Once in the interactive prover, the following commands are available:
 
 #### Basic commands
 * **:q** - Quits the prover (gives up on proving current lemma).
-* **abandon** - same as :q
+* **abandon** - Same as :q
 * **state** - Displays the current state of the proof.
 * **term** - Displays the current proof term complete with its yet-to-be-filled holes (is only really useful for debugging).
 * **undo** - Undoes the last tactic.
