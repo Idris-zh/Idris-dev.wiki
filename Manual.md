@@ -48,7 +48,7 @@ Idris> :t plus 4
 plus (Builtins.fromInteger 4) : Nat -> Nat
 ````
 
-You can also ask for basic information about typeclasses with :i
+You can also ask for basic information about typeclasses with `:i`
 ````
 Idris> :i Monad
 Methods:
@@ -63,7 +63,7 @@ Monad Maybe
 ...
 ````
 
-For even more detailed information, including implicit arguments and fixity, use :doc
+For even more detailed information, including implicit arguments and fixity, use `:doc`
 ````
 Idris> :doc (+)
 Prelude.Classes.+ : (a : Type) -> (Num a) -> a -> a -> a
