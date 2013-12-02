@@ -17,7 +17,7 @@
 
 ### We need erasure
 
-Consider the usual, `Nat`-indexed binary numbers:
+Consider the following `Nat`-indexed type family representing binary numbers:
 ```haskell
 data Bin : Nat -> Type where
   N : Bin 0
