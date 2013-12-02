@@ -14,6 +14,22 @@ In Haskell, we can define new operators with "short circuit" behavior (like C's 
 
 To summarize, the choice lazy vs. eager does not make a theoretical difference, we don't need to worry about evaluating an undefined or non-terminating term, and eager evaluation is more predictable.
 
+**Will there be support for unicode characters for operators?**
+
+Taken from the following [comment](https://github.com/idris-lang/Idris-dev/pull/694#issuecomment-29559291).
+There are several reasons why we should not support unicode operators:
+
+* It's hard to type (this is important if you're using someone else's code, for example). I know various editors have their own input methods, but you have to know what they are.
+* Not every piece of software easily supports it. It doesn't render properly on my phone email client, for example, occasionally messes up the terminal I run my irc client in, doesn't always render properly in my browser, etc. All of these are things I can fix but to have to do so as a barrier to entry to using a programming language doesn't seem to be a good idea to me.
+* Even if we leave it out of the standard library (which we will in any case!) as soon as people start using it in their library code, others have to deal with it.
+* Too many characters look too similar. We had enough trouble with confusion between 0 and O without worrying about all the different kinds of colons and brackets.
+* There seems to be a tendency to go over the top with use of Unicode. For example, using sharp and flat for delay and force (or is it the other way around?) in Agda seems gratuitous. I really don't want to encourage this sort of thing, when words are often better.
+
+I know that used with care it can make things look pretty.
+But so can lhs2TeX.
+And I'm sure that in a few years time things will be different and software will cope better and it will make sense to revisit this.
+For now, however, I would prefer not to allow arbitrary unicode symbols in operators.
+
 **Can I have lazy evaluation if I want it?**
 
 In a function declaration, a parameter can be made lazy be prefixing it with | (pipe character).  For example,
