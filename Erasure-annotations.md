@@ -145,6 +145,8 @@ I'd also find useful making unbound implicits erased by default, too.
 
 Let us introduce a new adjective referring to variables/values/expressions: "_erased_". The ultimate aim is to do away with these entities at runtime at all — _erased_ arguments of constructors will not exist at runtime, _erased_ arguments of functions will not exist at runtime as well.
 
+_Erased_ values are not accessible at runtime, they will not be forced or reconstructed. They simply may not be used in code that is intended to exist at runtime.
+
 1. A value marked as _erased_ in source code is _erased_.
 2. A function matching on an _erased_ argument is _erased_.
 3. A function returning an _erased_ value in at least one clause is _erased_.
