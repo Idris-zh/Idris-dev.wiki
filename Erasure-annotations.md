@@ -1,3 +1,18 @@
+### Outline
+* <a href="#motivation">Motivation</a>
+  * <a href="#we-need-erasure">We need erasure</a>
+  * <a href="#erasure-cannot-be-fully-automatic-idris">Erasure cannot be fully automatic</a>
+  * <a href="#prop-is-cumbersome-coq">Prop is cumbersome</a>
+  * <a href="#irrelevant-types-are-too-much-agda">Irrelevant types are too much</a>
+* <a href="#the-proposal-erasure-annotations">Erasure annotations</a>
+  * <a href="#what-they-look-like">What they look like</a>
+  * <a href="#what-they-mean">What they mean</a>
+  * <a href="#how-it-works">How it works</a>
+* <a href="#discussion">Discussion</a>
+  * <a href="#erasure-annotations-cannot-always-be-inferred">Erasure annotations cannot (always) be inferred</a>
+  * <a href="#implementation-considerations">Implementation considerations</a>
+  * <a href="#optional-extensions">Optional extensions</a>
+
 ## Motivation
 
 ### We need erasure
