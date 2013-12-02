@@ -60,3 +60,4 @@ Also, values of the same irrelevant type are automatically considered equal, bot
 
 Unfortunately, there are issues with irrelevant types, too. We don't really want irrelevance, we want _erasure_. Irrelevance is too strong and it reduces the informational content of the type to mere existence already at the typechecking stage. For example, to get the indices erased from `Bin`s, one would try to index them with irrelevant `.Nat`s. However, this also makes all such indices equal to each other, effectively destroying the ability to reason with the exact values of these indices and expressing statements about them. Irrelevant values cannot be pattern-matched.
 
+(-- the page is being written, I'm just saving the intermediate work in case my computer crashes or something bad happens --)
