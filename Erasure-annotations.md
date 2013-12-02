@@ -31,7 +31,7 @@ This ought not be the case since the `Nat`s are never used at runtime and they a
 
 ## Erasure in other languages
 
-There are two well-known approaches to erasure: the `Prop` universe and irrelevant types. Both extend the type theory of a language in different ways.
+There are two well-known approaches to erasure: the `Prop` universe and irrelevant types. Both extend the underlying type theory in different ways.
 
 ### Prop (Coq)
 
@@ -39,9 +39,9 @@ The core idea of having `Prop` is having a universe of types of values that are 
 
 However, the realisation of this idea as a separate universe brings various issues.
 * The duality pervades the language; there are separate induction principles for `Prop` and `Type`, there are separate sigma-types for `Prop` and `Type` etc., which is — I believe — what Edwin wants to avoid in a practical programming language.
-* Having a Prop still does not resolve all problems because vectors are still indexed with `Nat`s from `Type`[<a href="http://coq.inria.fr/library/Coq.Vectors.VectorDef.html">1</a>] and thus these numbers are still present at runtime. I'm unsure whether a `Prop` version of `Nat` could be defined, but in Coq, it apparrently isn't.
+* Having a `Prop` still does not resolve all problems because vectors are still indexed with `Nat` from `Type`[<a href="http://coq.inria.fr/library/Coq.Vectors.VectorDef.html">1</a>] and thus these numbers are still present at runtime. I'm unsure whether a `Prop` version of `Nat` could be defined, but in Coq, it apparrently isn't.
 
-Note. Coq does not have proof irrelevance (i.e. equality of any two proofs of the same proposition in `Prop`) but this can be postulated as an axiom.
+_Note_. Vanilla Coq does not have proof irrelevance (i.e. equality of any two proofs of the same proposition in `Prop`) but this can be postulated as an axiom.
 
 ### Irrelevant types (Agda)
 
@@ -49,7 +49,7 @@ Irrelevant types are cousin to "type squashing", i.e. asserting that any two inh
 
 I'm not completely sure how exactly different irrelevant types are from type squashing/truncation as we know it from HoTT, but I believe that's a good approximation, at least for our purposes.
 
-The difference to `Prop` is that a data type is not intrinsically relevant or irrelevant; _any_ type can be made irrelevant whenever convenient, as shown in the following example (dots mark irrelevant arguments):
+One difference to `Prop` is that a data type is not intrinsically relevant or irrelevant; _any_ type can be made irrelevant whenever convenient, as shown in the following example (dots mark irrelevant arguments):
 ```haskell
 data Bin : .(Nat) -> Set where
   N : Bin 0
@@ -60,7 +60,7 @@ In the above example, the `Nat`s can be erased.
 
 Also, values of irrelevant types are automatically considered equal when members of a record, which is useful when packing proofs in records. In Coq, one must either postulate proof irrelevance or not include proofs in records being compared for equality.
 
-Irrelevant types are not suitable for our purposes, either. We don't really want irrelevance, we want _erasure_. Irrelevance is too strong and it reduces the informational content of the type to mere existence already at the typechecking stage. For example, to get the indices erased from `Bin`s, one would try to index them with irrelevant `.Nat`s. However, this also destroys the ability to reason with the exact values of these indices and expressing statements about them. 
+Irrelevant types are not suitable for our purposes, either. We don't really want irrelevance, we want _erasure_. Irrelevance is too strong and it reduces the informational content of the type to mere existence already at the typechecking stage. For example, to get the indices erased from `Bin`, one would try to index them with the irrelevant `.Nat`. However, this also destroys the ability to reason with the exact values of these indices and expressing statements about them. 
 
 ## The proposal: erasure annotations
 
