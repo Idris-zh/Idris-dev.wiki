@@ -4,9 +4,9 @@ Guidelines for writing programs in Idris.
 
 ## Naming Conventions
 
-+ Names should be in CamelCase.
-+ Types should start with a capital letter
-+ Functions should start with a lower case letter
++ Names should be in [Camel Case](http://en.wikipedia.org/wiki/Camelcase).
++ Types should be in _Upper Camel Case_ i.e. `UpperCamelCase`
++ Functions should be in _Lower Camel Case_ i.e. `lowerCamelCase`
 + Data Constructors should...
 + Type Constructors should...
 
