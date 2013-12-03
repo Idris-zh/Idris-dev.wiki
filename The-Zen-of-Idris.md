@@ -11,4 +11,10 @@ Guidelines for writing programs in Idris.
 + Type Constructors should...
 
 ## Layout Guidelines
+### Case Statements
+### IfThenElse Statements
+
 ## Documentation Guidelines
+### Classes and Instances
+### Haddock Style Comments
+### Inline Comments
