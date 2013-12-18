@@ -1,17 +1,18 @@
+Note: this is still a fairly raw set of notes taken by David Christiansen at Edwin's presentation at the 2013 Idris Developers Meeting. They're in the process of turning into a useful guide - feel free to contribute.
+
 ** Core/TT.hs
-Core language called TT because it looks a bit like a Pi. It's a minimal
-language, with names (that are global things), local variables that are de
-Bruijn-indexed.
+Idris is compiled to a simple, explicit core language. This core language is called TT because it looks a bit like a Π. It's a minimal language, with a locally nameless representation. That is, local variables are represented with de Bruijn indices and globally-defined constants are represented with names.
 
-Bind works for lambda, pi, and let. 
+The `TT` datatype uses a trick that is common in the Idris code: it is polymorphic over the type of names stored in it, and it derives `Functor`. This allows `fmap` to be used as a general-purpose traversal.
 
-Erased is for erased terms. A handy trick is to use it to get the tpyechecker to fill it out.
+There is a general construction for binders, used for λ, Π, and let-bindings. These are distinguished using a `BinderType`.
 
-Proj is used after optimization to get constructor args.
+During compilation, some terms (especially types) will be erased. This is represented using the `Erased` constructor of `TT`. A handy trick when generating TT terms is to insert `Erased` where a term is uniquely determined, as the typechecker will fill it out.
 
-The datatype Raw represents things that have not yet been typechecked. The
-typechecker converts a Raw to a TT if it can.
+The constructor `Proj` is a result of the optimizer. It is used to extract a specific constructor argument, in a more economical way than defining a new pattern-matching operation.
 
+The datatype `Raw` represents terms that have not yet been typechecked. The
+typechecker converts a `Raw` to a `TT` if it can.
 
 ** Core/CaseTree.hs
 
