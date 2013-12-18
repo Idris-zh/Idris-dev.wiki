@@ -1,6 +1,8 @@
 Note: this is still a fairly raw set of notes taken by David Christiansen at Edwin's presentation at the 2013 Idris Developers Meeting. They're in the process of turning into a useful guide - feel free to contribute.
 
-** Core/TT.hs
+This document assumes that you are already familiar with Idris. It is intended for those who want to work on the internals.
+
+#  Core/TT.hs
 Idris is compiled to a simple, explicit core language. This core language is called TT because it looks a bit like a Π. It's a minimal language, with a locally nameless representation. That is, local variables are represented with de Bruijn indices and globally-defined constants are represented with names.
 
 The `TT` datatype uses a trick that is common in the Idris code: it is polymorphic over the type of names stored in it, and it derives `Functor`. This allows `fmap` to be used as a general-purpose traversal.
@@ -14,7 +16,7 @@ The constructor `Proj` is a result of the optimizer. It is used to extract a spe
 The datatype `Raw` represents terms that have not yet been typechecked. The
 typechecker converts a `Raw` to a `TT` if it can.
 
-** Core/CaseTree.hs
+# Core/CaseTree.hs
 
 Case trees are used for pattern-matching definition.
 
@@ -25,7 +27,7 @@ datatype-local (they become global after defuncitonalization)
 
 n+1 patterns and hacky-seeming things are to make it fast
 
-** Core/Evaluate.hs
+# Core/Evaluate.hs
 
 Context is mapping from global names to their values - organized to make it
 reasonable for speed when dealing with ambiguity.
@@ -56,11 +58,11 @@ simplify - reduce the things that are small - the list is things to not reduce
 
 
 
-** Core/Typecheck.hs
+# Core/Typecheck.hs
 
 Standard stuff. Hopefully no changes are necessary.
 
-** Core/Elaborate.hs
+# Core/Elaborate.hs
 
 Idris definitions are elaborated one by one and turned into the corresponding
 TT. This is done with a tactic language as an EDSL in the Elab monad (or Elab'
@@ -88,9 +90,9 @@ Idris-level syntax for providing alternatives explicitly: (| x, y, z |) try x,
 y, z in order, and take the first that succeeds.
 
 
-** Core/ProofState.hs
+# Core/ProofState.hs
 
-** Core/Unify.hs
+# Core/Unify.hs
 
 Deals with unification. Unification can reply with:
  - this works
@@ -102,7 +104,7 @@ match_unify: same thing as unification except it's just matching name against
 name, term against term. x + y matches to 0 + y with x = 0. Used for <==
 syntax as well as type class resolution.
 
-** Idris/AbsSyntaxTree.hs
+# Idris/AbsSyntaxTree.hs
 
 PTerm is the datatype of Idris syntax. P is for Program. Each PTerm turns
 into a TT term by applying a series of tactics.
@@ -112,11 +114,11 @@ field.
 
 Ctxt maps possibly ambiguous names to their referents.
 
-** Idris/ElabDecls.hs
+# Idris/ElabDecls.hs
 
 This is where the actual elaboration from PTerm to TT happens.
 
-** Idris/ElabTerm.hs
+# Idris/ElabTerm.hs
 
 build is the function that creates a Raw. All the "junk" is to deal with
 things like metavars and so forth. It has to remember what names are still
