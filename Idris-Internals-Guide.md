@@ -18,14 +18,13 @@ typechecker converts a `Raw` to a `TT` if it can.
 
 # Core/CaseTree.hs
 
-Case trees are used for pattern-matching definition.
+Case trees are used to represent top-level pattern-matching definitions in the TT language.
 
-The "deriving Functor" trick is used to get GHC to generate mapping things over contained terms.
+Just as with the `TT` datatype, the `deriving Functor` trick is used with `SC` and `CaseAlt` to get GHC to generate a function for mapping over contained terms.
 
-Every constructor is numbered 0,1,2, and at this level the tags are
-datatype-local (they become global after defuncitonalization)
+Constructor cases (`ConCase` in `CaseAlt`) refer to numbered constructors. Every constructor is numbered 0,1,2,…. At this stage in the compiler, the tags are datatype-local. After defunctionalization, however, they are made globally unique.
 
-n+1 patterns and hacky-seeming things are to make it fast
+The `n+1` patterns (`SucCase`) and hacky-seeming things are to make code fast -- please ask before "cleaning up" the representation.
 
 # Core/Evaluate.hs
 
