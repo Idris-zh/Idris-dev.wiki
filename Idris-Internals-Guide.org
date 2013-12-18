@@ -1,4 +1,4 @@
-** TT.hs
+** Core/TT.hs
 Core language called TT because it looks a bit like a Pi. It's a minimal
 language, with names (that are global things), local variables that are de
 Bruijn-indexed.
@@ -13,7 +13,7 @@ The datatype Raw represents things that have not yet been typechecked. The
 typechecker converts a Raw to a TT if it can.
 
 
-** CaseTree.hs
+** Core/CaseTree.hs
 
 Case trees are used for pattern-matching definition.
 
@@ -24,7 +24,7 @@ datatype-local (they become global after defuncitonalization)
 
 n+1 patterns and hacky-seeming things are to make it fast
 
-** Evaluate.hs
+** Core/Evaluate.hs
 
 Context is mapping from global names to their values - organized to make it
 reasonable for speed when dealing with ambiguity.
@@ -55,11 +55,11 @@ simplify - reduce the things that are small - the list is things to not reduce
 
 
 
-** Typecheck.hs
+** Core/Typecheck.hs
 
 Standard stuff. Hopefully no changes are necessary.
 
-** Elaborate.hs
+** Core/Elaborate.hs
 
 Idris definitions are elaborated one by one and turned into the corresponding
 TT. This is done with a tactic language as an EDSL in the Elab monad (or Elab'
@@ -87,9 +87,9 @@ Idris-level syntax for providing alternatives explicitly: (| x, y, z |) try x,
 y, z in order, and take the first that succeeds.
 
 
-** ProofState.hs
+** Core/ProofState.hs
 
-** Unify.hs
+** Core/Unify.hs
 
 Deals with unification. Unification can reply with:
  - this works
