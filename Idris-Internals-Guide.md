@@ -28,32 +28,28 @@ The `n+1` patterns (`SucCase`) and hacky-seeming things are to make code fast --
 
 # Core/Evaluate.hs
 
-Context is mapping from global names to their values - organized to make it
-reasonable for speed when dealing with ambiguity.
+This module contains the main evaluator for Idris. The evaluator is used both at the REPL and during type checking, where normalised terms need to be compared for equality.
 
-Datatype Def represents a definition in the global context - all names map ot this structure
+A key datatype in the evaluator is a *context*. Contexts are mappings from global names to their values, but they are organized to make type-directed disambiguation quick. In particular, the main part of a name that a user might type is used as the key, and its values are maps from namespaces to actual values.
 
-Type and Term are synonyms
+The datatype `Def` represents a definition in the global context. All global names map to this structure.
 
-Datatypes are TyDecl with the appropriate NameType.
+`Type` and `Term` are both synonyms for `TT`.
 
-Function is a global constant term with a type, Operator represents Haskell
-primitives, CaseOp has four versions for different purposes - all are saved
-because that's easiest.
+Datatypes are represented by a `TyDecl` with the appropriate `NameType`. A `Function` is a global constant term with an annotated type, `Operator` represents primitives implemented in Haskell, and `CaseOp` represents ordinary pattern-matching definitions. `CaseOp` has four versions for different purposes, and all are saved because that's easiest.
 
-CaseInfo: the tc_dictionary is because it's a type class dictionary which
-makes totality checking easier.
+`CaseInfo`: the `tc_dictionary` is because it's a type class dictionary which makes totality checking easier.
 
-The normalise* functions give different behaviors - but normalise is the most common.
+The `normalise*` functions give different behaviors - but `normalise` is the most common.
 
-normaliseC - "resolved" means with names converted to de Bruijn indices as
+`normaliseC` - "resolved" means with names converted to de Bruijn indices as
 appropriate.
 
-normaliseAll - reduce everything, even if it's non-total
+`normaliseAll` - reduce everything, even if it's non-total
 
-normaliseTrace - special-purpose for debugging
+`normaliseTrace` - special-purpose for debugging
 
-simplify - reduce the things that are small - the list is things to not reduce
+`simplify` - reduce the things that are small - the list argument is the things to not reduce.
 
 
 
