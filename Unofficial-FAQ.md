@@ -185,6 +185,9 @@ This is because the type checker normalises the terms, while the proof shell req
 
 Because Monad inherits from Applicative, some duplicated operations are not present. See ````traverse```` in ````Prelude.Applicative````.
 
+**Why does functions without accompanying definitions type check?**
+Idris supports type checking and using incomplete functions at the REPL to better aid the interactive development process, similarly to functions with meta-variables. However, it is still not possible to compile those incomplete programs (as expected).
+
 ***Building Idris***
 
 **Can Idris be built without the LLVM backend?**
