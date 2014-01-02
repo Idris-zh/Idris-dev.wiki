@@ -1,26 +1,40 @@
 Here are some third-party libraries for Idris:
 
+### Parsing
+
+| Package              | Description                                         | Repository    |
+| -------------------- | --------------------------------------------------- | ------------- |
+| Lightyear            | Parser combinators                                  | [ziman/lightyear](https://github.com/ziman/lightyear)     |
+
+### Bindings
+
+| Package              | Description                                         | Repository    |
+| -------------------- | --------------------------------------------------- | ------------- |
+| SDL                  | SDL bindings                                        | [edwinb/SDL-idris](https://github.com/edwinb/SDL-idris)   |
+| usb                  | Low level bindings to libusb-1.0 high level USB effects. | [idris-hackers/usb](https://github.com/idris-hackers/usb) |
+| Sodium               | An experimental Idris Binding to libSodium          | [jfdm/idris-sodium](https://github.com/jfdm/idris-sodium) |
+
+### Web
+
+| Package              | Description                                         | Repository    |
+| -------------------- | --------------------------------------------------- | ------------- |
+| IdrisWeb             | A secure web framework, built in the Idris language.| [idris-hackers/IdrisWeb](https://github.com/idris-hackers/IdrisWeb) |
+
 ### System Libraries
 
-<table>
-<tr><th>Package</th><th>Description</th><th>Repository</th></tr>
-<tr><td>FILL ME IN</td><td>FILL ME IN</td><td>FILL ME IN</td></tr>
-</table>
+| Package     | Description | Repository    |
+| ----------  | ----------- | ------------- |
+| FILL ME IN  | FILL ME IN  | FILL ME IN    |
 
 ### Networking
 
-<table>
-<tr><th>Package</th><th>Description</th><th>Repository</th></tr>
-<tr><td>FILL ME IN</td><td>FILL ME IN</td><td>FILL ME IN</td></tr>
-</table>
+| Package     | Description | Repository    |
+| ----------  | ----------- | ------------- |
+| FILL ME IN  | FILL ME IN  | FILL ME IN    |
 
 ### Miscellaneous
 
-<table>
-<tr><th>Package</th><th>Description</th><th>Repository</th></tr>
-<tr><td>Type providers demos</td><td>Demos of the type providers feature: CSV and SQLite</td><td><a href="https://github.com/david-christiansen/idris-type-providers">https://github.com/david-christiansen/idris-type-providers</a></td></tr>
-<tr><td>Lightyear</td><td>Parser combinators</td><td><a href="https://github.com/ziman/lightyear">https://github.com/ziman/lightyear</a></td></tr>
-<tr><td>Sodium</td><td>An experimental Idris Binding to libSodium</td><td><a href="https://github.com/jfdm/idris-sodium">https://github.com/jfdm/idris-sodium</a></td></tr>
-<tr><td>Quantities</td><td>Type-safe physical computations and unit conversions</td><td><a href="https://github.com/timjb/quantities">https://github.com/timjb/quantities</a></td></tr>
-<tr><td>FILL ME IN</td><td>FILL ME IN</td><td>FILL ME IN</td></tr>
-</table>
+| Package              | Description                                         | Repository    |
+| -------------------- | --------------------------------------------------- | ------------- |
+| Type providers demos | Demos of the type providers feature: CSV and SQLite | [david-christiansen/idris-type-providers](https://github.com/david-christiansen/idris-type-providers) |           
+| Quantities           | Type-safe physical computations and unit conversions| [timjb/quantities](https://github.com/timjb/quantities)   |
