@@ -30,7 +30,8 @@ Here are some third-party libraries for Idris:
 
 | Package     | Description | Repository    |
 | ----------  | ----------- | ------------- |
-| FILL ME IN  | FILL ME IN  | FILL ME IN    |
+| Protocols   | A DSL for describing and implementing communication protocols. | [edwinb/Protocols](https://github.com/edwinb/Protocols) |
+| IdrisNet2 | Verified networking using dependent types. | [SimonJF/IdrisNet2](https://github.com/SimonJF/IdrisNet2) |
 
 ### Miscellaneous
 
