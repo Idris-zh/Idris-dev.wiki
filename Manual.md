@@ -227,6 +227,141 @@ lemma: No more goals.
  Vect Z a
 -lemma> 
 ````
+* **induction** - Prove the goal by induction. Each constructor of the datatype becomes a goal. Constructors with recursive arguments become induction steps, while simple constructors become base cases. Note that this only works for datatypes that have eliminators: a datatype definition must have the `%elim` modifier.
+
+Example:
+To prove associativity of addition on `Nat`:
+````
+module Foo
+
+plusAssoc : plus n (plus m o) = plus (plus n m) o
+plusAssoc = ?rhs
+````
+we can perform induction on `n`:
+````
+*Foo> :p rhs
+----------                 Goal:                  ----------
+{ hole 0 }:
+ (n : Nat) ->
+ (m : Nat) ->
+ (o : Nat) ->
+ plus n (plus m o) = plus (plus n m) o
+-Foo.rhs> intros
+----------              Other goals:              ----------
+{ hole 2 }
+{ hole 1 }
+{ hole 0 }
+----------              Assumptions:              ----------
+ n : Nat
+ m : Nat
+ o : Nat
+----------                 Goal:                  ----------
+{ hole 3 }:
+ plus n (plus m o) = plus (plus n m) o
+-Foo.rhs> induction n
+----------              Other goals:              ----------
+elim_S0
+{ hole 2 }
+{ hole 1 }
+{ hole 0 }
+----------              Assumptions:              ----------
+ n : Nat
+ m : Nat
+ o : Nat
+----------                 Goal:                  ----------
+elim_Z0:
+ plus Z (plus m o) = plus (plus Z m) o
+-Foo.rhs> compute 
+----------              Other goals:              ----------
+elim_S0
+{ hole 2 }
+{ hole 1 }
+{ hole 0 }
+----------              Assumptions:              ----------
+ n : Nat
+ m : Nat
+ o : Nat
+----------                 Goal:                  ----------
+elim_Z0:
+ plus m o = plus m o
+-Foo.rhs> trivial
+----------              Other goals:              ----------
+{ hole 2 }
+{ hole 1 }
+{ hole 0 }
+----------              Assumptions:              ----------
+ n : Nat
+ m : Nat
+ o : Nat
+----------                 Goal:                  ----------
+elim_S0:
+ (n__0 : Nat) ->
+ (plus n__0 (plus m o) = plus (plus n__0 m) o) ->
+ plus (S n__0) (plus m o) = plus (plus (S n__0) m) o
+-Foo.rhs> intros
+----------              Other goals:              ----------
+{ hole 4 }
+elim_S0
+{ hole 2 }
+{ hole 1 }
+{ hole 0 }
+----------              Assumptions:              ----------
+ n : Nat
+ m : Nat
+ o : Nat
+ n__0 : Nat
+ ihn__0 : plus n__0 (plus m o) = plus (plus n__0 m) o
+----------                 Goal:                  ----------
+{ hole 5 }:
+ plus (S n__0) (plus m o) = plus (plus (S n__0) m) o
+-Foo.rhs> compute 
+----------              Other goals:              ----------
+{ hole 4 }
+elim_S0
+{ hole 2 }
+{ hole 1 }
+{ hole 0 }
+----------              Assumptions:              ----------
+ n : Nat
+ m : Nat
+ o : Nat
+ n__0 : Nat
+ ihn__0 : plus n__0 (plus m o) = plus (plus n__0 m) o
+----------                 Goal:                  ----------
+{ hole 5 }:
+ S (plus n__0 (plus m o)) = S (plus (plus n__0 m) o)
+-Foo.rhs> rewrite ihn__0 
+----------              Other goals:              ----------
+{ hole 5 }
+{ hole 4 }
+elim_S0
+{ hole 2 }
+{ hole 1 }
+{ hole 0 }
+----------              Assumptions:              ----------
+ n : Nat
+ m : Nat
+ o : Nat
+ n__0 : Nat
+ ihn__0 : plus n__0 (plus m o) = plus (plus n__0 m) o
+----------                 Goal:                  ----------
+{ hole 6 }:
+ S (plus n__0 (plus m o)) = S (plus n__0 (plus m o))
+-Foo.rhs> trivial 
+rhs: No more goals.
+-Foo.rhs> qed
+Proof completed!
+Foo.rhs = proof
+  intros
+  induction n
+  compute 
+  trivial
+  intros
+  compute 
+  rewrite ihn__0 
+  trivial 
+````
+Two goals were created: one for `Z` and one for `S`.
 
 #### Less commonly-used tactics
 * **applyTactic** - Apply a user-defined tactic. This should be a function of type `List (TTName, Binder TT) -> TT -> Tactic`, where the first argument represents the proof context and the second represents the goal. If your tactic will produce a proof term directly, use the `Exact` constructor from `Tactic`.
