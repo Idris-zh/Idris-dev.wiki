@@ -31,6 +31,18 @@ For documenting sections of code, the following styles are seen within `libs/`.
 -- ------------------------------------------------------------------ [ <name> ]
 ```
 
+### Alternative: first-class section structure
+If these kinds of comments get syntactic meaning, then it might make more sense to simply add sections to Idris source. This would allow things like:
+ * Querying the compiler about the section structure of a source file - useful for editor support for navigation and code folding
+ * Reporting errors by their section location in addition to just line and column
+ * Understanding of structure by both source-focused and documentation-focused tools
+
+Potential syntax:
+````
+%section Properties of Nat
+%subsection Properties of addition
+````
+
 ## Module Documentation
 
 For module documentation, Haskell uses the following Haddock format.
@@ -52,4 +64,5 @@ Portability :  portable | non-portable (<reason>)
 ````
 
 * Is this something we want to adopt out right?
+  _What do Haskell users who know better say? Have we asked in #haskell?_
 * Is there an alternative format that is better?
