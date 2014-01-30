@@ -46,7 +46,7 @@ only evaluates its second argument if the first is False.
 
 For example,
 
-    record Foo : Nat -> Set where
+    record Foo : Nat -> Type where
          MkFoo : (name : String) ->
                  (things : Vect a n) ->
                  Foo n
@@ -57,7 +57,7 @@ Now it is possible to instantiate a `Foo` record with `MkFoo someString someVect
 
 For example,
 
-    record Person : Set where
+    record Person : Type where
         MkPerson : (name : String) -> (age : Int) -> Person
 
     newName : Person -> String -> Person 
@@ -73,13 +73,13 @@ Update syntax is first class, so `record { name = n }` is itself a function. Upd
 
 For example,
 
-    data Void : Set where
+    data Void : Type where
 
 * (2012-01-26) Use {}-blocks for now
 
 For example,
 
-    data Void : Set where {
+    data Void : Type where {
     }
 
 * (2012-01-26) There is an empty type, `_|_`, and an eliminator `FalseElim`.
