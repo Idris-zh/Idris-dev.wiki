@@ -429,6 +429,15 @@ Idris> the Nat (| "foo", Z, (-3) |)
 0 : Nat
 ````
 
+## "with"-expressions
+The syntax `with NAME EXPR` causes members of the namespace `NAME` to be privileged when resolving overloading. This is particularly useful at the REPL:
+````
+Idris> [1,2,3]
+Can't disambiguate name: Prelude.List.::, Prelude.Stream.::, Prelude.Vect.::
+Idris> with Vect [1,2,3]
+[1, 2, 3] : Vect 3 Integer
+````
+
 ## The Unifier Log
 If you're having a hard time debugging why the unifier won't accept something (often while debugging the compiler itself), try applying the special operator `%unify_log` to the expression in question. This will cause the type checker to spit out all sorts of informative messages.
 
