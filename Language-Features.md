@@ -5,6 +5,8 @@ This page lists all of Idris' language features, with (eventually) brief notes a
 * Full-spectrum dependent types
 * Lambda, Pi (forall), Let bindings
 * Pattern matching definitions
+* Export modifiers `public`, `abstract`, `private`
+* Function options `partial`, `total`
 * `where` clauses
 * "magic with"
 * Implicit arguments (in top level types)
@@ -44,6 +46,33 @@ Names can be defined in separate namespaces, and disambiguated by type. An expre
 `(| option1, option2, option3, ... |)` type checks each of the options in turn until one of them works. This can be used to give simple automated proofs, e.g. for trying some constructors of proofs:
 
     syntax Trivial = (| oh, refl |)
+
+### Totality checking assertions
+
+All definitions are checked for *coverage* (i.e. all well-typed applications are handled) and either for *termination* (i.e. all well-typed applications will eventually produce an answer) or, if returning codata,
+for productivity (in practice, all recursive calls are constructor guarded). 
+
+Obviously, termination checking is undecidable. In practice, the termination checker looks for *size change* - every cycle of recursive calls must have a decreasing argument, such as a recursive argument of a strictly positive data type.
+
+There are two built-in functions which can be used to give the totality checker a hint:
+
+* `assert_total x` asserts that the expression `x` is terminating and covering, even if the totality checker cannot tell. This can be used for example if `x` uses a function which does not cover all inputs, but the caller knows that the specific input is covered.
+* `assert_smaller p x` asserts that the expression `x` is structurally smaller than the pattern `p`. 
+
+For example, the following function is not checked as total:
+    
+    qsort : Ord a => List a -> List a
+    qsort [] = []
+    qsort (x :: xs) = qsort (filter (<= x) xs) ++ (x :: qsort (filter (>= x) xs)))
+
+This is because the checker cannot tell that `filter` will always produce a value smaller than the pattern `x :: xs` for the recursive call to `qsort`. We can assert that this will always be true as follows:
+
+    total
+    qsort : Ord a => List a -> List a
+    qsort [] = []
+    qsort (x :: xs) = qsort (assert_smaller (x :: xs) (filter (<= x) xs)) ++ 
+                      (x :: qsort (assert_smaller (x :: xs) (filter (>= x) xs))))
+
 
 ## Tactics
 
