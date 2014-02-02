@@ -1,5 +1,7 @@
 This is the in-progress, unofficial user manual for Idris. Contributions are welcome!
 
+[[Language features|Language-features]] are described separately.
+
 # Table of contents
 * [Using the REPL](#using-the-REPL)
   - [REPL commands](#repl-commands)
