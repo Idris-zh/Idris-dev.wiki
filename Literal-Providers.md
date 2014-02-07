@@ -49,5 +49,49 @@ jdDoc = @"""
 
 In this case the compiler (with support for literal providers) would automatically parse the literal to JSON and check that it is well structured.
 
-## Implementation
-TODO
+## Description
+### Creating a Literal Provider
+The basic idea for creating a literal provider, should be to implement a type class akin to the following:
+
+```Idris
+class Parsable t where
+  parse : Show err => ParsingResult t err
+```
+where the relevant data types are:
+
+```Idris
+data Description : Type -> Type where
+  Hole : String                                -> Description t
+  Ap   : Description (a -> t) -> Description a -> Description t
+  Pure : t       
+                              -> Description t
+data ParsingResult : Type -> Type -> Type where
+  Failure : err -> ParsingResult t err
+  Success : Description t -> ParsingResult t err 
+```
+
+Essentially the `Description` data type is a defunctionalisation of applicative functors/idiom brackets, but with the additional property that some parts of the expression might be filled with holes. 
+These holes are meant to allow interpolation of Idris expressions in the relevant result data type, and when
+the literal provider get resolved these would be reified to the relevant Idris type. 
+
+### Using Literal Providers
+Since Literal Providers are usually defined in modules, using a Literal Provider is as simple as importing the relevant module.
+
+Syntactically, literal providers would start with a sigil `@` followed by an optional Idris identifier and end with a string literal. Examples:
+
+```Idris
+xmlPerson : String -> Nat -> Xml
+xmlPerson name age = @"""<person>
+  <name>$name</name>
+  <age>$age</age>
+</person>
+"""
+
+prettiedPerson : String -> Nat -> String
+prettiedPerson name age = @format"name: %s=name\t %d=age"
+```
+
+Semantically, literal provider resolution would for a given target type `t` find the relevant Parsable instance and try to reify the structure. If an identifier was provided, then the relevant instance would be the named instance that has the identifier as name, e.g. the `format` literal provider would correspond to `instance [format] Parsable String where ...`.
+
+## Resolution and Reification of Literals
+Pending
