@@ -120,7 +120,7 @@ and the more I install from Debian, the less will cabal have to do,
 besides I will automatically get Debian updates etc. So, while
 not strictly necessary, I also install from Debian before cabal
 installing idris these packages
-(install each one e. g. with # aptitude install <pkg>)
+(install each one e. g. with # apt-get install <pkg>)
 
 
 
