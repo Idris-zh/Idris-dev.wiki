@@ -179,6 +179,6 @@ version than the ones provided by jessie, e. g.
 # apt-get install libghc-data-lens-dev
 ```
 will just be ignorde in the Idris installation.
-But having installed them from Debian, doesn't hurt (impede)
+But having them installed from Debian, doesn't hurt (impede)
 installation any more (as used to be the case for older versions
 of Idris/cabal) 
