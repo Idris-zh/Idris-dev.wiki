@@ -6,48 +6,6 @@ Literal providers seek to solve this problem by providing a type-safe compile-ti
 * [String Interpolation](http://docs.scala-lang.org/overviews/core/string-interpolation.html) in [**Scala**](http://www.scala-lang.org/)
 * [User-defined Literals](http://en.cppreference.com/w/cpp/language/user_literal) in [**C++**](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2010/n3092.pdf)
 
-## Example: JSON
-[JSON](http://json.org/) is a popular language for representing structured data. An example of a JSON document containing a persons name, age and a list of hobbies would look something like the following:
-
-```JSON
-{
-   "name" : "John Doe",
-   "age" : 42,
-   "hobbies" : [ { "type" : "Capoeira", "club" : "São Paulo Hobbyist Capoeira Club"},
-                 { "type" : "Go", "club" : "International Go Club - Los Angeles" } ]
-}
-```
-
-However this notation is not available in Idris, and therefore the corresponding structure must be represented
-as abstract syntax internally. A translation of the above document to abstracts could look something like the following:
-
-```Idris
-JsonObject([
-  ("name", JsonString "John Doe"),
-  ("age",  JsonInt 42),
-  ("hobbies", 
-             JsonArray [ JsonObject [("type", JsonString "Capoeira"), ("club", JsonString "São Paulo Hobbyist Capoeira Club")],
-                         JsonObject [("type", JsonString "Go"), ("club", JsonString "International Go Club - Los Angeles") ]])
-])
-```
-
-While the abstract representation provides a good approximation of the concrete syntax, its readability is somewhat reduced due to verbosity. Furthermore, the programmer is required to map between the different representations which might introduce some unforeseen bugs.
-
-With literal providers, the programmer can have the readability of the concrete syntax with the type safety of the abstract syntax. For example:
-
-```Idris
-jdDoc : Json
-jdDoc = @"""
-{
-   "name" : "John Doe",
-   "age" : 42,
-   "hobbies" : [ { "type" : "Capoeira", "club" : "São Paulo Hobbyist Capoeira Club"},
-                 { "type" : "Go", "club" : "International Go Club - Los Angeles" } ]
-}
-"""
-```
-
-In this case the compiler (with support for literal providers) would automatically parse the literal to JSON and check that it is well structured.
 
 ## Description
 ### Creating a Literal Provider
@@ -93,6 +51,49 @@ prettiedPerson name age = @format"name: %s=name\t %d=age"
 
 Semantically, literal provider resolution would for a given target type `t` find the relevant Parsable instance, parse the content and then try to reify the structure to `t`.
 If an identifier was provided, then the relevant instance would be the named instance that has the identifier as name, e.g. the `format` literal provider would correspond to `instance [format] Parsable String where ...`.
+
+### Example: JSON
+[JSON](http://json.org/) is a popular language for representing structured data. An example of a JSON document containing a persons name, age and a list of hobbies would look something like the following:
+
+```JSON
+{
+   "name" : "John Doe",
+   "age" : 42,
+   "hobbies" : [ { "type" : "Capoeira", "club" : "São Paulo Hobbyist Capoeira Club"},
+                 { "type" : "Go", "club" : "International Go Club - Los Angeles" } ]
+}
+```
+
+However this notation is not available in Idris, and therefore the corresponding structure must be represented
+as abstract syntax internally. A translation of the above document to abstracts could look something like the following:
+
+```Idris
+JsonObject([
+  ("name", JsonString "John Doe"),
+  ("age",  JsonInt 42),
+  ("hobbies", 
+             JsonArray [ JsonObject [("type", JsonString "Capoeira"), ("club", JsonString "São Paulo Hobbyist Capoeira Club")],
+                         JsonObject [("type", JsonString "Go"), ("club", JsonString "International Go Club - Los Angeles") ]])
+])
+```
+
+While the abstract representation provides a good approximation of the concrete syntax, its readability is somewhat reduced due to verbosity. Furthermore, the programmer is required to map between the different representations which might introduce some unforeseen bugs.
+
+With literal providers, the programmer can have the readability of the concrete syntax with the type safety of the abstract syntax. For example:
+
+```Idris
+jdDoc : Json
+jdDoc = @"""
+{
+   "name" : "John Doe",
+   "age" : 42,
+   "hobbies" : [ { "type" : "Capoeira", "club" : "São Paulo Hobbyist Capoeira Club"},
+                 { "type" : "Go", "club" : "International Go Club - Los Angeles" } ]
+}
+"""
+```
+
+In this case the compiler (with support for literal providers) would automatically parse the literal to JSON and check that it is well structured.
 
 ## Resolution of Literals
 Pending
