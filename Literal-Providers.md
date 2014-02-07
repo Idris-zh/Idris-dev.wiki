@@ -12,19 +12,18 @@ Literal providers seek to solve this problem by providing a type-safe compile-ti
 The basic idea for creating a literal provider, should be to implement a type class akin to the following:
 
 ```Idris
-class Parsable t where
-  parse : Show err => ParsingResult t err
+class Parse t where
+  parse : String -> Provider (Description t)
 ```
 where the relevant data types are:
 
 ```Idris
+data Provider a = Provide a | Error String
+
 data Description : Type -> Type where
   Hole : String                                -> Description t
   Ap   : Description (a -> t) -> Description a -> Description t
   Pure : t                                     -> Description t
-data ParsingResult : Type -> Type -> Type where
-  Failure : err           -> ParsingResult t err
-  Success : Description t -> ParsingResult t err 
 ```
 
 Essentially the `Description` data type is a defunctionalisation of applicative functors/idiom brackets, but with the additional property that some parts of the expression might be filled with holes. 
@@ -32,7 +31,7 @@ These holes are meant to allow interpolation of Idris expressions in the relevan
 the literal provider get resolved these would be reified to the relevant Idris type. 
 
 ### Using Literal Providers
-Since literal providers are usually defined in modules, using a Literal Provider is as simple as importing the relevant module.
+Since literal providers are usually defined in modules, using a literal provider is as simple as importing the relevant module.
 
 Syntactically, structured data literals would start with a sigil `@` followed by an optional Idris identifier and end with a string literal. The literal provider author is free to choose whatever representation for holes the author desires (although a recommendation should be made to ensure consistency). 
 Examples of literals:
@@ -49,8 +48,8 @@ prettiedPerson : String -> Nat -> String
 prettiedPerson name age = @format"name: %s=name\t %d=age"
 ```
 
-Semantically, literal provider resolution would for a given target type `t` find the relevant Parsable instance, parse the content and then try to reify the structure to `t`.
-If an identifier was provided, then the relevant instance would be the named instance that has the identifier as name, e.g. the `format` literal provider would correspond to `instance [format] Parsable String where ...`.
+Semantically, literal provider resolution would for a given target type `t` find the relevant Parse instance, parse the content and then try to reify the structure to `t`.
+If an identifier was provided, then the relevant instance would be the named instance that has the identifier as name, e.g. the `format` literal provider would correspond to `instance [format] Parse String where ...`.
 
 ### Example: JSON
 [JSON](http://json.org/) is a popular language for representing structured data. An example of a JSON document containing a persons name, age and a list of hobbies would look something like the following:
