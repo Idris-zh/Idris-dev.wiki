@@ -166,7 +166,7 @@ You should be able to veryfy in a fresh hsenv, that indeed the list of
 cabal built packages gets shorter this way.
 
 You might want to jump back and forth between dry running cabal
-install und apt-get installing a fee packages, before actually
+install und apt-get installing a few packages, before actually
 installing idris.
 
 
