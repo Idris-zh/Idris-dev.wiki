@@ -1,5 +1,7 @@
 Idris on Debian jessie
 
+[updated in feb' 2014 for idris 0.9.11.1 / ghc 7.6 from debian]
+
 *jessie* is the codename of Debian's current testing release, and it is a
 good starting point to install Idris: Whereas *wheezy*, Debian's current
 stable release will get more and more outdated as time passes,
