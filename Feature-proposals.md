@@ -1,3 +1,0 @@
-* [Egg #1: Error Reflection](https://github.com/idris-lang/Idris-dev/wiki/Error-Reflection): Better error handling for embedded DSLs
-* [Egg #2: Erasure annotations](https://github.com/idris-lang/Idris-dev/wiki/Erasure-annotations): Erase runtime-irrelevant terms
-* [Egg #3: Structured String Literals](https://github.com/idris-lang/Idris-dev/wiki/Structured-String-Literals): Type-safe literals for structured data (XML, JSON, etc.)
