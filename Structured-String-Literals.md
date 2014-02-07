@@ -13,12 +13,12 @@ The basic idea for creating a structured string literal parser, should be to imp
 
 ```Idris
 class Parse t where
-  parse : String -> Provider (Description t)
+  parse : String -> Result (Description t)
 ```
 where the relevant data types are:
 
 ```Idris
-data Provider a = Provide a | Error String
+data Result a = Success a | Error String
 
 data Description : Type -> Type where
   Escape : String                                -> Description t
