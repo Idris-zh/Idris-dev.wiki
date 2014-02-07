@@ -74,9 +74,10 @@ These holes are meant to allow interpolation of Idris expressions in the relevan
 the literal provider get resolved these would be reified to the relevant Idris type. 
 
 ### Using Literal Providers
-Since Literal Providers are usually defined in modules, using a Literal Provider is as simple as importing the relevant module.
+Since literal providers are usually defined in modules, using a Literal Provider is as simple as importing the relevant module.
 
-Syntactically, literal providers would start with a sigil `@` followed by an optional Idris identifier and end with a string literal. Examples:
+Syntactically, structured data literals would start with a sigil `@` followed by an optional Idris identifier and end with a string literal. The literal provider author is free to choose whatever representation for holes the author desires (although a recommendation should be made to ensure consistency). 
+Examples of literals:
 
 ```Idris
 xmlPerson : String -> Nat -> Xml
@@ -90,7 +91,8 @@ prettiedPerson : String -> Nat -> String
 prettiedPerson name age = @format"name: %s=name\t %d=age"
 ```
 
-Semantically, literal provider resolution would for a given target type `t` find the relevant Parsable instance and try to reify the structure. If an identifier was provided, then the relevant instance would be the named instance that has the identifier as name, e.g. the `format` literal provider would correspond to `instance [format] Parsable String where ...`.
+Semantically, literal provider resolution would for a given target type `t` find the relevant Parsable instance, parse the content and then try to reify the structure to `t`.
+If an identifier was provided, then the relevant instance would be the named instance that has the identifier as name, e.g. the `format` literal provider would correspond to `instance [format] Parsable String where ...`.
 
-## Resolution and Reification of Literals
+## Resolution of Literals
 Pending
