@@ -63,10 +63,9 @@ where the relevant data types are:
 data Description : Type -> Type where
   Hole : String                                -> Description t
   Ap   : Description (a -> t) -> Description a -> Description t
-  Pure : t       
-                              -> Description t
+  Pure : t                                     -> Description t
 data ParsingResult : Type -> Type -> Type where
-  Failure : err -> ParsingResult t err
+  Failure : err           -> ParsingResult t err
   Success : Description t -> ParsingResult t err 
 ```
 
