@@ -226,7 +226,7 @@ import Providers
 
 -- interpFTy translates a foreign type to the corresponding idris type
 DevT : Type
-DevT = interpFTy FDevT -- on most systems, DevT = Bits64 = FIntT IT64
+DevT = interpFTy FDevT -- on most systems, DevT = Bits64
 
 -- We can now use DevT in our program and FDevT in our FFun expressions!
 ```
