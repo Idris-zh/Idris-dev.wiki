@@ -158,17 +158,15 @@ before actually running it, i. e. run
 ```
 
 then install a few of the packages above, (dry) run again, and see how
-the list of packages to be installed by cabal gets shorter.
+the list of packages to be installed by cabal gets shorter.  I. e. you
+might want to jump back and forth between dry running cabal install
+und apt-get installing a few packages, before actually installing
+idris.
+
 
 Anyway, the list above is what I used in february 2014 / with ghc 7.6
-
 You should be able to veryfy in a fresh hsenv, that indeed the list of
 cabal built packages gets shorter this way.
-
-You might want to jump back and forth between dry running cabal
-install und apt-get installing a few packages, before actually
-installing idris.
-
 
 It should be pointed out though: some Debian Haskell packages
 installed this way, will just not be used, as Idris requires newer
