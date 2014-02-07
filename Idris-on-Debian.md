@@ -182,4 +182,3 @@ will just be ignorde in the Idris installation.
 But having installed them from Debian, doesn't hurt (impede)
 installation any more (as used to be the case for older versions
 of Idris/cabal) 
-
