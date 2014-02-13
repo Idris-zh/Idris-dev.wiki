@@ -43,20 +43,20 @@ or, better, if we had pattern-matching where:
 
   f = x * y
     where
-      MkMonoid (*) unit assoc = Fin_isMagma n
+      MkMonoid (*) unit assoc = Fin_isMonoid n
 
 Notes:
 * the above works nicely with <code>using</code>, <code>renaming..to</code>, and <code>hiding</code>
 * record opening could probably work at top-level, too
 
 ==== Record Instantiation ====
-In Agda records can be constructed by explicitly assigning each field.  For example we might have an equivalence relation
+In Agda, records can be constructed by explicitly assigning each field.  For example we might have an equivalence relation
 
   record { refl = ...
          ; sym = ...
          ; trans = ... }
 
-It could be nice to borrow this syntax with the obvious desugaring.  If the clear ambiguity here is undesired the explicit syntax could require the type (or constructor) name
+It could be nice to borrow this syntax with the obvious desugaring.  If the clear ambiguity here is undesired, the explicit syntax could require the type (or constructor) name:
 
   record IsEquiv { ... }
 
