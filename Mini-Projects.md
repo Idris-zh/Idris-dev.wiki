@@ -18,3 +18,4 @@ For example:
  + A Presburger arithmetic solver.
  + Commutative ring rewriting.
 + Packaging for Mac, for ease of installation (ideally not requiring a Haskell platform installed)
++ Packaging for Windows
