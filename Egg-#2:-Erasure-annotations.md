@@ -1,17 +1,17 @@
 ### Outline
-* <a href="Erasure-annotations#motivation">Motivation</a>
-  * <a href="Erasure-annotations#we-need-erasure">We need erasure</a>
-  * <a href="Erasure-annotations#erasure-cannot-be-fully-automatic-idris">Erasure cannot be fully automatic</a>
-  * <a href="Erasure-annotations#prop-is-cumbersome-coq">Prop is cumbersome</a>
-  * <a href="Erasure-annotations#irrelevant-types-are-too-much-agda">Irrelevant types are too much</a>
-* <a href="Erasure-annotations#the-proposal-erasure-annotations">Erasure annotations</a>
-  * <a href="Erasure-annotations#what-they-look-like">What they look like</a>
-  * <a href="Erasure-annotations#what-they-mean">What they mean</a>
-  * <a href="Erasure-annotations#how-it-works">How it works</a>
-* <a href="Erasure-annotations#discussion">Discussion</a>
-  * <a href="Erasure-annotations#erasure-annotations-cannot-always-be-inferred">Erasure annotations cannot (always) be inferred</a>
-  * <a href="Erasure-annotations#implementation-considerations">Implementation considerations</a>
-  * <a href="Erasure-annotations#optional-extensions">Optional extensions</a>
+* <a href="Egg-%232:-Erasure-annotations#motivation">Motivation</a>
+  * <a href="Egg-%232:-Erasure-annotations#we-need-erasure">We need erasure</a>
+  * <a href="Egg-%232:-Erasure-annotations#erasure-cannot-be-fully-automatic-idris">Erasure cannot be fully automatic</a>
+  * <a href="Egg-%232:-Erasure-annotations#prop-is-cumbersome-coq">Prop is cumbersome</a>
+  * <a href="Egg-%232:-Erasure-annotations#irrelevant-types-are-too-much-agda">Irrelevant types are too much</a>
+* <a href="Egg-%232:-Erasure-annotations#the-proposal-erasure-annotations">Erasure annotations</a>
+  * <a href="Egg-%232:-Erasure-annotations#what-they-look-like">What they look like</a>
+  * <a href="Egg-%232:-Erasure-annotations#what-they-mean">What they mean</a>
+  * <a href="Egg-%232:-Erasure-annotations#how-it-works">How it works</a>
+* <a href="Egg-%232:-Erasure-annotations#discussion">Discussion</a>
+  * <a href="Egg-%232:-Erasure-annotations#erasure-annotations-cannot-always-be-inferred">Erasure annotations cannot (always) be inferred</a>
+  * <a href="Egg-%232:-Erasure-annotations#implementation-considerations">Implementation considerations</a>
+  * <a href="Egg-%232:-Erasure-annotations#optional-extensions">Optional extensions</a>
 
 ## Motivation
 
