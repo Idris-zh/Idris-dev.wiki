@@ -18,3 +18,9 @@ Community
 * [[Mini Projects]], for those interested in contributing
 * [[Libraries]], available elsewhere
 * [[Idris Developers Meeting, Nov 2013]]
+
+[[Feature proposals]] (or "dragon eggs")
+ * [[Egg #1: Error Reflection]]
+ * [[Egg #2: Erasure annotations]]
+ * [[Egg #3: Structured String Literals]]
+ * [[Egg #4: Agda style records and modules]]
