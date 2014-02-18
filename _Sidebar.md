@@ -2,9 +2,19 @@
 
 [[Language Features]]
 
+[[Manual]]
+
+[[Syntax Guide]]
+
+[[Unofficial FAQ]]
+
 Installation Instructions
 * [Mac OS X](https://github.com/idris-lang/Idris-dev/wiki/Idris-on-OS-X-using-Homebrew)
 * [Windows](https://github.com/idris-lang/Idris-dev/wiki/Idris-on-Windows)
 * [Ubuntu](https://github.com/idris-lang/Idris-dev/wiki/Idris-on-Ubuntu)
 * [Debian](https://github.com/idris-lang/Idris-dev/wiki/Idris-on-Debian)
 
+Community
+* [[Mini Projects]], for those interested in contributing
+* [[Libraries]], available elsewhere
+* [[Idris Developers Meeting, Nov 2013]]
