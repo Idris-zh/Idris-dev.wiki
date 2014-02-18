@@ -22,7 +22,7 @@ Community
 * [[The Zen of Idris]]
 * [[Profiling]]
 
-[[Feature proposals]] (or "dragon eggs")
+[[Feature proposals]] ("dragon eggs")
  * [[Egg #1: Error Reflection]]
  * [[Egg #2: Erasure annotations]]
  * [[Egg #3: Structured String Literals]]
