@@ -18,6 +18,9 @@ Community
 * [[Mini Projects]], for those interested in contributing
 * [[Libraries]], available elsewhere
 * [[Idris Developers Meeting, Nov 2013]]
+* [[Tutorial: Type Providers and Foreign Functions]]
+* [[The Zen of Idris]]
+* [[Profiling]]
 
 [[Feature proposals]] (or "dragon eggs")
  * [[Egg #1: Error Reflection]]
