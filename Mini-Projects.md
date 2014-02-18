@@ -1,6 +1,7 @@
 If you’re interested in contributing to Idris, there are several jobs and mini-projects which would help.
 For example:
 
++ Take a look at the tag "[low-hanging fruit](https://github.com/idris-lang/Idris-dev/issues?labels=Low+hanging+fruit&page=1&state=open)" in the issue tracker
 + Adding libraries and functions to the base package.
 + A `:search` function for the REPL, to find functions by name or by type (similar to [Hoogle](http://www.haskell.org/hoogle))
 + Improving the termination and productivity checkers. The current version works in principle, but has a number of issues which need addressing.
