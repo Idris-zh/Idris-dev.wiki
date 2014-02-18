@@ -1,0 +1,1 @@
+[Main page](https://github.com/idris-lang/Idris-dev/wiki)
