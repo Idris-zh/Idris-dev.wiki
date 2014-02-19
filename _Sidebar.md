@@ -18,6 +18,7 @@ Community
 * [[Mini Projects]], for those interested in contributing
 * [[Libraries]], available elsewhere
 * [[Idris Developers Meeting, Nov 2013]]
+* [[Idris Developers Meeting, April May 2014]]
 * [[Tutorial: Type Providers and Foreign Functions]]
 * [[The Zen of Idris]]
 * [[Profiling]]
