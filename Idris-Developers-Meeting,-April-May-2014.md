@@ -17,8 +17,16 @@ Space will be fairly limited, so if you plan to attend, please send an email to 
 
 Optionally, you can also add your name to the list below.
 
+There is no fee for participation, but you will be responsible for your own food and lodging.
+
 Attendees
 ---------
 
 Practicalities
 -------------
+
+If you don't have access to Eduroam, then we will need to create a guest account for you here at Chalmers so that you can access the wireless Internet. Please write to David if you need this.
+
+Inexpensive places to stay that are close to Chalmers include:
+ * [SGS Veckobostäder](http://www.sgsveckobostader.se/en/prices)
+ * [Göteborgs Vandrarhem](http://www.goteborgsvandrarhem.se) - remember sheets and towels
