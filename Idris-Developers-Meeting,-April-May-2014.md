@@ -37,6 +37,7 @@ Attendees
  * David Christiansen
  * Andrea Vezzosi (Saizan)
  * Víctor López Juan
+ * Baldur Blöndal
 
 Practicalities
 -------------
