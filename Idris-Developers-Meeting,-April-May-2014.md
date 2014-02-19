@@ -36,6 +36,7 @@ Attendees
 ---------
  * David Christiansen
  * Andrea Vezzosi (Saizan)
+ * Víctor López Juan
 
 Practicalities
 -------------
