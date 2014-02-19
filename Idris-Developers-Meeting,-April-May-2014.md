@@ -7,6 +7,12 @@ The meeting will take place in the D&IT building at Rännvägen 6 on the Jonhann
 
 Content
 -------
+### Tuesday, 29 April
+ * Introduction to dependent types and Idris for functional programmers
+### Wednesday, 30 April
+ * Evening: Walpurgis Night celebration in Gothenburg - go out and watch the festivities [Swedish description](http://sv.wikipedia.org/wiki/Valborgsm%C3%A4ssoafton)
+### Thursday, 1 May
+### Friday, 2 May
 
 Registration
 ------------
@@ -21,6 +27,7 @@ There is no fee for participation, but you will be responsible for your own food
 
 Attendees
 ---------
+ * David Christiansen
 
 Practicalities
 -------------
