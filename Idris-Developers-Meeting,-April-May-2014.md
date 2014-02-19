@@ -33,6 +33,7 @@ There is no fee for participation, but you will be responsible for your own food
 Attendees
 ---------
  * David Christiansen
+ * Andrea Vezzosi (Saizan)
 
 Practicalities
 -------------
