@@ -9,7 +9,9 @@ Content
 -------
 ### Tuesday, 29 April
 
- * Introduction to dependent types and Idris for functional programmers
+Tutorials:
+ * Introduction to dependent types and Idris for functional programmers - David Christiansen
+ * Idris for Agda users - Andrea Vezzosi and David Christiansen
 
 ### Wednesday, 30 April
 
