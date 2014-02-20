@@ -40,6 +40,7 @@ Attendees
  * Baldur Blöndal
  * Jean-Louis Giordano
  * Tim Dysinger (confirming in the next 48 hours)
+ * Edwin Brady (not Tuesday)
 
 Practicalities
 -------------
