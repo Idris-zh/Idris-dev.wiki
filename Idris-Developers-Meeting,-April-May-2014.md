@@ -38,6 +38,7 @@ Attendees
  * Andrea Vezzosi (Saizan)
  * Víctor López Juan
  * Baldur Blöndal
+ * Jean-Louis Giordano
 
 Practicalities
 -------------
