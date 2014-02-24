@@ -41,6 +41,7 @@ Attendees
  * Jean-Louis Giordano
  * Tim Dysinger (confirming in the next 48 hours)
  * Edwin Brady (not Tuesday)
+ * Jan de Muijnck-Hughes
 
 Practicalities
 -------------
