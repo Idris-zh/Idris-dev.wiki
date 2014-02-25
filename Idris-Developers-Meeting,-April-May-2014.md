@@ -12,6 +12,7 @@ Content
 Tutorials:
  * Introduction to dependent types and Idris for functional programmers - David Christiansen
  * Idris for Agda users - Andrea Vezzosi and David Christiansen
+ * Idris in the browser - raichoo
 
 ### Wednesday, 30 April
 
