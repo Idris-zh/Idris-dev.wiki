@@ -11,4 +11,6 @@ The first step in profiling the generated code is to compile it with instrumenta
 When the program is run, it will create a file called `gmon.out` with the profile data. To view this in a human-readable form, use
 `gprof program gmon.out | less`.
 
+Alternatively, compile the C code with `gcc -g` and then use Valgrind with the callgrind tool.
+
 If you want a better idea of what the functions in the profile are doing, run Idris with two extra options: `--dumpcases FILE` and `--dumpdefuns FILE`, which causes intermediate language expressions to get dumped to files which can be examined.
