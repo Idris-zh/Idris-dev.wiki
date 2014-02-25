@@ -44,6 +44,7 @@ Attendees
  * Edwin Brady (not Tuesday)
  * Jan de Muijnck-Hughes
  * Cezar Ionescu
+ * raichoo (Hopefully this time!)
 
 Practicalities
 -------------
