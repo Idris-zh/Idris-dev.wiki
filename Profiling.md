@@ -1,4 +1,9 @@
 # Profiling the Idris compiler
+
+First, you need to have Idris _and all dependencies_ compiled with profiling support. To do this, enable the lines `library-profiling: True` and `executable-profiling: True` in `~/.cabal/config` before installing everything. Alternatively, always pass Cabal the `--enable-executable-profiling` and `--enable-library-profiling` flags.
+
+The next step is to run Idris with the flags `+RTS -P`.
+
 # Profiling generated C code
 
 The first step in profiling the generated code is to compile it with instrumentation. This is done by passing GCC the option `-pg`.  A way to have Idris do this for you is to set the environment variable `IDRIS_CC` to `gcc -pg`. Example:
