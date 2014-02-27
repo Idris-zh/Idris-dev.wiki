@@ -45,6 +45,7 @@ Attendees
  * Jan de Muijnck-Hughes
  * Cezar Ionescu
  * raichoo (Hopefully this time!)
+ * Andreas Reuleaux
 
 Practicalities
 -------------
