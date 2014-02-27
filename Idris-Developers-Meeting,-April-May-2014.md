@@ -46,7 +46,7 @@ Attendees
  * Cezar Ionescu
  * raichoo (Hopefully this time!)
  * Andreas Reuleaux
- * Daniel Öberg
+ * Daniel Öberg (Tuesday and Wednesday)
 
 Practicalities
 -------------
