@@ -48,6 +48,12 @@ Attendees
  * Andreas Reuleaux
  * Daniel Öberg (Tuesday and Wednesday)
 
+Community Discussions
+----------------------
+ * What is 1.0? (revisit from last meeting)
+ * How can we get better documentation?
+ * How can we de-bottleneck Edwin?
+
 Practicalities
 -------------
 
