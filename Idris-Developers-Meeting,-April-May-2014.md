@@ -47,6 +47,7 @@ Attendees
  * raichoo (Hopefully this time!)
  * Andreas Reuleaux
  * Daniel Öberg (Tuesday and Wednesday)
+ * Ahmad Salim Al-Sibahi (Wednesday-Thursday, tentative)
 
 Community Discussions
 ----------------------
