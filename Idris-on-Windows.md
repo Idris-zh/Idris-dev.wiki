@@ -30,7 +30,7 @@ Note: The LLVM build process requires Python 2 to be in PATH
 3. Using a MSYS shell, `cd` to `llvm-build` and run `../llvm-3.3.src/configure && make && make install`
 
 ### Install Boehm GC
-1. Download [the latest Boehm GC source](http://www.hpl.hp.com/personal/Hans_Boehm/gc/gc_source/gc.tar.gz) and extract it.
+1. Download [the latest Boehm GC source](http://www.hboehm.info/gc/gc_source/gc.tar.gz) and extract it.
 2. In the same directory you extracted it to, create a directory named `gc-build`
 3. Using a MSYS shell, `cd` to `gc-build` and run `../gc-7.2/configure && make && make install` (where 7.2 is the current version number)
 
