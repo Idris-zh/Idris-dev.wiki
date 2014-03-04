@@ -49,6 +49,7 @@ Attendees
  * Daniel Öberg (Tuesday and Wednesday)
  * Ahmad Salim Al-Sibahi (Wednesday-Thursday, tentative)
  * Paul Koerbitz
+ * Evgeny Kotelnikov
 
 Community Discussions
 ----------------------
