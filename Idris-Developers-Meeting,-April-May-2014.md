@@ -40,7 +40,7 @@ Attendees
  * Víctor López Juan
  * Baldur Blöndal
  * Jean-Louis Giordano
- * Tim Dysinger (confirming in the next 48 hours)
+ * Tim Dysinger (hopeful)
  * Edwin Brady (not Tuesday)
  * Jan de Muijnck-Hughes
  * Cezar Ionescu
