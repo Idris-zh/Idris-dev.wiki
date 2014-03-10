@@ -3,6 +3,7 @@ For example:
 
 + Adding libraries and functions to the base package.
 + A `:search` function for the REPL, to find functions by name or by type (similar to [Hoogle](http://www.haskell.org/hoogle))
++ Compiler support for "go to definition" in editors
 + Improving the termination and productivity checkers. The current version works in principle, but has a number of issues which need addressing.
 + Expanding the tutorial with detailed examples and exercises (or even writing a new one)
 + Investigating and fixing the reports on the issue tracker ([low-hanging fruit](https://github.com/idris-lang/Idris-dev/issues?labels=Low+hanging+fruit&page=1&state=open) designates issues that we believe to be easier than others)
