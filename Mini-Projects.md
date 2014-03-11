@@ -20,3 +20,4 @@ For example:
  + Commutative ring rewriting.
 + Packaging for Mac, for ease of installation (ideally not requiring a Haskell platform installed)
 + Packaging for Windows
++ Create Idris versions of toy programs for [the benchmark game](http://benchmarksgame.alioth.debian.org/)
