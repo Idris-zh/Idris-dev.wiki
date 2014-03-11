@@ -56,6 +56,13 @@ Community Discussions
  * What is 1.0? (revisit from last meeting)
  * How can we get better documentation?
  * How can we de-bottleneck Edwin?
+ * Release cadence for `Idris` and important related tooling and documentation.
+
+Aims and Objectives
+--------------------
+High level goals for the Hackathon.
+
+ * New community led document that presents `Idris` in styles similar to that of both the Hutton and LYAH books.
 
 Practicalities
 -------------
