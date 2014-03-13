@@ -23,7 +23,7 @@ A type provider is simply an IO action that returns a value of this type:
 ```
 data Provider a = Provide a | Error String
 ```
-Look familiar? `Provider` is just `Either a String`, given a slightly more
+Looks familiar? `Provider` is just `Either a String`, given a slightly more
 descriptive name.
 
 Remember though, type providers we use in our program must be IO actions.
