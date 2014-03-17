@@ -4,7 +4,8 @@ Here are some third-party libraries for Idris:
 
 | Package              | Description                                         | Repository    |
 | -------------------- | --------------------------------------------------- | ------------- |
-| Lightyear            | Parser combinators                                  | [ziman/lightyear](https://github.com/ziman/lightyear)     |
+| Lightyear            | Parser combinators                                  | [ziman/lightyear](https://github.com/ziman/lightyear)            |
+| idris-monadic-parser | A lightweight alternative                           | [tauli/idris-monadic-parser](https://github.com/tauli/idris-monadic-parser) |
 
 ### Bindings
 
