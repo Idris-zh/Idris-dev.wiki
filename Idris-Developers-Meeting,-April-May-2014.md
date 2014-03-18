@@ -3,7 +3,7 @@ There will be an Idris Developers Meeting at Chalmers in Gothenburg, Sweden from
 
 Location
 --------
-The meeting will take place in the D&IT building at Rännvägen 6 on the Jonhanneberg campus. Watch this space for specific details about room bookings.
+The meeting will take place in the D&IT building at [Rännvägen 6 on the Jonhanneberg campus](http://goo.gl/maps/HWB1V). Watch this space for specific details about room bookings.
 
 Content
 -------
