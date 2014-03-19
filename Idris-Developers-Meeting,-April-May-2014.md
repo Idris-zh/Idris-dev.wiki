@@ -50,6 +50,7 @@ Attendees
  * Ahmad Salim Al-Sibahi (Wednesday-Thursday, tentative)
  * Paul Koerbitz
  * Evgeny Kotelnikov
+ * Carlo Hamalainen (Tuesday and perhaps Wednesday)
 
 Community Discussions
 ----------------------
