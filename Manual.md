@@ -115,6 +115,97 @@ Arguments:
         __pi_arg1 : a -> m b
 ````
 
+### Finding things
+The command `:apropos` searches names, types, and documentation for some string, and prints the results.
+For example:
+````
+Idris> :apropos eq
+eqPtr : Ptr -> Ptr -> IO Bool
+
+
+eqSucc : (left : Nat) -> (right : Nat) -> (left = right) -> S left = S right
+S preserves equality
+
+lemma_both_neq : ((x = x') -> _|_) -> ((y = y') -> _|_) -> ((x, y) = (x', y')) -> _|_
+
+
+lemma_fst_neq_snd_eq : ((x = x') -> _|_) -> (y = y') -> ((x, y) = (x', y)) -> _|_
+
+
+lemma_snd_neq : (x = x) -> ((y = y') -> _|_) -> ((x, y) = (x, y')) -> _|_
+
+
+lemma_x_eq_xs_neq : (x = y) -> ((xs = ys) -> _|_) -> (x :: xs = y :: ys) -> _|_
+
+
+lemma_x_neq_xs_eq : ((x = y) -> _|_) -> (xs = ys) -> (x :: xs = y :: ys) -> _|_
+
+
+lemma_x_neq_xs_neq : ((x = y) -> _|_) -> ((xs = ys) -> _|_) -> (x :: xs = y :: ys) -> _|_
+
+
+prim__eqB16 : Bits16 -> Bits16 -> Int
+
+prim__eqB16x8 : Bits16x8 -> Bits16x8 -> Bits16x8
+
+prim__eqB32 : Bits32 -> Bits32 -> Int
+
+prim__eqB32x4 : Bits32x4 -> Bits32x4 -> Bits32x4
+
+prim__eqB64 : Bits64 -> Bits64 -> Int
+
+prim__eqB64x2 : Bits64x2 -> Bits64x2 -> Bits64x2
+
+prim__eqB8 : Bits8 -> Bits8 -> Int
+
+prim__eqB8x16 : Bits8x16 -> Bits8x16 -> Bits8x16
+
+prim__eqBigInt : Integer -> Integer -> Int
+
+prim__eqChar : Char -> Char -> Int
+
+prim__eqFloat : Float -> Float -> Int
+
+prim__eqInt : Int -> Int -> Int
+
+prim__eqString : String -> String -> Int
+
+prim__syntactic_eq : (a : Type) -> (b : Type) -> (x : a) -> (y : b) -> Maybe (x = y)
+
+sequence : Traversable t => Applicative f => (t (f a)) -> f (t a)
+
+
+sequence_ : Foldable t => Applicative f => (t (f a)) -> f ()
+
+
+Eq : Type -> Type
+The Eq class defines inequality and equality.
+
+GTE : Nat -> Nat -> Type
+Greater than or equal to
+
+LTE : Nat -> Nat -> Type
+Proofs that n is less than or equal to m
+
+gte : Nat -> Nat -> Bool
+Boolean test than one Nat is greater than or equal to another
+
+lte : Nat -> Nat -> Bool
+Boolean test than one Nat is less than or equal to another
+
+ord : Char -> Int
+Convert the number to its ASCII equivalent.
+
+replace : (x = y) -> (P x) -> P y
+Perform substitution in a term according to some equality.
+
+sym : (l = r) -> r = l
+Symmetry of propositional equality
+
+trans : (a = b) -> (b = c) -> a = c
+Transitivity of propositional equality
+````
+
 ### Loading and reloading Idris code
 The command `:l File.idr` will load File.idr into the currently-running REPL, and `:r` will reload the last file that was loaded.
 
