@@ -4,6 +4,8 @@
 
 [[Manual]]
 
+[[Documenting Idris Code]]
+
 [[Syntax Guide]]
 
 [[Unofficial FAQ]]
