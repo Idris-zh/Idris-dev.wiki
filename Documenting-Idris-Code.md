@@ -1,24 +1,27 @@
 Here we document how `Idris` code can be documented.
 
-## Standard Comments 
+## Comments 
 
-`Idris` has inherited standard Haskell style comments of the form `--` and `{--}`.
-These can be used to comment out lines of code or provide simple documentation of Idris code.
+Use comments to explain why code is written the way that it is.
+Idris's comment syntax is the same as that of Haskell:  lines beginning with `--` are comments, and regions bracketed by `{-` and `-}` are comments even if they extend across multiple lines.
+These can be used to comment out lines of code or provide simple documentation for the readers of Idris code.
 
 ## Inline Documentation
-`Idris` also supports a comprehensive and rich inline syntax for `Idris` code to be generated.
-This syntax also allows for named parameters and variables within type signatures to be individually annotated using a syntax similar to that of Javadoc parameter annotations.
+Idris also supports a comprehensive and rich inline syntax for Idris code to be generated.
+This syntax also allows for named parameters and variables within type signatures to be individually annotated using a syntax similar to Javadoc parameter annotations.
 
-Documentation will now always come before the thing being documented.
-Never after.
-Inline documentation applies to either top-level declarations or to constructors. Any arguments that are documented get their documentation by being referred to by name.
+Documentation always comes before the declaration being documented.
+Inline documentation applies to either top-level declarations or to constructors.
+Documentation for specific arguments to constructors, type constructors, or functions can be associated with these arguments using their names.
 
-The syntax for such inline documentation is three pipe symbols `|||`.
-Annotations are the same as with Javadoc annotations, that is for the named parameter `(n:Type)`, the corresponding annotation is `||| @ n Some description` that is placed before the declaration.
+The inline documentation for a declaration is an unbroken string of lines, each of which begins with `|||` (three pipe symbols).
+The first paragraph of the documentation is taken to be an overview, and in some contexts, only this overview will be shown.
+After the documentation for the declaration as a whole, it is possible to associate documetation with specific named parameters, which can either be explicitly name or the results of converting free variables to implicit parameters.
+Annotations are the same as with Javadoc annotations, that is for the named parameter `(n : T)`, the corresponding annotation is `||| @ n Some description` that is placed before the declaration.
 
-These inline comments also allow for markdown syntax to be used to provide richer styled documentation.
-
+Documentation is written in Markdown, though not all contexts will display all possible formatting (for example, images are not displayed when viewing documentation in the REPL, and only some terminals render italics correctly).
 A comprehensive set of examples is given below.
+
 ```
 module Docs
 
@@ -65,13 +68,11 @@ data Term : (ctxt : Vect n Ty) -> (ty : Ty) -> Type where
   ||| Function application
   ||| @ f the function to apply
   ||| @ x the argument
-  App : {ctxt : Vect n Ty} -> (f : Term ctxt (ARR t1 t2)) -> (x : Term
-ctxt t1) -> Term ctxt t2
+  App : {ctxt : Vect n Ty} -> (f : Term ctxt (ARR t1 t2)) -> (x : Term ctxt t1) -> Term ctxt t2
 
   ||| Lambda
   ||| @ body the function body
-  Lam : {ctxt : Vect n Ty} -> (body : Term (t1::ctxt) t2) -> Term ctxt
-(ARR t1 t2)
+  Lam : {ctxt : Vect n Ty} -> (body : Term (t1::ctxt) t2) -> Term ctxt (ARR t1 t2)
 
   ||| Variables
   ||| @ i de Bruijn index
