@@ -21,3 +21,4 @@ For example:
 + Packaging for Mac, for ease of installation (ideally not requiring a Haskell platform installed)
 + Packaging for Windows
 + Create Idris versions of toy programs for [the benchmark game](http://benchmarksgame.alioth.debian.org/)
++ Implement something like Interlisp's DWIM for fixing type errors
