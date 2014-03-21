@@ -25,8 +25,13 @@ A comprehensive set of examples is given below.
 ```
 module Docs
 
-||| Add some numbers
-||| More docs
+||| Add some numbers.
+|||
+||| Addition is really great. This paragraph is not part of the overview.
+||| Still the same paragraph. Lists are also nifty:
+||| * Really nifty!
+||| * Yep!
+||| * The name `add` is a **bold** choice
 ||| @ n is the recursive param
 ||| @ m is not
 add : (n, m : Nat) -> Nat
