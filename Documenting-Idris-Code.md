@@ -1,4 +1,4 @@
-Here we document how `Idris` code can be documented.
+Here we document how Idris code can be documented.
 
 ## Comments 
 
