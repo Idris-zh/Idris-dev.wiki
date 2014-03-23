@@ -3,6 +3,7 @@ This page lists all of Idris' language features, with (eventually) brief notes a
 ## Core language features
 
 * Full-spectrum dependent types
+* Strict evaluation (plus `Lazy : Type -> Type` type constructor for explicit laziness)
 * Lambda, Pi (forall), Let bindings
 * Pattern matching definitions
 * Export modifiers `public`, `abstract`, `private`
@@ -26,6 +27,7 @@ This page lists all of Idris' language features, with (eventually) brief notes a
 * Inline proof/tactic scripts
 * Implicit coercion
 * `codata`
+  + Also `Inf : Type -> Type` type constructor for mixed data/codata. In fact `codata` is implemented by putting recusive arguments under `Inf`.
 * `syntax` rules for defining pattern and term syntactic sugar
 
 ### Namespaces and type-directed disambiguation
