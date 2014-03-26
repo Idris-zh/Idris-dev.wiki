@@ -52,6 +52,20 @@ For now, however, I would prefer not to allow arbitrary unicode symbols in opera
 
 **Can I have lazy evaluation if I want it?**
 
+Idris has typed laziness as of Februrary 2014. As stated in an [email by Edwin Brady](https://groups.google.com/forum/#!topic/idris-lang/cpKH8-QY0TI)
+
+It is defined like so:
+```{idris}
+data Lazy : Type -> Type where
+     Delay : (val : a) -> Lazy a
+
+Force : Lazy a -> a
+Force (Delay x) = x
+```
+
+Fortunately, Force and Delay can be left implicit - the elaborator knows about 'Lazy' and will insert Force and Delay as necessary to make a term well-typed. This means that in most cases you won't have to do anything special.
+
+Idris used to have laziness annotations:
 In a function declaration, a parameter can be made lazy be prefixing it with | (pipe character).  For example,
 
     or : Bool -> |Bool -> Bool
