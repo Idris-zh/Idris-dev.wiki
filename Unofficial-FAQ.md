@@ -1,5 +1,25 @@
 Based on conversations from the #idris IRC channel.
 
+**Can I do type aliases in `Idris`?**
+
+Yes, yes you can!
+
+Within `Idris`, types are a first class language construct and can be manipulated like any other value. 
+This makes the creation of type aliases rather simple.
+You define a new variable that represents the type.
+For example, the following `Haskell` code
+
+```{haskell}
+type Foo = Integer
+```
+
+can be replicated in `Idris` as:
+
+```{idris}
+foo : Type
+foo = Integer
+```
+
 **Where is the official FAQ?**
 
 * http://idris-lang.org/documentation/faq
