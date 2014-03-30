@@ -4,8 +4,8 @@ If you know of a resource that hasn't been linked here please add it.
 **Disclaimer** some of these materials were developed referencing earlier versions of `Idris`.
 Things change, so please bear this in mind when consuming the material. Where possible the most suitable released version (on hackage) of `Idris` used has been referenced.
 
-| Title                | Description                                         | Version of `Idris`    | Date |
-| -------------------- | --------------------------------------------------- | --------------------- | ---- |
+| Title                | Description                                         | Date | Version of `Idris` |
+| -------------------- | --------------------------------------------------- | ---- | ------------------ |
 | [Dependently Typed Programming in Idris: A Demo](http://bmsherman.github.io/idris-drc-3-26-14/) | David Christiansen gave a talk at a Haskell DC meet-up. | 2014-03-26 | 0.9.12 |
 | [Idris: General Purpose Programming with Dependent Types](http://youtu.be/vkIlW797JN8) | Edwin Brady gave a talk at a Haskell London meet-up. | 2014-01-20 | 0.9.10 |
 | [Scala vs. Idris](http://www.infoq.com/presentations/scala-idris) | Miles Sabin and Edwin Brady exemplify what can be done with a language with dependent types, what are the limitations and what could be done in the future when dependent types reach maturity. | 2013-09-20 | 0.9.9.1 |
