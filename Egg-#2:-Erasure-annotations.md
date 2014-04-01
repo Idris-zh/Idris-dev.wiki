@@ -1,4 +1,7 @@
+> <b>Please note</b>: The point of dots is not marking data as erased. The point of dots is to keep you from using it so that it can get recognised as unused and hence erased.
+
 ### Outline
+
 * <a href="Egg-%232:-Erasure-annotations#motivation">Motivation</a>
   * <a href="Egg-%232:-Erasure-annotations#we-need-erasure">We need erasure</a>
   * <a href="Egg-%232:-Erasure-annotations#erasure-cannot-be-fully-automatic-idris">Erasure cannot be fully automatic</a>
