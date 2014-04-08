@@ -47,7 +47,7 @@ Attendees
  * raichoo (Hopefully this time!)
  * Andreas Reuleaux
  * Daniel Öberg (Tuesday and Wednesday)
- * Ahmad Salim Al-Sibahi (Wednesday-Thursday, tentative)
+ * Ahmad Salim Al-Sibahi (Wednesday-Thursday)
  * Paul Koerbitz
  * Evgeny Kotelnikov
  * Carlo Hamalainen (Tuesday and perhaps Wednesday)
