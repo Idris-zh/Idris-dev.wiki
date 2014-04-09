@@ -1,5 +1,9 @@
 Based on conversations from the #idris IRC channel.
 
+### How does the Javascript back-end work?
+
+It's covered in section 12.6 JavaScript Target of the tutorial. Some [javascript notes](JavscriptNotes) are in the works.
+
 **Is there some documentation for the standard lib? List of functions?**
 
 Unfortunately, the default prelude and shipped packages for `Idris` are not necessarily complete with regards to documentation.
