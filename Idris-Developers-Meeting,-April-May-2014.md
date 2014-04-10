@@ -51,6 +51,8 @@ Attendees
  * Paul Koerbitz
  * Evgeny Kotelnikov
  * Carlo Hamalainen (Tuesday and perhaps Wednesday)
+ * Patrik Jansson (Wednesday-Friday)
+ * Nicola Botta
 
 Community Discussions
 ----------------------
