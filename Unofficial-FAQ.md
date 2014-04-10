@@ -241,6 +241,12 @@ Because Monad inherits from Applicative, some duplicated operations are not pres
 
 Idris supports type checking and using incomplete functions at the REPL to better aid the interactive development process, similarly to functions with meta-variables. However, it is still not possible to compile those incomplete programs (as expected).
 
+**Why do I have to use the `compute` tactic manually?**
+```
+12:49 CEST < edwinb> you might want a different form before you do a rewrite
+12:49 CEST < edwinb> you can also use 'equiv'
+```
+
 ***Building Idris***
 
 **Can Idris be built without the LLVM backend?**
