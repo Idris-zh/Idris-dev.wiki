@@ -76,4 +76,6 @@ Inexpensive places to stay that are close to Chalmers include:
  * [SGS Veckobostäder](http://www.sgsveckobostader.se/en/prices)
  * [Göteborgs Vandrarhem](http://www.goteborgsvandrarhem.se) - remember sheets and towels
 
+Also, many participants have booked rooms at [Panorama](https://www.nordicchoicehotels.com/quality/quality-hotel-panorama1/).
+
 If you would like to stay at a proper hotel, it may be possible to get you a better rate. Contact David for details.
