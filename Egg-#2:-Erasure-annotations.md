@@ -1,4 +1,4 @@
-<b>This page has been obsoleted by [the new guide](https://github.com/idris-lang/Idris-dev/wiki/Erasure-by-usage-analysis).</b>
+<blockquote><b>This page has been obsoleted by [the new guide](https://github.com/idris-lang/Idris-dev/wiki/Erasure-by-usage-analysis).</b></blockquote>
 
 ### Outline
 
