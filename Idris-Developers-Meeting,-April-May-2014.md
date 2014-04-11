@@ -53,6 +53,7 @@ Attendees
  * Carlo Hamalainen (Tuesday and perhaps Wednesday)
  * Patrik Jansson (Wednesday-Friday)
  * Nicola Botta
+ * Andreas Abel
 
 Community Discussions
 ----------------------
