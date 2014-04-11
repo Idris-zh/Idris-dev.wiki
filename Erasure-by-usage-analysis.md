@@ -12,18 +12,20 @@ For example, in the above snippet, the second argument is a proof, which is used
 
 However, sometimes we want to erase *indices* and this is where the traditional approaches stop being useful, mainly for reasons described in the [original proposal](https://github.com/idris-lang/Idris-dev/wiki/Egg-%232%3A-Erasure-annotations#prop-is-cumbersome-coq).
 ```Haskell
-unzipPairs : {n : Nat} -> Vect (n * 2) a -> (Vect n a, Vect n a)
-unzipPairs [] = ([] , [])
-unzipPairs (x :: y :: rest) with (unzipPairs rest)
+uninterleave : {n : Nat} -> Vect (n * 2) a -> (Vect n a, Vect n a)
+uninterleave [] = ([] , [])
+uninterleave (x :: y :: rest) with (unzipPairs rest)
   | (xs, ys) = (x :: xs, y :: ys)
 ```
-Notice that in this case, the second argument is the important one and we would like to get rid of the `n` instead.
+Notice that in this case, the second argument is the important one and we would like to get rid of the `n` instead, although the shape of the program is generally the same as in the previous case.
 
-There are methods described by Brady and McBride in [<a href="#References">BMM04</a>] to remove the indices from data structures but often we want to erase them altogether, from the whole program.
+There are methods described by Brady and McBride in [<a href="#References">BMM04</a>] to remove the indices from data structures, exploiting the fact that functions operating on them either already have a copy of the appropriate index or the index can be quickly reconstructed if needed. However, we often want to erase the indices altogether, from the whole program, even in those cases where reconstruction is not possible.
 
 The following two sections describe two cases where doing so improves the runtime performance asymptotically.
 
 #### Binary numbers
+
+* O(n) instead of O(log n)
 
 Consider the following `Nat`-indexed type family representing binary numbers:
 ```haskell
@@ -54,7 +56,26 @@ One could argue that Idris in fact compiles `Nat`s via GMP but that's a moot poi
 
 This ought not to be the case since the `Nat`s are never used at runtime and they are only there for typechecking purposes. Hence we should get rid of them and get runtime code similar to what a Haskell programmer would write.
 
-#### U-lists
+#### U-views of lists
+* O(n²) instead of O(n)
+
+Consider the type of U-views of lists:
+```haskell
+data U : List a -> Type where
+  nil : U []
+  one : (z : a) -> U [z]
+  two : {xs : List a} -> (x : a) -> (u : U xs) -> (y : a) -> U (x :: xs ++ [y])
+```
+For better intuition, the shape of the U-view of `[x₀,x₁,x₂,z,y₂,y₁,y₀]` looks like this:
+```text
+  x₀   y₀    (two)
+  x₁   y₁    (two)
+  x₂   y₂    (two)
+     z       (one)
+```
+When recursing over this structure, the values of `xs` range over `[x₀,x₁,x₂,z,y₂,y₁,y₀]`, `[x₁,x₂,z,y₂,y₁]`, `[x₂,z,y₂]`, `[z]`. No matter whether these lists are stored or built on demand, they take up a quadratic amount of memory (because they cannot share nodes), and hence it takes a quadratic amount of time just to build values of this index alone.
+
+But the reasonable expectation is that operations with U-views take linear time — so we need to erase the index `xs` if we want to achieve this goal.
 
 ### Changes to the language
 
@@ -67,4 +88,4 @@ This ought not to be the case since the `Nat`s are never used at runtime and the
 ### FAQ
 
 ### References
-[BMM04]: Edwin Brady, Conor McBride, James McKinna: [Inductive families need not store their indices](http://citeseerx.ist.psu.edu/viewdoc/summary;jsessionid=1F796FCF0F2C4C535FC70F62BE2FB821?doi=10.1.1.62.3849)
+[BMM04] Edwin Brady, Conor McBride, James McKinna: [Inductive families need not store their indices](http://citeseerx.ist.psu.edu/viewdoc/summary;jsessionid=1F796FCF0F2C4C535FC70F62BE2FB821?doi=10.1.1.62.3849)
