@@ -79,9 +79,21 @@ But the reasonable expectation is that operations with U-views take linear time 
 
 ### Changes to Idris
 
-* usage analysis
-* erasure
-* `--warnreach`
+Usage analysis is run at every compilation and its outputs are used for various purposes. This is actually invisible to the user but it's a relatively big and important change, which enables the new features.
+
+Everything that is found to be unused is erased. No annotations are needed, just don't use the thing and it will vanish from the generated code. However, if you wish, you can use the dot annotations to get a warning if the thing is accidentally used.
+
+Unused "things" include:
+* function arguments
+* data constructor fields (including record fields and dictionary fields of class instances)
+
+For example, `Either` often compiles to the same runtime representation as `Bool`. Constructor field removal sometimes combines with the newtype optimisation to have quite a strong effect.
+
+There is a new compiler option `--warnreach`, which will enable warnings coming from erasure. Since we have full usage analysis, we can compile even those programs that violate erasure annotations -- it's just that the binaries may run slower than expected. The warnings will be enabled by default in future versions of Idris (and possibly turned to errors). However, in this transitional period, we chose to keep them on-demand to avoid confusion until better documentation is written.
+
+Case-tree elaboration tries to avoid using dotted "things" whenever possible. (NB. This is not yet perfect and it's being worked on: https://gist.github.com/ziman/10458331)
+
+Postulates are no longer required to be collapsible. They are now required to be _unused_ instead.
 
 ### Changes to the language
 
@@ -94,12 +106,9 @@ data Bin : Nat -> Type where
 ```
 If these fields are found to be used at runtime, the dots will trigger a warning (with `--warnreach`).
 
-Note that free (unbound) implicits are dotted by default so the above is equivalent to:
+Note that free (unbound) implicits are dotted by default so, for example, the constructor `O` can be defined as:
 ```haskell
-data Bin : Nat -> Type where
-  N : Bin 0
   O : Bin n -> Bin (0 + 2*n)
-  I : Bin n -> Bin (1 + 2*n)
 ```
 and this is actually the preferred form.
 
@@ -113,7 +122,42 @@ and free implicits are automatically dotted here, too.
 
 ### What it means
 
+Dot annotations serve two purposes:
+* influence case-tree elaboration to avoid dotted variables
+* trigger warnings when a dotted variable is used
+
+However, there's no direct connection between being dotted and being erased. The compiler erases everything it can, dotted or not. The dots are there mainly to help the programmer (and the compiler) refrain from using the values they want to erase.
+
 ### How to use it
+
+Ideally, few or no extra annotations are needed -- in practice, it turns out that having free implicits automatically dotted is enough to get good erasure.
+
+However, those programs that have been written without runtime behaviour in mind, will need some help to get in the form that compiles to a reasonable binary. Generally, it's sufficient to follow erasure warnings (which may be sometimes unhelpful at the moment).
+
+### Benchmarks
+
+https://github.com/ziman/idris-benchmarks
+
+It can be clearly seen that the asymptotic performance gain is there.
+
+In the benchmark `002-add-bins`, non-tail recursion overflows the stack before we get to values long enough to demonstrate the difference. It also shows that the GMP naturals are quite performant.
+
+### Shortcomings
+
+You can't get warnings in libraries because usage analysis starts from `Main.main`. This will be solved by the planned `%default_usage` pragma.
+
+Usage warnings are quite bad and unhelpful at the moment. We should include more information and at least translate argument numbers to their names.
+
+There is no decent documentation yet. This wiki page is the first one.
+
+There is no generally accepted terminology. We switch between "dotted", "unused", "erased", "irrelevant" and it's hard to find 
+
+* non-separated dependent pairs
+* case-tree building
+
+### Planned features
+
+* %default_usage used/unused
 
 ### Troubleshooting
 
