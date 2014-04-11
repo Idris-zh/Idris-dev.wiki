@@ -170,6 +170,9 @@ Typeclass methods are considered to be using the union of all their implementati
 * my program is slower
 * bad case tree
 * unhelpful warnings
+* there should be no warnings here
+  * currently imperfect case-tree elaboration
+  * non-total functions
 
 ### FAQ
 
