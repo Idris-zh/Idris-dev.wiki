@@ -77,13 +77,49 @@ When recursing over this structure, the values of `xs` range over `[x₀,x₁,x�
 
 But the reasonable expectation is that operations with U-views take linear time — so we need to erase the index `xs` if we want to achieve this goal.
 
+### Changes to Idris
+
+* usage analysis
+* erasure
+* `--warnreach`
+
 ### Changes to the language
+
+You can use dots to mark fields that are not intended to be used at runtime.
+```haskell
+data Bin : Nat -> Type where
+  N : Bin 0
+  O : .{n : Nat} -> Bin n -> Bin (0 + 2*n)
+  I : .{n : Nat} -> Bin n -> Bin (1 + 2*n)
+```
+If these fields are found to be used at runtime, the dots will trigger a warning (with `--warnreach`).
+
+Note that free (unbound) implicits are dotted by default so the above is equivalent to:
+```haskell
+data Bin : Nat -> Type where
+  N : Bin 0
+  O : Bin n -> Bin (0 + 2*n)
+  I : Bin n -> Bin (1 + 2*n)
+```
+and this is actually the preferred form.
+
+If you have a free implicit which is meant to be used at runtime, you have to change it into a dotted `.{bound : implicit}`.
+
+You can also put dots in types of functions to get more guarantees.
+```haskell
+half : (n : Nat) -> .(pf : Even n) -> Nat
+```
+and free implicits are automatically dotted here, too.
 
 ### What it means
 
 ### How to use it
 
 ### Troubleshooting
+
+* my program is slower
+* bad case tree woo
+* unhelpful warnings
 
 ### FAQ
 
