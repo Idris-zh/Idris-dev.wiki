@@ -150,22 +150,30 @@ Usage warnings are quite bad and unhelpful at the moment. We should include more
 
 There is no decent documentation yet. This wiki page is the first one.
 
-There is no generally accepted terminology. We switch between "dotted", "unused", "erased", "irrelevant" and it's hard to find 
+There is no generally accepted terminology. We switch between "dotted", "unused", "erased", "irrelevant", "inaccessible", while each has a slightly different meaning. We need more consistent and understandable naming.
 
-* non-separated dependent pairs
-* case-tree building
+If the same type is used in both erased and non-erased context, it will retain its fields to accomodate the least common denominator -- the non-erased context. This is particularly troublesome in the case of the type of (dependent) pairs, where it actually means that no erasure will be performed. We should probably locate disjoint uses of data types and split them into "sub-types".
+
+Case-tree building does not avoid dotted values coming from pattern-matched constructors (https://gist.github.com/ziman/10458331). This is to be fixed soon.
+
+Higher-order function arguments and opaque functional variables are considered to be using all their arguments.
+
+Typeclass methods are considered to be using the union of all their implementations. In other words, an argument of a method is unused only if it is unused in every implementation of the method that occurs in the program.
 
 ### Planned features
 
-* %default_usage used/unused
+* compiler pragma: `%default_usage used/unused`
+* fixes to the above problems
 
 ### Troubleshooting
 
 * my program is slower
-* bad case tree woo
+* bad case tree
 * unhelpful warnings
 
 ### FAQ
+
+* how to read erasure warnings
 
 ### References
 [BMM04] Edwin Brady, Conor McBride, James McKinna: [Inductive families need not store their indices](http://citeseerx.ist.psu.edu/viewdoc/summary;jsessionid=1F796FCF0F2C4C535FC70F62BE2FB821?doi=10.1.1.62.3849)
