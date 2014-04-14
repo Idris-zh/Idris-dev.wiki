@@ -199,7 +199,7 @@ A simple check whether this is the case is to compile with `--warnreach`. If you
 The solution is to change the code so that there are no warnings.
 
 #### Usage warnings are unhelpful
-This is a known issue and we are working on it. For now, see the FAQ section *How to read erasure warnings*.
+This is a known issue and we are working on it. For now, see the section [How to read and resolve erasure warnings](#how-to-read-and-resolve-erasure-warnings).
 
 #### There should be no warnings in this function
 
