@@ -162,21 +162,34 @@ Typeclass methods are considered to be using the union of all their implementati
 
 ### Planned features
 
-* compiler pragma: `%default_usage used/unused`
-* fixes to the above problems
+* Fixes to the above shortcomings in general.
+
+* Improvements to the case-tree elaborator so that it properly avoids dotted fields of data constructors.
+
+* Compiler pragma `%default_usage used/unused` and per-function overrides `used` and `unused`, which allow the programmer to mark the return value of a function as used, even if the function is not used in `main` (which is the case when writing library code). These annotations will help library writers discover usage violations in their code before it is actually published and used in compiled programs.
 
 ### Troubleshooting
 
-* my program is slower
-* bad case tree
-* unhelpful warnings
-* there should be no warnings here
-  * currently imperfect case-tree elaboration
-  * non-total functions
+#### My program is slower
+The patch introducing erasure by usage analysis also disabled some optimisations that were in place before; these need more thought to combine correctly with erasure. Therefore, in some erasure-unaware programs, where erasure by usage analysis does not exercise its full potential, these disabled optimisations seem to amount to a ~10% slowdown, due to retention (and computation) of information that should not be necessary at runtime.
+
+A simple check whether this is the case is to compile with `--warnreach`. If you see warnings, there is unnecessary code getting compiled.
+
+The solution is to change the code so that there are no warnings.
+
+#### Usage warnings are unhelpful
+This is a known issue and we are working on it. For now, see the FAQ section *How to read erasure warnings*.
+
+#### There should be no warnings in this function
+
+A possible cause is non-totality of the function (more precisely, non-coverage). If a function is non-covering, the program needs to inspect all arguments in order to detect coverage failures at runtime. Since the function inspects all its arguments, nothing can be erased and this may transitively cause usage violations. The solution is to make the function total or accept the fact that it will use its arguments and remove some dots from the appropriate constructor fields and function arguments. (Please note that this is not a shortcoming of erasure and there is nothing we can do about it.)
+
+Another possible cause is the currently imperfect case-tree elaboration, which does not avoid dotted constructor fields (see https://gist.github.com/ziman/10458331). You can either rephrase the function or wait until this is fixed, hopefully soon.
 
 ### FAQ
 
-* how to read erasure warnings
+#### How to read erasure warnings?
+(TODO)
 
 ### References
 [BMM04] Edwin Brady, Conor McBride, James McKinna: [Inductive families need not store their indices](http://citeseerx.ist.psu.edu/viewdoc/summary;jsessionid=1F796FCF0F2C4C535FC70F62BE2FB821?doi=10.1.1.62.3849)
