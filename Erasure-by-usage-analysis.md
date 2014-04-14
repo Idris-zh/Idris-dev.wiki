@@ -3,7 +3,7 @@
 * [Motivation](#motivation)
   * [Binary numbers](#binary-numbers)
   * [U-views of lists](#u-views-of-lists)
-* [Changes to the compiler](#changes-to-idris)
+* [Changes to Idris](#changes-to-idris)
 * [Changes to the language](#changes-to-the-language)
 * [What it means](#what-it-means)
 * [How to use it](#how-to-use-it)
