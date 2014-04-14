@@ -1,3 +1,24 @@
+### Outline
+
+* [Motivation](#motivation)
+  * [Binary numbers](#binary-numbers)
+  * [U-views of lists](#u-views-of-lists)
+* [Changes to the compiler](#changes-to-idris)
+* [Changes to the language](#changes-to-the-language)
+* [What it means](#what-it-means)
+* [How to use it](#how-to-use-it)
+* [Benchmarks](#benchmarks)
+* [Shortcomings](#shortcomings)
+* [Planned features](#planned-features)
+* [Troubleshooting](#troubleshooting)
+  * [My program is slower](#my-program-is-slower)
+  * [Usage warnings are unhelpful](#usage-warnings-are-unhelpful)
+  * [There should be no warnings in this function](#there-should-be-no-warnings-in-this-function)
+* [How to read and resolve erasure warnings](#how-to-read-and-resolve-erasure-warnings)
+  * [Example 1](#example-1)
+  * [Example 2](#example-2)
+* [References](#references)
+
 This work stems from this [feature proposal](https://github.com/idris-lang/Idris-dev/wiki/Egg-%232%3A-Erasure-annotations) (obsoleted by this page). Beware that the information in the proposal is out of date — and sometimes even in direct contradiction with the eventual implementation.
 
 ### Motivation
