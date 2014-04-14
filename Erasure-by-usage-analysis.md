@@ -235,7 +235,7 @@ Main.sumLengths {e0} {e1} {e2} =
   | Prelude.List.::({e6}) => LPlus (ATInt ITBig)({e0}, Main.sumLengths({e0}, ____, {e6}))
   | Prelude.List.Nil() => 0
 ```
-The reason for the warning is that `sumLengths` calls `vlen`, which gets inlined. The second clause of `sumLengths` then accesses the variable `n`, compiled as `{e0}`, and this triggers the warning.
+The reason for the warning is that `sumLengths` calls `vlen`, which gets inlined. The second clause of `sumLengths` then accesses the variable `n`, compiled as `{e0}`. Since `n` is a free implicit, it is automatically considered dotted and this triggers the warning.
 
 A solution would be either making the argument `n` a bound implicit parameter to indicate that we wish to keep it at runtime,
 ```Haskell
