@@ -186,10 +186,83 @@ A possible cause is non-totality of the function (more precisely, non-coverage).
 
 Another possible cause is the currently imperfect case-tree elaboration, which does not avoid dotted constructor fields (see https://gist.github.com/ziman/10458331). You can either rephrase the function or wait until this is fixed, hopefully soon.
 
-### FAQ
+### How to read and resolve erasure warnings
 
-#### How to read erasure warnings?
-(TODO)
+#### Example 1
+
+Consider the following program:
+```Haskell
+vlen : Vect n a -> Nat
+vlen {n = n} xs = n
+
+sumLengths : List (Vect n a) -> Nat
+sumLengths       []  = 0
+sumLengths (v :: vs) = vlen v + sumLengths vs
+
+main : IO ()
+main = print . sumLengths $ [[0,1],[2,3]]
+```
+When you compile it using `--warnreach`, there is one warning:
+```Haskell
+Main.sumLengths: inaccessible arguments reachable:
+  n (no more information available)
+```
+The warning does not contain much detail at this point so we can try compiling with `--dumpcases cases.txt` and look up the compiled definition in `cases.txt`:
+```Haskell
+Main.sumLengths {e0} {e1} {e2} =
+  case {e2} of 
+  | Prelude.List.::({e6}) => LPlus (ATInt ITBig)({e0}, Main.sumLengths({e0}, ____, {e6}))
+  | Prelude.List.Nil() => 0
+```
+The reason for the warning is that `sumLengths` calls `vlen`, which gets inlined. The second clause of `sumLengths` then accesses the variable `n`, compiled as `{e0}`, and this triggers the warning.
+
+A solution would be either making the argument `n` a bound implicit parameter to indicate that we wish to keep it at runtime,
+```Haskell
+sumLengths : {n : Nat} -> List (Vect n a) -> Nat
+```
+or fixing `vlen` to not use the index:
+```Haskell
+vlen : Vect n a -> Nat
+vlen [] = Z
+vlen (x :: xs) = S (vlen xs)
+```
+Which solution is appropriate depends on the usecase.
+
+#### Example 2
+
+Consider the following program manipulating value-indexed binary numbers.
+```Haskell
+data Bin : Nat -> Type where
+    N : Bin Z
+    O : Bin n -> Bin (0 + n + n)
+    I : Bin n -> Bin (1 + n + n)
+
+toN : (b : Bin n) -> Nat
+toN  N = Z
+toN (O {n} bs) = 0 + n + n
+toN (I {n} bs) = 1 + n + n 
+
+main : IO ()
+main = print . toN $ I (I (O (O (I N))))
+```
+In the function `toN`, we attempted to "cheat" and instead of traversing the whole structure, we just projected the value index `n` out of constructors `I` and `O`. However, this index is a free implicit, therefore it is considered dotted.
+
+Inspecting it then produces the following warnings when compiling with `--warnreach`:
+```Haskell
+Main.I: inaccessible arguments reachable:
+  n from Main.toN arg# 1
+Main.O: inaccessible arguments reachable:
+  n from Main.toN arg# 1
+```
+We can see that the argument `n` of both `I` and `O` is used in the function `toN`, argument 1.
+
+At this stage of development, warnings only contain argument numbers, not names; this will hopefully be fixed. When numbering arguments, we go from 0, taking free implicits first, left-to-right; then the bound arguments. The function `toN` has therefore in fact two arguments: `n` (argument 0) and `b` (argument 1). And indeed, as the warning says, we project the dotted field from `b`.
+
+Again, one solution is to fix the function `toN` to calculate its result honestly; the other one is to accept that we carry a `Nat` with every constructor of `Bin` and make it a bound implicit:
+```Haskell
+    O : {n : Nat} -> Bin n -> Bin (0 + n + n)
+    I : {n : Nat} -> bin n -> Bin (1 + n + n)
+```
 
 ### References
 [BMM04] Edwin Brady, Conor McBride, James McKinna: [Inductive families need not store their indices](http://citeseerx.ist.psu.edu/viewdoc/summary;jsessionid=1F796FCF0F2C4C535FC70F62BE2FB821?doi=10.1.1.62.3849)
