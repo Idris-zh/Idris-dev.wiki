@@ -192,9 +192,9 @@ Typeclass methods are considered to be using the union of all their implementati
 ### Troubleshooting
 
 #### My program is slower
-The patch introducing erasure by usage analysis also disabled some optimisations that were in place before; these need more thought to combine correctly with erasure. Therefore, in some erasure-unaware programs, where erasure by usage analysis does not exercise its full potential, these disabled optimisations seem to amount to a ~10% slowdown, due to retention (and computation) of information that should not be necessary at runtime.
+The patch introducing erasure by usage analysis also disabled some optimisations that were in place before; these are subsumed by the new erasure. However, in some erasure-unaware programs, where erasure by usage analysis does not exercise its full potential (but the old optimisations would have worked), certain slowdown may be observed (up to ~10% according to preliminary benchmarking), due to retention and computation of information that should not be necessary at runtime.
 
-A simple check whether this is the case is to compile with `--warnreach`. If you see warnings, there is unnecessary code getting compiled.
+A simple check whether this is the case is to compile with `--warnreach`. If you see warnings, there is some unnecessary code getting compiled into the binary.
 
 The solution is to change the code so that there are no warnings.
 
