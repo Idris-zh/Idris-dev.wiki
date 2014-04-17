@@ -198,12 +198,15 @@ To use versions greater than 0.9.7, also install the Cygwin packages:
 * libffi
 
 A tiny change needs to be made to the Haskell bindings for libffi to get them to work with Cygwin. Run
+
     cabal unpack libffi
 Now you need to go into the file libffi.cabal and delete the following two lines
+
     pkgconfig-depends: libffi
     extra-libraries:    ffi
 
 In the commandline install the package then
+
     cabal install
 
 Then just run make in the folder that you downloaded Idris to.
