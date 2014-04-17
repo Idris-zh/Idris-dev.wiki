@@ -54,6 +54,8 @@ Attendees
  * Patrik Jansson (Wednesday-Friday)
  * Nicola Botta
  * Andreas Abel
+ * Thomas Didriksen
+ * Sune Alkærsig
 
 Community Discussions
 ----------------------
