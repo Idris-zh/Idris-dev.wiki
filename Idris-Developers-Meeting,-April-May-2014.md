@@ -56,6 +56,7 @@ Attendees
  * Andreas Abel
  * Thomas Didriksen (Wednesday, Thursday)
  * Sune Alkærsig (Wednesday, Thursday)
+ * Niklas Larsson
 
 Community Discussions
 ----------------------
