@@ -40,7 +40,7 @@ uninterleave (x :: y :: rest) with (unzipPairs rest)
 ```
 Notice that in this case, the second argument is the important one and we would like to get rid of the `n` instead, although the shape of the program is generally the same as in the previous case.
 
-There are methods described by Brady and McBride in [<a href="#References">BMM04</a>] to remove the indices from data structures, exploiting the fact that functions operating on them either already have a copy of the appropriate index or the index can be quickly reconstructed if needed. However, we often want to erase the indices altogether, from the whole program, even in those cases where reconstruction is not possible.
+There are methods described by Brady, McBride and McKinna in [<a href="#References">BMM04</a>] to remove the indices from data structures, exploiting the fact that functions operating on them either already have a copy of the appropriate index or the index can be quickly reconstructed if needed. However, we often want to erase the indices altogether, from the whole program, even in those cases where reconstruction is not possible.
 
 The following two sections describe two cases where doing so improves the runtime performance asymptotically.
 
