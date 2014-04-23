@@ -133,7 +133,7 @@ Note that free (unbound) implicits are dotted by default so, for example, the co
 ```
 and this is actually the preferred form.
 
-If you have a free implicit which is meant to be used at runtime, you have to change it into a dotted `.{bound : implicit}`.
+If you have a free implicit which is meant to be used at runtime, you have to change it into an (undotted) `{bound : implicit}`.
 
 You can also put dots in types of functions to get more guarantees.
 ```haskell
