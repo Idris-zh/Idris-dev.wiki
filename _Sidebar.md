@@ -16,6 +16,9 @@ Installation Instructions
 * [Ubuntu](https://github.com/idris-lang/Idris-dev/wiki/Idris-on-Ubuntu)
 * [Debian](https://github.com/idris-lang/Idris-dev/wiki/Idris-on-Debian)
 
+Tool Support
+ * [[Editors]]
+
 Community
 * [[Mini Projects]], for those interested in contributing
 * [[Libraries]], available elsewhere
