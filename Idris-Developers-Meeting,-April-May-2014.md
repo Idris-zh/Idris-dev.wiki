@@ -57,6 +57,7 @@ Attendees
  * Thomas Didriksen (Wednesday, Thursday)
  * Sune Alkærsig (Wednesday, Thursday)
  * Niklas Larsson
+ * Mort Yao
 
 Community Discussions
 ----------------------
