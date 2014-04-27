@@ -19,9 +19,7 @@ We will begin at 9:30 in the lunchroom in the D&IT building (all the way up on t
 <tr><td>14:00-15:30</td><td>Intro to Idris for Agda users</td><td>Andrea Vezzosi and David Christiansen</td></tr>
 </table>
 
-Tutorials:
- * Idris in the browser - raichoo - time TBA
- * All others - room TBA
+Specific rooms TBA. Assume unplanned time (15:30 onwards) for working together on projects and perhaps going out for some food.
 
 ### Wednesday, 30 April
 
