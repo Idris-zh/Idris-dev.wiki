@@ -42,7 +42,7 @@ Attendees
  * Jean-Louis Giordano
  * Tim Dysinger (hopeful)
  * Edwin Brady (not Tuesday)
- * Jan de Muijnck-Hughes
+ * Jan de Muijnck-Hughes (Not Tuesday, Friday Morning maybe...)
  * Cezar Ionescu
  * raichoo (Hopefully this time!)
  * Andreas Reuleaux
