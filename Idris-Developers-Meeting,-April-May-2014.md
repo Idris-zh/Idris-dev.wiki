@@ -15,7 +15,8 @@ We will begin at 9:30 in the lunchroom in the D&IT building (all the way up on t
 <tr><td>9:30-10:00</td><td>Hello and coffee break in D&IT lunchroom</td><td></td></tr>
 <tr><td>10:00-12:00</td><td>Intro to dependent types and Idris for functional programmers </td><td>David Christiansen</td></tr>
 <tr><td>12:00-13:30</td><td>Lunch on our own</td><td></td></tr>
-<tr><td>13:30-15:00</td><td>Intro to Idris for Agda users</td><td>Andrea Vezzosi and David Christiansen</td></tr>
+<tr><td>13:30-14:00</td><td>Idris in the browser</td><td>raichoo</td><td></td></tr>
+<tr><td>14:00-15:30</td><td>Intro to Idris for Agda users</td><td>Andrea Vezzosi and David Christiansen</td></tr>
 </table>
 
 Tutorials:
