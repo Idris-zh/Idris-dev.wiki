@@ -24,7 +24,7 @@ Room 8103 is directly attached to the lunchroom. Assume unplanned time (15:30 on
 ### Wednesday, 30 April
 
  * Talks: 10:00 - 12:00 in 8103
-   * Experience report: Formalizing decision theory in Idris - Nicola Botta
+   * Idris and formalization: a practitioner's account - Nicola Botta
    *  - Jan de Muijnck-Hughes
    * Error reflection for embedded languages - David Raymond Christiansen
 
