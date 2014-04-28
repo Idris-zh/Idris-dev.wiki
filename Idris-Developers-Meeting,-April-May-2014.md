@@ -22,9 +22,10 @@ We will begin at 9:30 in the lunchroom in the D&IT building (all the way up on t
 Room 8103 is directly attached to the lunchroom. Assume unplanned time (15:30 onwards) is for working together on projects and perhaps going out for some food.
 
 ### Wednesday, 30 April
-Talks will be held in the EDIT-room from 10-12. Specific schedule coming soon.
 
- * Day: We have room 8103 from 8:00-13:00, and rooms 4128 and 6128 for the whole day. 4128 and 6128 can only hold about half of us, unfortunately, so we'll have to be on IRC.
+ * Talks: 10:00 - 12:00 in 8103
+
+ * Day: We have room 8103 from 8:00-13:00, and rooms 4128 and 6128 for the whole day. 4128 and 6128 can only hold about half of us, so we'll have to be on IRC.
 
  * Evening: Walpurgis Night celebration in Gothenburg - go out and watch the festivities [Swedish description](http://sv.wikipedia.org/wiki/Valborgsm%C3%A4ssoafton)
 
