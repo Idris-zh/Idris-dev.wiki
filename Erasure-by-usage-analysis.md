@@ -104,7 +104,9 @@ Usage analysis is run at every compilation and its outputs are used for various 
 
 Everything that is found to be unused is erased. No annotations are needed, just don't use the thing and it will vanish from the generated code. However, if you wish, you can use the dot annotations to get a warning if the thing is accidentally used.
 
-Unused "things" include:
+"Being used" in this context means that the value of the "thing" may influence run-time behaviour of the program. (More precisely, it is not found to be irrelevant to the run-time behaviour by the usage analysis algorithm.)
+
+"Things" considered for removal by erasure include:
 * function arguments
 * data constructor fields (including record fields and dictionary fields of class instances)
 
