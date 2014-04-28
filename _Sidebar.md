@@ -10,6 +10,8 @@
 
 [[Unofficial FAQ]]
 
+[[External Resources]]
+
 Installation Instructions
 * [Mac OS X](https://github.com/idris-lang/Idris-dev/wiki/Idris-on-OS-X-using-Homebrew)
 * [Windows](https://github.com/idris-lang/Idris-dev/wiki/Idris-on-Windows)
