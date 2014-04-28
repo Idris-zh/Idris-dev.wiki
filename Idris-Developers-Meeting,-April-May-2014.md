@@ -65,6 +65,7 @@ Attendees
  * Sune Alkærsig (Wednesday, Thursday)
  * Niklas Larsson
  * Mort Yao
+ * Francesco Mazzoli (Thursday evening, Friday)
 
 Community Discussions
 ----------------------
