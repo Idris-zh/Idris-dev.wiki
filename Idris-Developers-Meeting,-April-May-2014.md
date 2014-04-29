@@ -21,6 +21,13 @@ We will begin at 9:30 in the lunchroom in the D&IT building (all the way up on t
 
 Room 8103 is directly attached to the lunchroom. Assume unplanned time (15:30 onwards) is for working together on projects and perhaps going out for some food.
 
+#### Progress:
+ * David fixed bugs in idris-mode and the compiler that made interactive editing of .lidr files more painful than necessary, and made idris-mode use .ipkg files to get the working directory
+  * https://github.com/idris-hackers/idris-mode/pull/120
+  * https://github.com/idris-lang/Idris-dev/pull/1125
+  * https://github.com/idris-hackers/idris-mode/pull/119
+
+
 ### Wednesday, 30 April
 
  * Talks: 10:00 - 12:00 in 8103
