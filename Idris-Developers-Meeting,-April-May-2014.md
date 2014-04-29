@@ -73,7 +73,7 @@ Attendees
  * Ahmad Salim Al-Sibahi (Wednesday-Thursday)
  * Paul Koerbitz
  * Evgeny Kotelnikov
- * Carlo Hamalainen (Tuesday and perhaps Wednesday)
+ * Carlo Hamalainen (Tuesday to Thursday)
  * Patrik Jansson (Wednesday-Friday)
  * Nicola Botta
  * Andreas Abel
