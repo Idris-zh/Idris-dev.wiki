@@ -37,7 +37,7 @@ Room 8103 is directly attached to the lunchroom. Assume unplanned time (15:30 on
 
  * Day: We have room 8103 from 8:00-13:00, and rooms 4128 and 6128 for the whole day. 4128 and 6128 can only hold about half of us, so we'll have to be on IRC.
 
- * Evening: Walpurgis Night celebration in Gothenburg - go out and watch the festivities [Swedish description](http://sv.wikipedia.org/wiki/Valborgsm%C3%A4ssoafton)
+ * Evening: Walpurgis Night celebration in Gothenburg - go out and join the festivities [Swedish description](http://sv.wikipedia.org/wiki/Valborgsm%C3%A4ssoafton)
 
 ### Thursday, 1 May
 Note that 1 May is a holiday in Sweden. We have access to the building, but doors will be locked, so someone with a Chalmers key will have to let you in. We will arrange the practicalities of this once everyone has arrived.
