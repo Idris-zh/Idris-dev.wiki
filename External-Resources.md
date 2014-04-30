@@ -8,7 +8,6 @@ Things change, so please bear this in mind when consuming the material. Where po
 | -------------------- | --------------------------------------------------- | ---- | ------------------ 
 |[Idris: verifying a monoid](https://www.youtube.com/watch?v=P82dqVrS8ik)| Ensuring an instance of the Monoid type-class actually satisfies the "monoid laws" (i.e. associativity, left identity and right identity) using Idris, a dependently typed programming language. | 2014-04-27 | 0.9.12|
 | [Idris: Type safe printf](https://www.youtube.com/watch?v=fVBck2Zngjo) |  Demonstrating creation of a type safe printf function using Idris, a dependently typed programming language.  | 2014-04-22    |  0.9.12 |
-|
 | [Dependently Typed Programming in Idris: A Demo](http://bmsherman.github.io/idris-drc-3-26-14/) | David Christiansen gave a talk at a Haskell DC meet-up. | 2014-03-26 | 0.9.12 |
 | [Idris: General Purpose Programming with Dependent Types](http://youtu.be/vkIlW797JN8) | Edwin Brady gave a talk at a Haskell London meet-up. | 2014-01-20 | 0.9.10 |
 | [Scala vs. Idris](http://www.infoq.com/presentations/scala-idris) | Miles Sabin and Edwin Brady exemplify what can be done with a language with dependent types, what are the limitations and what could be done in the future when dependent types reach maturity. | 2013-09-20 | 0.9.9.1 |
