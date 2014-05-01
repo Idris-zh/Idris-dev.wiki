@@ -2,5 +2,6 @@ Editor support generally consists of things like syntax highlighting, indentatio
 
 * Emacs mode: https://github.com/idris-hackers/idris-mode
 * Vim mode: https://github.com/idris-hackers/idris-vim
+   * Unicode symbols in vim: https://github.com/japesinator/vim-IdrisConceal
 * Sublime: https://github.com/laughedelic/sublime-idris
 * Atom: https://github.com/fangel/atom-language-idris
