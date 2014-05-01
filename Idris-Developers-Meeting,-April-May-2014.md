@@ -33,7 +33,7 @@ Room 8103 is directly attached to the lunchroom. Assume unplanned time (15:30 on
  * Talks: 10:00 - 12:00 in 8103
    * Idris and formalization: a practitioner's account - Nicola Botta
    * Idris, Cryptography, and Provable Cryptography - Jan de Muijnck-Hughes
-   * Error reflection for embedded languages - David Raymond Christiansen
+
 
  * Day: We have room 8103 from 8:00-13:00, and rooms 4128 and 6128 for the whole day. 4128 and 6128 can only hold about half of us, so we'll have to be on IRC.
 
