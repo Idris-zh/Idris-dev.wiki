@@ -43,9 +43,10 @@ Room 8103 is directly attached to the lunchroom. Assume unplanned time (15:30 on
 Note that 1 May is a holiday in Sweden. We have access to the building, but doors will be locked, so someone with a Chalmers key will have to let you in. We will arrange the practicalities of this once everyone has arrived.
 
 Activities:
-* Additional talks and demos, if there are any, will be 10-12 in EDIT (3364)
+* Additional talks and demos, if there are any, will be 10-12 in (8103)
 
 Rooms:
+* We will be in 8103 - the ones who booked it don't need it.
 * EDIT-room (3364) is booked 8-12
 * Group rooms 4128 and 6128 are booked all day
 
