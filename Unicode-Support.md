@@ -11,6 +11,7 @@ It seems that UTF-8 will be good for an internal representation of strings. This
 ## Related work
 
 [Ziman's Data.Text](https://github.com/ziman/text)
+
 [Data.Buffer](https://github.com/idris-lang/Idris-dev/pull/816)
 
 [RonacherSurvey]: http://lucumr.pocoo.org/2014/1/9/ucs-vs-utf8/
