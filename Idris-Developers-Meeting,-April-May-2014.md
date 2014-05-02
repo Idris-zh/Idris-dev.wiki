@@ -27,6 +27,9 @@ Room 8103 is directly attached to the lunchroom. Assume unplanned time (15:30 on
   * https://github.com/idris-lang/Idris-dev/pull/1125
   * https://github.com/idris-hackers/idris-mode/pull/119
 
+ * @paulkoerbitz did his first changes to the main idris code base (#1155, #1159, #1164, #1165) 
+    which hopefully fixed #1047, #1154 and #1158 (which was introduced by #1155). 
+
 
 ### Wednesday, 30 April
 
