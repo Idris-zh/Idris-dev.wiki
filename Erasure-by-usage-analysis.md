@@ -160,11 +160,10 @@ However, those programs that have been written without runtime behaviour in mind
 
 ### Benchmarks
 
-https://github.com/ziman/idris-benchmarks
+* source: https://github.com/ziman/idris-benchmarks
+* results: http://ziman.functor.sk/erasure-bm/
 
-It can be clearly seen that the asymptotic performance gain is there.
-
-In the benchmark `002-add-bins`, non-tail recursion overflows the stack before we get to values long enough to demonstrate the difference. It also shows that the GMP naturals are quite performant.
+It can be clearly seen that asymptotics are improved by erasure.
 
 ### Shortcomings
 
