@@ -14,6 +14,7 @@
   * [My program is slower](#my-program-is-slower)
   * [Usage warnings are unhelpful](#usage-warnings-are-unhelpful)
   * [There should be no warnings in this function](#there-should-be-no-warnings-in-this-function)
+  * [The compiler refuses to recognise this thing as erased](#the-compiler-refuses-to-recognise-this-thing-as-erased)
 * [How to read and resolve erasure warnings](#how-to-read-and-resolve-erasure-warnings)
   * [Example 1](#example-1)
   * [Example 2](#example-2)
@@ -179,7 +180,7 @@ If the same type is used in both erased and non-erased context, it will retain i
 
 Case-tree building does not avoid dotted values coming from pattern-matched constructors (https://gist.github.com/ziman/10458331). This is to be fixed soon.
 
-Higher-order function arguments and opaque functional variables are considered to be using all their arguments.
+Higher-order function arguments and opaque functional variables are considered to be using all their arguments. To work around this, you can force erasure via the type system, using the `Erased` wrapper: https://github.com/idris-lang/Idris-dev/blob/master/libs/base/Data/Erased.idr
 
 Typeclass methods are considered to be using the union of all their implementations. In other words, an argument of a method is unused only if it is unused in every implementation of the method that occurs in the program.
 
@@ -208,6 +209,19 @@ This is a known issue and we are working on it. For now, see the section [How to
 A possible cause is non-totality of the function (more precisely, non-coverage). If a function is non-covering, the program needs to inspect all arguments in order to detect coverage failures at runtime. Since the function inspects all its arguments, nothing can be erased and this may transitively cause usage violations. The solution is to make the function total or accept the fact that it will use its arguments and remove some dots from the appropriate constructor fields and function arguments. (Please note that this is not a shortcoming of erasure and there is nothing we can do about it.)
 
 Another possible cause is the currently imperfect case-tree elaboration, which does not avoid dotted constructor fields (see https://gist.github.com/ziman/10458331). You can either rephrase the function or wait until this is fixed, hopefully soon.
+
+#### The compiler refuses to recognise this thing as erased
+
+You can force anything to be erased by wrapping it in the `Erased` monad. While this program triggers usage warnings,
+```Haskell
+f : (g : Nat -> Nat) -> .(x : Nat) -> Nat
+f g x = g x  -- WARNING: g uses x
+```
+the following program does not:
+```Haskell
+f : (g : Erased Nat -> Nat) -> .(x : Nat) -> Nat
+f g x = g (Erase x)  -- OK
+```
 
 ### How to read and resolve erasure warnings
 
