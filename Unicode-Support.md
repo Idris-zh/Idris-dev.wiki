@@ -1,6 +1,9 @@
 This post is a proposal for adding Unicode support for strings in
 Idris.
 
+**The blow represents a first draft of @paulkoerbitz's thoughts of how adding unicode capability to Idris strings could work. It does not give sufficient consideration to previous work such as Data.Text and Data.Buffer.**
+
+The design decisions in this document a certainly up for discussion. An example for such a decision is whether there will be a primitive Unicode type (as assumed in the rest of the proposal) or whether Unicode strings will be encoded to byte strings. The former choice would give back-ends more flexibility in choosing an internal representation (possibly reusing their platforms native representation), while the latter would require fewer primitive types and functions.
 
 ## How Strings Currently Work
 
