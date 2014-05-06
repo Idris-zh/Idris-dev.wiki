@@ -56,7 +56,7 @@ My understanding of how strings currently work in Idris is as follows:
   - `libs/prelude/Prelude/Strings.idr` defines functions on `String`
     in terms of the primitive string functions described above.
     `libs/prelude/Prelude/Chars.idr` uses the primitive function
-    `LChInt` and `LIntCh` and defines a more functions for characters
+    `LChInt` and `LIntCh` and defines additional functions for characters
     based on these.
 
   - Functions for reading from and writing to file handles are defined
@@ -70,7 +70,7 @@ My understanding of how strings currently work in Idris is as follows:
 ## The Proposal
 
 **Scope:** My goal is to support unicode strings by making the least
-invasive changes now. String handeling will no doubt be improved in
+invasive changes now. String handling will no doubt be improved in
 the future, but this is outside of the scope of the current changes.
 
 
