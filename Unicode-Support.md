@@ -85,14 +85,9 @@ The proposal consists of the following changes:
 
   - Unicode escapes: It may be necessary to give characters by
     escaping some code points. Such code points can be given by
-    '\\uXXXX' where 'XXXX' is the code point given as hexadecimal
+    `'\\uXXXX'` where `XXXX` is the code point given as hexadecimal
     number.
 
-    <!--
-    FIXME: Figure out if this is actually true for Haskell.
-    Answer: No, this does not seem to work in Haskell. I think it is
-    a good idea to support it anyway.
-    -->
 
 ### Built-in Types
 
