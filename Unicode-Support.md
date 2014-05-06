@@ -158,25 +158,14 @@ The proposal consists of the following changes:
     not be primitives (although this may be more efficient for backends
     which use these encodings internally for their strings).
 
-  - Conversion between unicode strings and FFI strings: I think these should
-    also be handled by the respective backends, because conversion could be
-    necessary (e.g. C) or not (e.g. Javascript). This could be done implicitly
-    by the backend or with new built-in conversion functions `LUStrToFStr`
-    and `LFStrToUStr`.
 
 ### Foreign Function Interface
 
-Another important point is the foreign function interface. For calling
-C functions the case is fairly easy: We need to send C strings, which
-are basically byte strings with a null byte in the end. This could be
-represented in userspace.
-
-The case is trickier for other FFIs, e.g. for JavaScript. These will
-probably want to use unicode strings if their backends have these
-built-in. How can we handle this in the FFI? I think the respective
-backends need to be responsible for mapping unicode strings to
-FString. This seems to make sense, since both the internal string as
-well as the foreign string representation are backend specific.
+I think that conversion between unicode strings and FFI strings should
+also be handled by the respective backends, because conversion could be
+necessary (e.g. C) or not (e.g. Javascript). This could be done implicitly
+by the backend or with new built-in conversion functions `LUStrToFStr`
+and `LFStrToUStr`.
 
 
 ### Functions in the Prelude
@@ -185,9 +174,9 @@ Additionally functions in the prelude, especially in `Prelude.idr` and
 `IO.idr` and `Prelude/Char.idr` will have to be updated. The functions
 dealing with `IO` in `Prelude.idr` and `IO.idr` will need to work with
 `ByteString`s and convert to and from Unicode correctly. The character
-functions will have to be beefed up to deal with all of unicode.^[I
+functions will have to be beefed up to deal with all of unicode. (I
 hope that I can steal most of these things from Rust's
-implementation.]  I believe that most functions `Prelude/String.idr`
+implementation.)  I believe that most functions `Prelude/String.idr`
 can stay the way they are.
 
 
