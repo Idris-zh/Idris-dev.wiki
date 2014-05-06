@@ -154,15 +154,15 @@ The proposal consists of the following changes:
     `LToUtf8`: Takes a unicode string and returns the UTF-8
     representation as a byte string.
 
-    `LUStrToFStr`: Convert a unicode string to a string accepted by the
-    FFI.
-
-    `LFStrToUStr`: Convert a FFI string to a unicode string.
-
     Other conversion functions (e.g. `LFromUtf16`) are possible but need
     not be primitives (although this may be more efficient for backends
     which use these encodings internally for their strings).
 
+  - Conversion between unicode strings and FFI strings: I think these should
+    also be handled by the respective backends, because conversion could be
+    necessary (e.g. C) or not (e.g. Javascript). This could be done implicitly
+    by the backend or with new built-in conversion functions `LUStrToFStr`
+    and `LFStrToUStr`.
 
 ### Foreign Function Interface
 
