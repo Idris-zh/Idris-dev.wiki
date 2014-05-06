@@ -127,11 +127,6 @@ The proposal consists of the following changes:
 
         `LPrintStr`, `LReadStr`
 
-        <!--
-        FIXME: I am actually not sure if this is a good idea for the
-        last 3. Maybe they should be unicode.
-        -->
-
     It is expected that we will have more user space functions that wrap
     the respective primitive versions for convenience.
 
@@ -223,8 +218,8 @@ indexing.
 I think this might actually be an advantage, because indexing does not
 seem to be a very common operation with strings. Furthermore, giving
 up O(1) indexing allows us to choose more advanced internal
-representations (e.g. finger trees of UTF-8 encoded string chunks or
-something such) which will perform other common string operations
+representations (e.g. [Ropes (PDF)](http://citeseer.ist.psu.edu/viewdoc/download?doi=10.1.1.14.9450&rep=rep1&type=pdf) or
+something similar) which will perform other common string operations
 (e.g. appending and prepending) more efficiently.
 
 Rust, Go and Ruby currently use UTF-8 as their internal representation.
