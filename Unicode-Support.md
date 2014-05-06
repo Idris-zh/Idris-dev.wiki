@@ -100,12 +100,6 @@ The proposal consists of the following changes:
     make this as obvious as possible it will be renamed to `UStrType` in
     the internal representation.
 
-    <!--
-    FIXME: Figure out what relation the Idris-side `String` and
-    `StrType` have and if having a new internal type is really
-    necessary.
-    -->
-
   - A new built-in type `ByteString` will be introduced. Internally this
     will map to the `BStrType`.
 
@@ -169,19 +163,6 @@ The proposal consists of the following changes:
     not be primitives (although this may be more efficient for backends
     which use these encodings internally for their strings).
 
-    <!--
-      + FIXME: How can this work when different backends have different
-        encodings?
-
-        Answer: I think what we will need is different functions for the
-        different encodings. I can't see how other things make sense.
-        This is nice and explicit.
-
-      + FIXME: I am actually never sure which one should be called `encode`
-        and which one should be called `decode`.
-
-        Answer: I think this is OK.
-    -->
 
 ### Foreign Function Interface
 
