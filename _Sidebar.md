@@ -35,4 +35,4 @@ Community
  * [[Egg #2: Erasure annotations]]
  * [[Egg #3: Structured String Literals]]
  * [[Egg #4: Agda style records and modules]]
- * [[Egg #5: Unicode support]]
+ * [Egg #5: Unicode support](https://github.com/idris-lang/Idris-dev/wiki/Unicode-Support)
