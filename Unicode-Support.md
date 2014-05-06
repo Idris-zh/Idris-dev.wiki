@@ -1,4 +1,4 @@
-This post is a proposal for adding unicode support for strings in
+This post is a proposal for adding Unicode support for strings in
 Idris.
 
 
@@ -7,24 +7,20 @@ Idris.
 My understanding of how strings currently work in Idris is as follows:
 
   - Literal strings in the Idris source code are represented as Haskell
-    `String`s during compilation. The C backend escapes non-ASCII
+    `String`s during compilation. The C back-end escapes non-ASCII
     characters when these are written out as C-string literals.
 
   - Literal characters in the Idris source code are represented as
     Haskell `Char`s during compilation. These are mapped to `int`s in the
-    C backend.
+    C back-end.
 
-  - Idris has built-in types `String` and `Char`. Occurences of these
+  - Idris has built-in types `String` and `Char`. Occurrences of these
     types in Idris code are mapped in TT to the constructors `StrType`
     and `AType ITChar` of the data type `Const`. `AType` stands (as
     far as I understand) for *arithmetic type*.
-    <!--
-    FIXME: Where are these defined as built-ins?
-    They are recognized by the `constant` parser in `ParseExpr.hs`.
-    -->
 
   - There are the following primitive functions on `String`s and `Char`s
-    which may or may not be implemented by the different backends. These
+    which may or may not be implemented by the different back-ends. These
     are given in `src/IRTS/Lang.hs`.
 
     ~~~{.Haskell}
@@ -69,7 +65,7 @@ My understanding of how strings currently work in Idris is as follows:
 
 ## The Proposal
 
-**Scope:** My goal is to support unicode strings by making the least
+**Scope:** My goal is to support Unicode strings by making the least
 invasive changes now. String handling will no doubt be improved in
 the future, but this is outside of the scope of the current changes.
 
@@ -85,33 +81,33 @@ The proposal consists of the following changes:
 
   - Unicode escapes: It may be necessary to give characters by
     escaping some code points. Such code points can be given by
-    `'\\uXXXX'` where `XXXX` is the code point given as hexadecimal
+    `'\uXXXX'` where `XXXX` is the code point given as hexadecimal
     number.
 
 
 ### Built-in Types
 
-  - The Idris built-in type `String` will be unicode capable. To
+  - The Idris built-in type `String` will be Unicode capable. To
     make this as obvious as possible it will be renamed to `UStrType` in
     the internal representation.
 
   - A new built-in type `ByteString` will be introduced. Internally this
     will map to the `BStrType`.
 
-  - A `Char` will represent a unicode code point.
+  - A `Char` will represent a Unicode code point.
 
 ### Primitive Functions
 
-  - The built-in primitive functions will need versions for unicode and
+  - The built-in primitive functions will need versions for Unicode and
     byte strings. Some will only need to be implemented for one of the two.
 
-      + Both unicode and byte string versions:
+      + Both Unicode and byte string versions:
 
         `LStrHead `, `LStrTail `, `LStrCons `, `LStrIndex `,
         `LStrRev`, `LStrConcat `, `LStrLt `, `LStrEq `, `LStrLen`
 
 
-      + Only unicode (byte string versions may be done in user space if
+      + Only Unicode (byte string versions may be done in user space if
         needed):
 
         `LIntStr IntTy `, `LStrInt IntTy`, `LFloatStr`, `LStrFloat`,
@@ -125,7 +121,7 @@ The proposal consists of the following changes:
     It is expected that we will have more user space functions that wrap
     the respective primitive versions for convenience.
 
-  - Characters will work with the new unicode characters.
+  - Characters will work with the new Unicode characters.
 
     `LChInt IntTy`, `LIntCh IntTy`
 
@@ -134,27 +130,27 @@ The proposal consists of the following changes:
 
 
   - Conversion functions: Additionally, the following primitive
-    functions will be introduced to convert between unicode and byte
+    functions will be introduced to convert between Unicode and byte
     strings:
 
     `LFromUtf8`: Takes a byte string which must be legal UTF-8 and
-    returns a unicode string (or produces an error if the byte string
+    returns a Unicode string (or produces an error if the byte string
     is not legal UTF-8).
 
-    `LToUtf8`: Takes a unicode string and returns the UTF-8
+    `LToUtf8`: Takes a Unicode string and returns the UTF-8
     representation as a byte string.
 
     Other conversion functions (e.g. `LFromUtf16`) are possible but need
-    not be primitives (although this may be more efficient for backends
+    not be primitives (although this may be more efficient for back-ends
     which use these encodings internally for their strings).
 
 
 ### Foreign Function Interface
 
-I think that conversion between unicode strings and FFI strings should
-also be handled by the respective backends, because conversion could be
-necessary (e.g. C) or not (e.g. Javascript). This could be done implicitly
-by the backend or with new built-in conversion functions `LUStrToFStr`
+I think that conversion between Unicode strings and FFI strings should
+also be handled by the respective back-ends, because conversion could be
+necessary (e.g. C) or not (e.g. JavaScript). This could be done implicitly
+by the back-end or with new built-in conversion functions `LUStrToFStr`
 and `LFStrToUStr`.
 
 
@@ -176,35 +172,35 @@ can stay the way they are.
 
 At first I thought that we would really only need to have a byte
 string primitive in the language. Unicode strings could simply be
-decoded to and encoded from byte strings in userspace. However, since
-we support several backends (which I think is actually quite a
-feature) I believe that it is essential to have primitive types for
-both byte strings and unicode strings. Some of the backends have a
-native representation of unicode strings (e.g. JavaScript and Java)
-and will want to reuse this representation (interoperability with
-existing code is enough of an argument).
+decoded to and encoded from byte strings in user space. However, since
+we support several back-ends (which I think is actually quite a
+feature) I believe that it is necessary to have primitive types for
+both byte strings and Unicode strings. Some of the back-ends have a
+native representation of Unicode strings (e.g. JavaScript and Java)
+and will want to reuse this representation (if only for easier interoperability
+with their host language).
 
 
 ## Internal Representation of Unicode Strings
 
-This still leaves us with the question of how we will encode unicode
-strings in the backends we control (C and LLVM).
+This still leaves us with the question of how we will encode Unicode
+strings in the back-ends we control (C and LLVM).
 
-Note that the choice of the internal representation is fairly
+The choice of the internal representation is fairly
 orthogonal to the rest of this proposal: Since the representation is
-opaque in user space it can be swapped out later.
+opaque in user-space it can be swapped out later.
 
-That said, I believe that unicode strings should be UTF-8 encoded.
+That said, I believe that Unicode strings should be UTF-8 encoded.
 UTF-8 has the following advantages:
 
 - It is the most space efficient encoding.
 
-- It is the de-facto standard in the *nix world and on the net. This
+- It is the standard in the *nix world and on the net. This
   avoids re-encodings.
 
 - It is not byte-order sensitive.
 
-- It is backward compatible: 7-bit ASCII strings are falid UTF-8. No
+- It is backward compatible: 7-bit ASCII strings are valid UTF-8. No
   null bytes.
 
 The main disadvantage is that UTF-8 does not allow O(1) string
@@ -317,8 +313,8 @@ and fixed-width encodings: It requires a byte-order-mark and is less
 memory efficient than UTF-8 for much text that is found on a computer.
 One also loses constant time character indexing. *However*, 4-byte
 characters appear sufficiently infrequently that many implementations
-don't get them right.^[[UTF-8 Everywhere], [Should UTF-16 be
-considered harmful?]].
+don't get them right. ([UTF-8 Everywhere], [Should UTF-16 be
+considered harmful?]).
 
 
 ### UTF-32 / UCS-4
@@ -346,7 +342,7 @@ width. However, this encoding has the following disadvantages:
 
 - UCS-4 is very space inefficient (see above). If there is a single
   character that is not in the base plane (such as, for example, an
-  emoji simlie), then the entire string has to be UCS-4 encoded.
+  emoji smile), then the entire string has to be UCS-4 encoded.
 
 - Re-encoding: if a character is appended to a string and this new
   character is outside of the previously used character set the entire
@@ -357,11 +353,11 @@ width. However, this encoding has the following disadvantages:
 
 - Re-encoding of strings from elsewhere: A lot of text nowadays is
   UTF-8 encoded and a lot of protocols have UTF-8 as their standard
-  encoding^[[UTF-8 Everywhere]]. Reading these strings requires an
-  additional encoding step and writing them back requires a decoding
+  encoding. Reading these strings requires an
+  additional decoding step and writing them back requires an encoding
   step.
 
-- Encoding Complex: The implementation seems quite complex. The main
+- Complex: The implementation seems quite complex. The main
   benefit of this approach seems to be that one has constant time
   indexing.
 
