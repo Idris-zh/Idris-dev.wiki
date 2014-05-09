@@ -1,14 +1,17 @@
 During the Goteborg Meet-up in April/May 2014 a meta discussion was held to discuss various community related items.
 The minutes are given below. 
 
-## Distribution of Idris Governance.
+## Distribution of Maintainance Work
 
-The aim is to ease the load concerning governance of the Idris project away from the lead maintainer: Edwin Brady.
+The aim is to ease the burden of ongoing maintenance of the Idris project on the lead maintainer: Edwin Brady.
 
 ### Pull requests
 It was decided that to increase the through put of pull requests we are giving commit rights to idris-dev to: David Christiansen and Raichoo.
 Each developer who has commit rights will be responsible for areas of Idris they are knowledgeable in.
 If a committer has concerns over a pull request they shall defer to Edwin.
+
+## Web site updates
+David nad raichoo have been given access to edit the project web site.
 
 ### How to make library stuff become included
 Developers adding content to the idris prelude and library, should make a pull request but be prepared to have said request sit until authorized for inclusion.
@@ -21,7 +24,7 @@ It was decided to deprecate the contribs folder away from the main project and i
 ## Release Patterns
 It was decided to use release milestones and issues on GitHub to track the status of the projects for release.
 
-There is an adhoc backwards compatibility checking script used to construct/check releases that will be added to the list of milestones. This script should be polished and made publishable.
+There is an *ad hoc* backwards compatibility checking script used to construct/check releases that will be added to the list of milestones. This script should be polished and made publishable.
 It was also agreed upon that there should be more general documentation relating to how releases are done
 
 As part of the release updated versions of idris doc for the prelude and library should be made available.
