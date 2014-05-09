@@ -102,6 +102,7 @@ This should be enough to install Idris:
 
 ```bash
 [hsenv]$ cabal update
+[hsenv]$ cabal install alex
 [hsenv]$ cabal install idris
 ```
 
