@@ -1,6 +1,6 @@
 Idris on Debian jessie
 
-[updated in feb' 2014 for idris 0.9.11.1 / ghc 7.6 from debian]
+[updated in may 2014 for idris 0.9.12 / ghc 7.6 from debian]
 
 *jessie* is the codename of Debian's current testing release, and it is a
 good starting point to install Idris: Whereas *wheezy*, Debian's current
@@ -62,7 +62,7 @@ Activate this environment with
 $ source .hsenv/bin/activate
 ```
 
-(as desribed in the output of issuing the command `hsenv` above,
+(as described in the output of issuing the command `hsenv` above,
 not shown here). This will give you an indication of your env
 being activated at the prompt:
 
@@ -163,12 +163,12 @@ before actually running it, i. e. run
 then install a few of the packages above, (dry) run again, and see how
 the list of packages to be installed by cabal gets shorter.  I. e. you
 might want to jump back and forth between dry running cabal install
-und apt-get installing a few packages, before actually installing
+and apt-get installing a few packages, before actually installing
 idris.
 
 
-Anyway, the list above is what I used in february 2014 / with ghc 7.6
-You should be able to veryfy in a fresh hsenv, that indeed the list of
+Anyway, the list above is what I used in may 2014 / with ghc 7.6
+You should be able to verify in a fresh hsenv, that indeed the list of
 cabal built packages gets shorter this way.
 
 It should be pointed out though: some Debian Haskell packages
@@ -179,7 +179,7 @@ version than the ones provided by jessie, e. g.
 # apt-get install libghc-aeson-dev
 # apt-get install libghc-data-lens-dev
 ```
-will just be ignorde in the Idris installation.
+will just be ignored in the Idris installation.
 But having them installed from Debian, doesn't hurt (impede)
 installation any more (as used to be the case for older versions
 of Idris/cabal) 
