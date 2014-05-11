@@ -5,7 +5,8 @@ If you know of a resource that hasn't been linked here please add it.
 Things change, so please bear this in mind when consuming the material. Where possible the most suitable released version (on hackage) of `Idris` used has been referenced.
 
 | Title                | Description                                         | Date | Version of `Idris` |
-| -------------------- | --------------------------------------------------- | ---- | ------------------ 
+| -------------------- | --------------------------------------------------- | ---- | ------------------| 
+|[Tic Tac Type: Dependent Types with Idris](https://speakerdeck.com/markhibberd/tic-tac-type-dependent-types-with-idris)| This talk will step through an end-to-end example in Idris, from fundamentals like building type-safe APIs, and performing IO through to building user interfaces. | 2014-05-09 | 0.9.12|
 |[Idris: verifying a monoid](https://www.youtube.com/watch?v=P82dqVrS8ik)| Ensuring an instance of the Monoid type-class actually satisfies the "monoid laws" (i.e. associativity, left identity and right identity) using Idris, a dependently typed programming language. | 2014-04-27 | 0.9.12|
 | [Idris: Type safe printf](https://www.youtube.com/watch?v=fVBck2Zngjo) |  Demonstrating creation of a type safe printf function using Idris, a dependently typed programming language.  | 2014-04-22    |  0.9.12 |
 | [Dependently Typed Programming in Idris: A Demo](http://bmsherman.github.io/idris-drc-3-26-14/) | David Christiansen gave a talk at a Haskell DC meet-up. | 2014-03-26 | 0.9.12 |
