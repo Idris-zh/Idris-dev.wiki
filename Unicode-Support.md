@@ -8,32 +8,34 @@ a discussion and the best alternative being chosen.**
 
 ## Implementation Alternatives
 
-There are two possible ways to add unicode capabilities to Idris
+There are two possible ways to add Unicode capabilities to Idris
 strings:
 
-  1. Define a type for Unicode strings within Idris as in `Data.Text`
+  1. Unicode strings are defined in Idris source code as in `Data.Text`
      by @ziman.
 
-  2. Introduce a new primitive type for Unicode strings and extend
-     operations.
+  2. A new primitive type for Unicode strings is introduced and 
+     primitive operations are extended to this new string type.
 
 The first approach has the advantage of requiring fewer primitive
 operations (no new ones will have to be added) and that more string
 operations could be directly implemented in Idris code. Furthermore,
-`Data.Text` already implements a number of String operations, these
-could simply be used.
+`Data.Text` already implements a number of String operations, and these
+could be reused.
 
 The main advantage of the second method is that the different backends
-would be free to choose how they would implement Unicode strings. This
+would be free to choose how they implement Unicode strings. This
 allows them to re-use their platforms native Unicode string libraries
-if these exist (e.g. in Java and JavaScript). Furthermore,
+if these exist (e.g. Java and JavaScript). Furthermore,
 interoperability with other code on the platform becomes easier,
-because the conversion step is avoided.
+because the conversion step between Idris' internal representation of
+Unicode strings and the platform's representation is avoided.
 
 
 ## How Strings Currently Work
 
-My understanding of how strings currently work in Idris is as follows:
+A brief overview of how strings currently work in Idris, to put the
+proposed changes in context.
 
   - Literal strings in the Idris source code are represented as Haskell
     `String`s during compilation. The C back-end escapes non-ASCII
@@ -91,25 +93,25 @@ My understanding of how strings currently work in Idris is as follows:
     `FString` and `FInt`.
 
 
-## Alternative 1: Building Unicode On Top of Bytestrings
+## Alternative 1: Defining Unicode Strings in Idris, on top of Bytestrings
 
 This alternative consists of the following tasks:
 
-a. Change the current `String` type to `ByteString`.
+ 1. Change the current `String` type to `ByteString`.
 
-b. Port Data.Text to Idris and make the `String` type what
-   `Data.Text.Text` is now. `Data.Text.Text` represents unicode
-   strings as UTF-8 encoded bytestrings.
+ 2. Move `Data.Text` to the main Idris repo and make the `String` type what
+    `Data.Text.Text` is now. `Data.Text.Text` represents Unicode
+    strings as UTF-8 encoded bytestrings.
 
-c. Let literal strings be polymorphic in the same way that literal
-   numbers are.
+ 3. Let literal strings be polymorphic in the same way that literal
+    numbers are.
 
-d. Let characters represent Unicode codepoints and change primitive
-   functions which use characters (e.g. consing characters onto
-   strings) accordingly.
+ 4. Let characters represent Unicode codepoints and change primitive
+    functions which use characters (e.g. consing characters onto
+    strings) accordingly.
 
-e. The FFIs must handle strings as UTF-8 sequences and marshall these
-   to their plattform's strings when needed.
+ 5. The FFIs must handle strings as UTF-8 sequences and marshall these
+    to their plattform's strings when needed.
 
 
 ## Alternative 2: Adding a Built-In Unicode String Type
