@@ -532,7 +532,7 @@ Idris> with Vect [1,2,3]
 ````
 
 ## The Unifier Log
-If you're having a hard time debugging why the unifier won't accept something (often while debugging the compiler itself), try applying the special operator `%unify_log` to the expression in question. This will cause the type checker to spit out all sorts of informative messages.
+If you're having a hard time debugging why the unifier won't accept something (often while debugging the compiler itself), try applying the special operator `%unifyLog` to the expression in question. This will cause the type checker to spit out all sorts of informative messages.
 
 # Language Extensions
 ## Type Providers
