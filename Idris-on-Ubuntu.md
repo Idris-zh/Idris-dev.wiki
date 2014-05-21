@@ -12,7 +12,7 @@ Then I believe a fresh Ubuntu install (assuming you've already managed to get th
 ```bash
 cabal install idris
 ```
-without further complaint.
+without further complaint, and idris will be available as `~/.cabal/bin/idris`.
 
 If you run out of memory while attempting to link Idris, try using ld.gold, by doing:
 
