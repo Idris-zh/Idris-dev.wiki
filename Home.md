@@ -25,6 +25,7 @@ To see proposals and development for new features please view [this page](https:
 * [Ubuntu](https://github.com/idris-lang/Idris-dev/wiki/Idris-on-Ubuntu)
 * [Debian](https://github.com/idris-lang/Idris-dev/wiki/Idris-on-Debian)
 * [Windows](https://github.com/idris-lang/Idris-dev/wiki/Idris-on-Windows)
+* [Experimental Windows Binaries](https://github.com/idris-lang/Idris-dev/wiki/Windows-Binaries)
 
 ## Getting more
 * [Unofficial list of third-party libraries](https://github.com/idris-lang/Idris-dev/wiki/Libraries)
