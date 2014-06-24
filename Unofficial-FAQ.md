@@ -138,7 +138,7 @@ For example,
 
 **Where is Agda's () pattern and what is `impossible`?**
 
-* `impossible` is a keyword used under certain circumstances to signal that a particular function pattern can never match. However, `impossible` cannot be used under all such circumstances, and is actually fairly limited. For the general case of proving that a particular pattern is impossible, construct a value of type _|_ and use `FalseElim` to return a value of the correct type.
+* `impossible` is a keyword used under certain circumstances to signal that a particular function pattern can never match. However, `impossible` cannot be used under all such circumstances, and is actually fairly limited. For the general case of proving that a particular pattern is impossible, construct a value of type `_|_` and use `FalseElim` to return a value of the correct type.
 
 `impossible` can only be used if the pattern it applies to cannot be unified. For example, in
 
