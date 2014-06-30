@@ -7,6 +7,12 @@ Here are some third-party libraries for Idris:
 | Lightyear            | Parser combinators                                  | [ziman/lightyear](https://github.com/ziman/lightyear)            |
 | idris-monadic-parser | A lightweight alternative                           | [tauli/idris-monadic-parser](https://github.com/tauli/idris-monadic-parser) |
 
+### Data
+
+| Package              | Description                                         | Repository    |
+| -------------------- | --------------------------------------------------- | ------------- |
+| text                 | Packed encoded strings. Working but not very efficient due to abuse of String as raw byte storage. | [ziman/text](https://github.com/ziman/text) |
+
 ### Bindings
 
 | Package              | Description                                         | Repository    |
