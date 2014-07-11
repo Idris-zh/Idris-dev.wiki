@@ -175,9 +175,9 @@ There is no decent documentation yet. This wiki page is the first one.
 
 There is no generally accepted terminology. We switch between "dotted", "unused", "erased", "irrelevant", "inaccessible", while each has a slightly different meaning. We need more consistent and understandable naming.
 
-If the same type is used in both erased and non-erased context, it will retain its fields to accomodate the least common denominator -- the non-erased context. This is particularly troublesome in the case of the type of (dependent) pairs, where it actually means that no erasure will be performed. We should probably locate disjoint uses of data types and split them into "sub-types".
+If the same type is used in both erased and non-erased context, it will retain its fields to accomodate the least common denominator -- the non-erased context. This is particularly troublesome in the case of the type of (dependent) pairs, where it actually means that no erasure would be performed. <s>We should probably locate disjoint uses of data types and split them into "sub-types".</s> There are three different flavours of dependent types now: `Sigma` (nothing erased), `Exists` (first component erased), `Subset` (second component erased).
 
-Case-tree building does not avoid dotted values coming from pattern-matched constructors (https://gist.github.com/ziman/10458331). This is to be fixed soon.
+<s>Case-tree building does not avoid dotted values coming from pattern-matched constructors (https://gist.github.com/ziman/10458331). This is to be fixed soon.</s> (Fixed.)
 
 Higher-order function arguments and opaque functional variables are considered to be using all their arguments. To work around this, you can force erasure via the type system, using the `Erased` wrapper: https://github.com/idris-lang/Idris-dev/blob/master/libs/base/Data/Erased.idr
 
@@ -187,7 +187,7 @@ Typeclass methods are considered to be using the union of all their implementati
 
 * Fixes to the above shortcomings in general.
 
-* Improvements to the case-tree elaborator so that it properly avoids dotted fields of data constructors.
+* <s>Improvements to the case-tree elaborator so that it properly avoids dotted fields of data constructors.</s> Done.
 
 * Compiler pragma `%default_usage used/unused` and per-function overrides `used` and `unused`, which allow the programmer to mark the return value of a function as used, even if the function is not used in `main` (which is the case when writing library code). These annotations will help library writers discover usage violations in their code before it is actually published and used in compiled programs.
 
@@ -207,7 +207,7 @@ This is a known issue and we are working on it. For now, see the section [How to
 
 A possible cause is non-totality of the function (more precisely, non-coverage). If a function is non-covering, the program needs to inspect all arguments in order to detect coverage failures at runtime. Since the function inspects all its arguments, nothing can be erased and this may transitively cause usage violations. The solution is to make the function total or accept the fact that it will use its arguments and remove some dots from the appropriate constructor fields and function arguments. (Please note that this is not a shortcoming of erasure and there is nothing we can do about it.)
 
-Another possible cause is the currently imperfect case-tree elaboration, which does not avoid dotted constructor fields (see https://gist.github.com/ziman/10458331). You can either rephrase the function or wait until this is fixed, hopefully soon.
+<s>Another possible cause is the currently imperfect case-tree elaboration, which does not avoid dotted constructor fields (see https://gist.github.com/ziman/10458331). You can either rephrase the function or wait until this is fixed, hopefully soon.</s> Fixed.
 
 #### The compiler refuses to recognise this thing as erased
 
