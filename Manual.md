@@ -34,6 +34,18 @@ Idris> the (Vect _ Nat) [1,2]
 [1,2] : Vect 2 Nat
 ````
 
+This may not work in cases where the expression still involves ambiguous names. The name can be disambiguated by using the `with` keyword (see [[Namespaces and type-directed disambiguation|Language-features#namespaces-and-type-directed-disambiguation]]):
+
+````
+Idris> sum [1,2,3]
+When elaborating an application of function Prelude.Foldable.sum:
+        Can't disambiguate name: Prelude.List.::, 
+                                 Prelude.Stream.::, 
+                                 Prelude.Vect.::
+Idris> with List sum [1,2,3]
+6 : Integer
+````
+
 ### Getting type information
 
 To ask Idris for the type of some expression, use the `:t` command. Additionally, if used with an overloaded name, Idris will provide all overloadings and their types. To ask for the type of an infix operator, surround it in parentheses.
