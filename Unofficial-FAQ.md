@@ -33,7 +33,7 @@ type Foo = Integer
 
 can be replicated in `Idris` as:
 
-```{idris}
+```{Idris}
 foo : Type
 foo = Integer
 ```
@@ -142,7 +142,7 @@ For example,
 
 `impossible` can only be used if the pattern it applies to cannot be unified. For example, in
 
-```
+```Idris
 f : (n : Nat) -> Vect n a -> Nat
 ...
 f Z (_::_) impossible
@@ -153,7 +153,7 @@ both "impossible" cases generate conflicting constraints for `n`: it must match 
 
 `impossible` can't be used to implement functions like this:
 
-```
+```Idris
 g : a -> (a -> _|_) -> _|_
 -- g _ _ impossible -- WRONG!
 g a notA = notA a
