@@ -1,6 +1,6 @@
 Based on conversations from the #idris IRC channel.
 
-### How does the Javascript back-end work?
+**How does the Javascript back-end work?**
 
 It's covered in section 12.6 JavaScript Target of the tutorial. Some [javascript notes](JavscriptNotes) are in the works.
 
@@ -266,6 +266,34 @@ Idris supports type checking and using incomplete functions at the REPL to bette
 12:49 CEST < edwinb> you might want a different form before you do a rewrite
 12:49 CEST < edwinb> you can also use 'equiv'
 ```
+
+**What paper should I cite, if I want to reference Idris?**
+Use the one from the [Journal of Functional Programming](http://journals.cambridge.org/action/displayAbstract?fromPage=online&aid=9060502):
+
+
+> EDWIN BRADY (2013). Idris, a general-purpose dependently typed programming language: Design and implementation.
+> Journal of Functional Programming, 23, pp 552-593. doi:10.1017/S095679681300018X. 
+
+
+or in BibTex:
+
+```BibTex
+@article{JFP:9060502,
+author = {BRADY,EDWIN},
+title = {Idris, a general-purpose dependently typed programming language: Design and implementation},
+journal = {Journal of Functional Programming},
+volume = {23},
+issue = {05},
+month = {9},
+year = {2013},
+issn = {1469-7653},
+pages = {552--593},
+numpages = {42},
+doi = {10.1017/S095679681300018X},
+URL = {http://journals.cambridge.org/article_S095679681300018X},
+}
+```
+
 
 ***Building Idris***
 
