@@ -268,6 +268,7 @@ Idris supports type checking and using incomplete functions at the REPL to bette
 ```
 
 **What paper should I cite, if I want to reference Idris?**
+
 Use the one from the [Journal of Functional Programming](http://journals.cambridge.org/action/displayAbstract?fromPage=online&aid=9060502):
 
 
