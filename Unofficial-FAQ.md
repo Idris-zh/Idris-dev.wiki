@@ -1,10 +1,14 @@
 Based on conversations from the #idris IRC channel.
 
-**How does the Javascript back-end work?**
+## Where is the official FAQ?
+
+* http://idris-lang.org/documentation/faq
+
+## How does the Javascript back-end work?
 
 It's covered in section 12.6 JavaScript Target of the tutorial. Some [javascript notes](JavscriptNotes) are in the works.
 
-**Is there some documentation for the standard lib? List of functions?**
+## Is there some documentation for the standard lib? List of functions?
 
 Unfortunately, the default prelude and shipped packages for `Idris` are not necessarily complete with regards to documentation.
 Ways to find out the list of functions that are shipped with `Idris` are as follows:
@@ -18,7 +22,7 @@ If you find that the shipped packages are lacking in documentation, please feel 
 [Guidelines for documentation](https://github.com/idris-lang/Idris-dev/wiki/Documentation-Guidelines) are also in development.
 A Haddock like HTML generator for `Idris` code will be developed in the near future.
 
-**Can I do type aliases in `Idris`?**
+## Can I do type aliases in `Idris`?
 
 Yes, yes you can!
 
@@ -38,11 +42,7 @@ foo : Type
 foo = Integer
 ```
 
-**Where is the official FAQ?**
-
-* http://idris-lang.org/documentation/faq
-
-**Why isn't Idris lazy?**
+## Why isn't Idris lazy?
 
 Idris is a total language, which means it has the [Church-Rosser](https://en.wikipedia.org/wiki/Church%E2%80%93Rosser_theorem) property, therefore we can reduce expressions however we want, lazily or eagerly, and the result will be the same.
 
@@ -52,7 +52,7 @@ In Haskell, we can define new operators with "short circuit" behavior (like C's 
 
 To summarize, the choice lazy vs. eager does not make a theoretical difference, we don't need to worry about evaluating an undefined or non-terminating term, and eager evaluation is more predictable.
 
-**Will there be support for unicode characters for operators?**
+## Will there be support for unicode characters for operators?
 
 Taken from the following [comment](https://github.com/idris-lang/Idris-dev/pull/694#issuecomment-29559291).
 There are several reasons why we should not support unicode operators:
@@ -64,11 +64,11 @@ There are several reasons why we should not support unicode operators:
 * There seems to be a tendency to go over the top with use of Unicode. For example, using sharp and flat for delay and force (or is it the other way around?) in Agda seems gratuitous. I really don't want to encourage this sort of thing, when words are often better.
 
 I know that used with care it can make things look pretty.
-But so can lhs2TeX.
+But so can `lhs2TeX`.
 And I'm sure that in a few years time things will be different and software will cope better and it will make sense to revisit this.
 For now, however, I would prefer not to allow arbitrary unicode symbols in operators.
 
-**Can I have lazy evaluation if I want it?**
+## Can I have lazy evaluation if I want it?
 
 Idris has typed laziness as of Februrary 2014. As stated in an [email by Edwin Brady](https://groups.google.com/forum/#!topic/idris-lang/cpKH8-QY0TI)
 
@@ -94,7 +94,7 @@ or : False True = True
 
 only evaluates its second argument if the first is False.
 
-**Where are records?**
+## Where are records?
 
 * (2012-01-27) The 'record' keyword is just like the 'data' keyword except that you can only have one constructor, and you need to annotate the binders with names to get projection functions.
 
@@ -125,9 +125,7 @@ Update syntax is first class, so `record { name = n }` is itself a function. Upd
 
 * Field names live in their own sub-namespace. So in the above example, `name` and `age` live in the `Person` namespace.
 
-    
-
-**Empty data declarations don't work?**
+## Empty data declarations don't work?
 
 For example,
 ```Idris
@@ -145,7 +143,7 @@ data Void : Type where {
 
 * (2012-01-26) There is an empty type, `_|_`, and an eliminator `FalseElim`.
 
-**Where is Agda's () pattern and what is `impossible`?**
+## Where is Agda's () pattern and what is `impossible`?
 
 * `impossible` is a keyword used under certain circumstances to signal that a particular function pattern can never match. However, `impossible` cannot be used under all such circumstances, and is actually fairly limited. For the general case of proving that a particular pattern is impossible, construct a value of type `_|_` and use `FalseElim` to return a value of the correct type.
 
@@ -171,7 +169,7 @@ g a notA = notA a
 Here, the impossibility is not caught by the compiler during the unification phase, so `impossible` doesn't work (and if you try, the compiler will complain that "this is a valid case"). Instead, we need to implement a function body.
 
 
-**Can't propositional arguments be made implicit?**
+## Can't propositional arguments be made implicit?
 
 For example, `isCons l = True` in the following,
 
@@ -191,11 +189,11 @@ head : (xs : List a) -> {auto p : isCons xs = True} -> a
 head (x :: xs) = x
 ```
 
-**Why are there both Haskell-style and GADT/Agda-style `data` declarations? Doesn't the latter subsume the former?**
+## Why are there both Haskell-style and GADT/Agda-style `data` declarations? Doesn't the latter subsume the former?
 
 * Sometimes Haskell-style is less verbose. 
 
-**Why does my instance declaration give the error "Can't resolve instance"?**
+## Why does my instance declaration give the error "Can't resolve instance"?
 
 This can be a result of not having fulfilled the prerequisites for the instance. For example, if you try to implement ````Monad```` for your type ````F```` without first implementing Functor and Applicative, you may get the message:
 
@@ -205,7 +203,7 @@ Can't resolve type class Monad F
 
 on the line that begins your instance declaration. Inspect the type class definition to find out what prerequisites there are.
 
-**Does Idris work with Cygwin?**
+## Does Idris work with Cygwin?
 
 Idris works well under MinGW: see [[Idris on Windows]]. Alternatively, users have reported success using Idris with Cygwin by doing the following:
 
@@ -224,9 +222,7 @@ from the console. Now you should be able to run Idris from Powershell and Cygwin
 To use versions greater than 0.9.7, also install the Cygwin packages:
 
 * libffi-devel
-
 * pkg-config
-
 * libffi
 
 A tiny change needs to be made to the Haskell bindings for libffi to get them to work with Cygwin. Run
@@ -243,14 +239,15 @@ In the commandline install the package then
 
 Then just run make in the folder that you downloaded Idris to.
 
-**Can I use C structs directly when binding functions through the FFI?**
+## Can I use `C` structs directly when binding functions through the FFI?
 
 Currently there is no support for this. It is technically feasible, but at the moment the focus has been on keeping the FFI simple. Patches implementing this functionality will be considered, but there is no guarantee at this time. The best approach would be to contact edwinb and the other idris developers before starting in on the work.
 
-**Why is the module system so basic/limited?**
+## Why is the module system so basic/limited?
+
 > \<edwinb\> Doing modules right is a research problem I have almost no interest in. Not that I'm stopping anyone else.
 
-**My proof works in the file, but not interactively. What gives?**
+## My proof works in the file, but not interactively. What gives?
 
 The following code type checks, but if you comment out the proof and try to do it in the interpreter via ````:p````, it needs an additional ````compute```` before intros or it won't work:
 
@@ -269,21 +266,22 @@ multOneRightStepCase = proof
 
 This is because the type checker normalises the terms, while the proof shell requires the user to control normalisation by hand. This is to make it easier to use rewriting, which uses a purely syntactic match.
 
-**Where is mapM?**
+## Where is mapM?
 
 Because Monad inherits from Applicative, some duplicated operations are not present. See ````traverse```` in ````Prelude.Applicative````.
 
-**Why do functions without accompanying definitions type check?**
+## Why do functions without accompanying definitions type check?
 
 Idris supports type checking and using incomplete functions at the REPL to better aid the interactive development process, similarly to functions with meta-variables. However, it is still not possible to compile those incomplete programs (as expected).
 
-**Why do I have to use the `compute` tactic manually?**
+## Why do I have to use the `compute` tactic manually?
+
 ```
 12:49 CEST < edwinb> you might want a different form before you do a rewrite
 12:49 CEST < edwinb> you can also use 'equiv'
 ```
 
-**What paper should I cite, if I want to reference Idris?**
+## What paper should I cite, if I want to reference Idris?
 
 Use the one from the [Journal of Functional Programming](http://journals.cambridge.org/action/displayAbstract?fromPage=online&aid=9060502):
 
@@ -311,15 +309,14 @@ URL = {http://journals.cambridge.org/article_S095679681300018X},
 }
 ```
 
+## Building Idris
 
-***Building Idris***
-
-**Can Idris be built without the LLVM backend?**
+### Can Idris be built without the LLVM backend?
 
 Yes, it can. If the ````LLVM```` flag is set to false in the cabal invocation the LLVM backend will be
 stubbed out and none of its dependencies will be required to build Idris. The flag is passed like this: 
 ````cabal install -f -LLVM````
 
-**How do I get cabal to find gc.h?**
+### How do I get cabal to find `gc.h`?
 
 This is an open bug; see https://github.com/edwinb/Idris-dev/issues/427.  The work-around, if you're using linux (or some other OS) with `pkg-config` installed, is to install gc (you can manually install gc from http://www.hpl.hp.com/personal/Hans_Boehm/gc/gc_source/; I installed 7.2d, but I don't think it matters much), and then, assuming you are building from source, apply https://github.com/edwinb/Idris-dev/pull/428 locally.
