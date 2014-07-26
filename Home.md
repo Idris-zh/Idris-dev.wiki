@@ -14,7 +14,7 @@ The documentation, the [official tutorial](http://eb.host.cs.st-andrews.ac.uk/wr
 * [Official Idris tutorial](http://eb.host.cs.st-andrews.ac.uk/writings/idris-tutorial.pdf)
 * [Official Idris FAQ (maintained by Edwin Brady)](http://www.idris-lang.org/documentation/faq)
 * [Unofficial FAQ (maintained by anyone who wants to)](https://github.com/idris-lang/Idris-dev/wiki/Unofficial-FAQ)
-* [Generated API docs](http://www.idris-lang.org/documentation/)
+* [Generated API docs](http://www.idris-lang.org/docs/)
 * You can post questions to the [mailing list](http://groups.google.com/group/idris-lang), and #idris on Freenode is generally fairly active.
 * The still-incomplete [unofficial manual](https://github.com/idris-lang/Idris-dev/wiki/Manual) aims at being the kind of documentation that you can look things up in.
 
