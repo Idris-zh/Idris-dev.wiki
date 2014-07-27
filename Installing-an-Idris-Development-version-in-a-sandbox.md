@@ -68,7 +68,7 @@ reuleaux@mirabelle {master} ~/dev $
 
 To sum up:
 
-* We need to install some of Idris\' dependencies from hackage
+* We need to install some of Idris dependencies from hackage
   (therefore --only-dependencies)
 
 * Idris itself we are going to install from the git repo
@@ -89,7 +89,7 @@ install those packages: leave out the --dry-run and the "| highlight-versions"
 
 ```bash
 $ cabal install --only-dependencies idris
-```bash
+```
 
 Some requirements (that I take for granted), maybe necessary,
 and should be mentioned here (cf. Idris-on-Debian wiki): haskell-platform
@@ -101,7 +101,7 @@ in the simplest case with just make
 
 ```bash
 $ make
-```bash
+```
 
 [should also describe here, how to compile with test support...]
 
@@ -124,7 +124,6 @@ reuleaux@mirabelle {master} ~/dev $ ./.cabal-sandbox/bin/idris
 Idris is free software with ABSOLUTELY NO WARRANTY.            
 For details type :warranty.
 Idris>
-
-```bash
+```
 
 
