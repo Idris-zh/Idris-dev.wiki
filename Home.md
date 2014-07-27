@@ -25,6 +25,7 @@ To see proposals and development for new features please view [this page](https:
 * [Mac OS X](https://github.com/idris-lang/Idris-dev/wiki/Idris-on-OS-X-using-Homebrew)
 * [Ubuntu](https://github.com/idris-lang/Idris-dev/wiki/Idris-on-Ubuntu)
 * [Debian](https://github.com/idris-lang/Idris-dev/wiki/Idris-on-Debian)
+* [Git+Sandbox](https://github.com/idris-lang/Idris-dev/wiki/Installing-an-Idris-Development-version-in-a-sandbox)
 * [Windows](https://github.com/idris-lang/Idris-dev/wiki/Idris-on-Windows)
 * [Vagrant](https://github.com/joelclermont/vagrant-idris)
 * [Experimental Windows Binaries](https://github.com/idris-lang/Idris-dev/wiki/Windows-Binaries)
