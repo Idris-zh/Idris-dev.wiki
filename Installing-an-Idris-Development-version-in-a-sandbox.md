@@ -64,11 +64,11 @@ vector-binary-instances-0.2.1.0
 xss-sanitize-0.3.5.2
 cheapskate-0.1.0.1
 reuleaux@mirabelle {master} ~/dev $
-```bash
+```
 
 To sum up:
 
-* We need to install some of Idris' dependencies from hackage
+* We need to install some of Idris\' dependencies from hackage
   (therefore --only-dependencies)
 
 * Idris itself we are going to install from the git repo
