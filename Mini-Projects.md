@@ -8,7 +8,7 @@ For example:
 + Investigating and fixing the reports on the issue tracker ([low-hanging fruit](https://github.com/idris-lang/Idris-dev/issues?labels=Low+hanging+fruit&page=1&state=open) designates issues that we believe to be easier than others)
 + Low level bindings for various C APIs, including, but not limited to:
  + Network sockets
- + libgcrypt/libsodiu,
+ + libgcrypt,
  + libSDL
 + High level, more dependently typed bindings for the above.
 + Polishing the packaging system
