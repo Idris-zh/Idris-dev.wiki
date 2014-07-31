@@ -104,8 +104,3 @@ Note: `%assert_total` and `%no_implicit` work globally.
 %error_handlers <list of names>
 %language <extension>
 ```
-```
-%logging <level>
-%access <>
-
-```
