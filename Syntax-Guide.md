@@ -81,7 +81,6 @@ covering
 %reflection
 %specialise [<name list>]
 ```
-Note: `%assert_total` and `%no_implicit` work globally.
 ## Misc
 ### Comments
 ```
