@@ -7,7 +7,7 @@ This is the in-progress, unofficial user manual for Idris. Contributions are wel
   - [REPL commands](#repl-commands)
   - [Colours](#colours)
   - [Initialisation scripts](#initialisation-scripts)
-* Advanced
+* [Advanced](#advanced)
 * [Language extensions](#language-extensions)
   - [Type providers](#type-providers)
 * [[Syntax Guide]]
