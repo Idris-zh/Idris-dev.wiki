@@ -9,6 +9,8 @@ This is the in-progress, unofficial user manual for Idris. Contributions are wel
   - [Initialisation scripts](#initialisation-scripts)
 * [Advanced](#advanced)
 * [Miscellaneous](#miscellaneous)
+  - [Implicit arguments](#implicit-arguments)
+  - [Typeclasses](#typeclasses)
 * [Language extensions](#language-extensions)
   - [Type providers](#type-providers)
 * [[Syntax Guide]]
@@ -567,6 +569,14 @@ foo : {n : Nat} -> Nat
 foo {n} = n
 ````
 That is, `{x}` behaves like `{x=x}`.
+
+## Typeclasses
+### Existence of an instance
+In order to show that an instance of some typeclass is defined for some type, one could use the `%instance` keyword:
+````
+foo : Num Nat
+foo = %instance
+````
 
 # Language Extensions
 ## Type Providers
