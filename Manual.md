@@ -8,6 +8,7 @@ This is the in-progress, unofficial user manual for Idris. Contributions are wel
   - [Colours](#colours)
   - [Initialisation scripts](#initialisation-scripts)
 * [Advanced](#advanced)
+* [Miscellaneous](#miscellaneous)
 * [Language extensions](#language-extensions)
   - [Type providers](#type-providers)
 * [[Syntax Guide]]
@@ -545,6 +546,27 @@ Idris> with Vect [1,2,3]
 
 ## The Unifier Log
 If you're having a hard time debugging why the unifier won't accept something (often while debugging the compiler itself), try applying the special operator `%unifyLog` to the expression in question. This will cause the type checker to spit out all sorts of informative messages.
+
+# Miscellaneous
+## Implicit arguments
+### Pattern matching
+Pattern matching is only allowed on implicit arguments when they are referred by name, e.g.:
+````
+foo : {n : Nat} -> Nat
+foo {n = Z} = Z
+foo {n = S k} = k
+````
+or
+````
+foo : {n : Nat} -> Nat
+foo {n = n} = n
+````
+The latter could be shortened to the following:
+````
+foo : {n : Nat} -> Nat
+foo {n} = n
+````
+That is, `{x}` behaves like `{x=x}`.
 
 # Language Extensions
 ## Type Providers
