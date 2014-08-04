@@ -320,3 +320,20 @@ stubbed out and none of its dependencies will be required to build Idris. The fl
 ### How do I get cabal to find `gc.h`?
 
 This is an open bug; see https://github.com/edwinb/Idris-dev/issues/427.  The work-around, if you're using linux (or some other OS) with `pkg-config` installed, is to install gc (you can manually install gc from http://www.hpl.hp.com/personal/Hans_Boehm/gc/gc_source/; I installed 7.2d, but I don't think it matters much), and then, assuming you are building from source, apply https://github.com/edwinb/Idris-dev/pull/428 locally.
+
+### Cabal fails to install Idris, what could I do?
+
+If you have not forgot to `cabal update`, it could be caused by dependency issues, and in most cases it helps to create a [sandbox](http://coldwa.st/e/blog/2013-08-20-Cabal-sandbox.html):
+````
+cabal sandbox init
+cabal install idris
+````
+If the problem is not in dependencies, it could be caused by unexpected updates of the packages used by Idris, in which case it might help to get a fresh (development) version from github:
+````
+git clone git@github.com:idris-lang/Idris-dev.git
+make
+````
+
+### I have installed Idris into a cabal sandbox, but where is the executable?
+
+By default, cabal installs sandboxed executables into `.cabal-sandbox/bin/`, so don't forget to add that into your `PATH`.
