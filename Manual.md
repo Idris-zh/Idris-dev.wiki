@@ -437,6 +437,8 @@ lemma: No more goals.
 -lemma>
 ````
 
+* **refine** - Use a name to refine the goal. If the name needs arguments, introduce them as new goals.
+
 * **trivial** - Satisfies the goal using an assumption that matches its type.
 
 ````
@@ -649,10 +651,10 @@ Two goals were created: one for `Z` and one for `S`.
 #### Less commonly-used tactics
 * **applyTactic** - Apply a user-defined tactic. This should be a function of type `List (TTName, Binder TT) -> TT -> Tactic`, where the first argument represents the proof context and the second represents the goal. If your tactic will produce a proof term directly, use the `Exact` constructor from `Tactic`.
 * **attack** - ?
+* **equiv** - Replaces the goal with a new one that is convertible with the old one
 * **fill** - ?
 * **focus** - ?
 * **mrefine** - ?
-* **refine** - ?
 * **reflect** - ?
 * **solve** - Takes a guess with the correct type and fills a hole with it, closing a proof obligation. This happens automatically in the interactive prover, so `solve` is really only relevant in tactic scripts used for helping implicit argument resolution.
 * **try** - ?
