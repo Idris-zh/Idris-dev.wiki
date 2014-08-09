@@ -6,6 +6,7 @@ Structured string literals seek to solve this problem by providing a type-safe c
 * [String Interpolation](http://docs.scala-lang.org/overviews/core/string-interpolation.html) in [**Scala**](http://www.scala-lang.org/)
 * [User-defined Literals](http://en.cppreference.com/w/cpp/language/user_literal) in [**C++**](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2010/n3092.pdf)
 * [Quasiquotation](http://www.haskell.org/haskellwiki/Quasiquotation) in [**Haskell**](http://www.haskell.org/haskellwiki/Haskell)
+* [Type-specific languages](http://www.cs.cmu.edu/~aldrich/papers/ecoop14-tsls.pdf) in [**Wyvern**](http://www.cs.cmu.edu/~aldrich/wyvern/)
 
 
 ## Description
