@@ -2,6 +2,8 @@ Note: this is still a fairly raw set of notes taken by David Christiansen at Edw
 
 This document assumes that you are already familiar with Idris. It is intended for those who want to work on the internals.
 
+People looking to develop new back ends may want to look at [[Idris back end IRs|Idris-back-end-IRs]]
+
 #  Core/TT.hs
 Idris is compiled to a simple, explicit core language. This core language is called TT because it looks a bit like a Π. It's a minimal language, with a locally nameless representation. That is, local variables are represented with de Bruijn indices and globally-defined constants are represented with names.
 
