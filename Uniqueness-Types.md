@@ -71,8 +71,52 @@ The `Type*` type stands for either unique or non-unique types. Since such a func
 It quickly becomes obvious when working with uniqueness types that having only one reference at a time can be painful. For example, what if we want to display a list before updating it?
 
     showU : Show a => UList a -> String
+    showU xs = "[" ++ showU' xs ++ "]" where
+      showU' : UList a -> String
+      showU' [] = ""
+      showU' (x :: xs) = show x ++ ", " ++ showU xs
 
-TODO
+This is a valid definition of `showU`, but unfortunately it consumes the list! So the following function would be invalid:
+
+    printAndUpdate : UList Int -> IO ()
+    printAndUpdate xs = do putStrLn (showU xs)
+                           let xs' = umap (*2) xs -- xs no longer available!
+                           putStrLn (showU xs')
+
+Still, one would hope to be able to display a unique list without problem, since it merely _inspects_ the list; there are no updates. We can achieve this, using the notion of _borrowing_. A Borrowed type is a Unique type which can be inspected at the top level (by pattern matching, or by _lending_ to another function) but no further. This ensures that the internals (i.e. the arguments to top level patterns) will not be passed to any function which will update them. 
+
+`Borrowed` converts a `UniqueType` to a `BorrowedType`. It is defined as follows (along with some additional rules in the typechecker):
+
+    data Borrowed : UniqueType -> BorrowedType where
+         Read : {a : UniqueType} -> a -> Borrowed a
+         
+    implicit
+    lend : {a : UniqueType} -> a -> Borrowed a
+    lend x = Read x
+
+A value can be "lent" to another function using `lend`. Arguments to `lend` are not counted by the type checker as a reference to a unique value, therefore a value can be lent as many times as desired. Using this, we can write `showU` as follows:
+
+    showU : Show a => Borrowed (UList a) -> String
+    showU xs = "[" ++ showU' xs ++ "]" where
+      showU' : Borrowed (UList a) -> String
+      showU' [] = ""
+      showU' (Read (x :: xs)) = show x ++ ", " ++ showU (lend xs)
+
+Unlike a unique value, a borrowed value may be referred to as many times as desired. However, there is a restriction on how a borrowed value can be used. After all, much like a library book or your neighbour's lawnmower, if a function borrows a value it is expected to return it in exactly the condition in which it was received! 
+
+The restriction is that when a `Borrowed` type is matched, any pattern variables under the `Read` which have a unique type may not be referred to at all on the right hand side (unless they are themselves `lent` to another function). This ensures that the value cannot be passed to any function which destructively updates the value.
+
+Since `lend` is implicit, in practice for functions to lend and borrow values merely requires the argument to be marked as `Borrowed`. We can therefore write `showU` as follows:
+
+    showU : Show a => Borrowed (UList a) -> String
+    showU xs = "[" ++ showU' xs ++ "]" where
+      showU' : Borrowed (UList a) -> String
+      showU' [] = ""
+      showU' (x :: xs) = show x ++ ", " ++ showU xs
 
 ### Problems/Disadvantages/Still to do...
+
+This is a work in progress, there is lots to do. The most obvious problem is the loss of abstraction. On the one hand, we have more precise control over memory usage with `UniqueType` and `BorrowedType`, but they are not in general compatible with functions polymorphic over `Type`. In the short term, we can start to write reactive and low memory systems with this, but longer term it would be nice to support more abstraction.
+
+We also haven't checked any of the metatheory, so this could all be fatally flawed! The implementation is based to a large extent on [Uniqueness Typing Simplified](http://lambda-the-ultimate.org/node/2708), by de Vries et al, so there is reason to believe things should be fine, but we still have to do the work.
 
