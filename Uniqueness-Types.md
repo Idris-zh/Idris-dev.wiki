@@ -120,3 +120,4 @@ This is a work in progress, there is lots to do. The most obvious problem is the
 
 We also haven't checked any of the metatheory, so this could all be fatally flawed! The implementation is based to a large extent on [Uniqueness Typing Simplified](http://lambda-the-ultimate.org/node/2708), by de Vries et al, so there is reason to believe things should be fine, but we still have to do the work.
 
+Much as there are with linear types, there are some annoyances when trying to prove properties of functions with unique types (for example, what counts as a use of a value). Since we require _at most_ one use of a value, rather than _exactly_ one, this seems to be less of an issue in practice, but still needs thought.
