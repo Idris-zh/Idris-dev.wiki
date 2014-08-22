@@ -104,7 +104,7 @@ A value can be "lent" to another function using `lend`. Arguments to `lend` are 
 
 Unlike a unique value, a borrowed value may be referred to as many times as desired. However, there is a restriction on how a borrowed value can be used. After all, much like a library book or your neighbour's lawnmower, if a function borrows a value it is expected to return it in exactly the condition in which it was received! 
 
-The restriction is that when a `Borrowed` type is matched, any pattern variables under the `Read` which have a unique type may not be referred to at all on the right hand side (unless they are themselves `lent` to another function). This ensures that the value cannot be passed to any function which destructively updates the value.
+The restriction is that when a `Borrowed` type is matched, any pattern variables under the `Read` which have a unique type may not be referred to at all on the right hand side (unless they are themselves `lent` to another function). Additionally (and perhaps annoyingly...) the _scope_ of a let binding is assumed to be evaluated in full before the value is evaluated, so even a `Borrowed` value cannot be used in a let binding if it is also used in the scope. This ensures that the value cannot be passed to any function which destructively updates the value.
 
 Since `lend` is implicit, in practice for functions to lend and borrow values merely requires the argument to be marked as `Borrowed`. We can therefore write `showU` as follows:
 
@@ -115,8 +115,6 @@ Since `lend` is implicit, in practice for functions to lend and borrow values me
       showU' (x :: xs) = show x ++ ", " ++ showU' xs
 
 ### Problems/Disadvantages/Still to do...
-
-The rules for `BorrowedType` are not quite right and still let you delete things in the wrong order...
 
 This is a work in progress, there is lots to do. The most obvious problem is the loss of abstraction. On the one hand, we have more precise control over memory usage with `UniqueType` and `BorrowedType`, but they are not in general compatible with functions polymorphic over `Type`. In the short term, we can start to write reactive and low memory systems with this, but longer term it would be nice to support more abstraction.
 
