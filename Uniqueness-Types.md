@@ -108,6 +108,14 @@ Unlike a unique value, a borrowed value may be referred to as many times as desi
 
 The restriction is that when a `Borrowed` type is matched, any pattern variables under the `Read` which have a unique type may not be referred to at all on the right hand side (unless they are themselves `lent` to another function). Additionally (and perhaps annoyingly...) the _scope_ of a let binding is assumed to be evaluated in full before the value is evaluated, so even a `Borrowed` value cannot be used in a let binding if it is also used in the scope. This ensures that the value cannot be passed to any function which destructively updates the value.
 
+The reason for the `let` restriction is to prevent definitions of the following form being valid, where the `let` bound function using a borrowed type is run _after_ the unique value `xs` has been discarded with `free`:
+
+    foo : UList Int -> IO ()
+    foo xs = do let f = \x : Int => showU xs
+                putStrLn $ free xs
+                putStrLn $ f 42
+                return ()
+
 Since `lend` is implicit, in practice for functions to lend and borrow values merely requires the argument to be marked as `Borrowed`. We can therefore write `showU` as follows:
 
     showU : Show a => Borrowed (UList a) -> String
