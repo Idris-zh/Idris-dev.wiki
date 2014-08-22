@@ -100,7 +100,7 @@ A value can be "lent" to another function using `lend`. Arguments to `lend` are 
     showU xs = "[" ++ showU' xs ++ "]" where
       showU' : Borrowed (UList a) -> String
       showU' [] = ""
-      showU' (Read (x :: xs)) = show x ++ ", " ++ showU (lend xs)
+      showU' (Read (x :: xs)) = show x ++ ", " ++ showU' (lend xs)
 
 Unlike a unique value, a borrowed value may be referred to as many times as desired. However, there is a restriction on how a borrowed value can be used. After all, much like a library book or your neighbour's lawnmower, if a function borrows a value it is expected to return it in exactly the condition in which it was received! 
 
@@ -112,7 +112,7 @@ Since `lend` is implicit, in practice for functions to lend and borrow values me
     showU xs = "[" ++ showU' xs ++ "]" where
       showU' : Borrowed (UList a) -> String
       showU' [] = ""
-      showU' (x :: xs) = show x ++ ", " ++ showU xs
+      showU' (x :: xs) = show x ++ ", " ++ showU' xs
 
 ### Problems/Disadvantages/Still to do...
 
