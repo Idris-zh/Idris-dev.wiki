@@ -116,6 +116,8 @@ Since `lend` is implicit, in practice for functions to lend and borrow values me
 
 ### Problems/Disadvantages/Still to do...
 
+The rules for `BorrowedType` are not quite right and still let you delete things in the wrong order...
+
 This is a work in progress, there is lots to do. The most obvious problem is the loss of abstraction. On the one hand, we have more precise control over memory usage with `UniqueType` and `BorrowedType`, but they are not in general compatible with functions polymorphic over `Type`. In the short term, we can start to write reactive and low memory systems with this, but longer term it would be nice to support more abstraction.
 
 We also haven't checked any of the metatheory, so this could all be fatally flawed! The implementation is based to a large extent on [Uniqueness Typing Simplified](http://lambda-the-ultimate.org/node/2708), by de Vries et al, so there is reason to believe things should be fine, but we still have to do the work.
