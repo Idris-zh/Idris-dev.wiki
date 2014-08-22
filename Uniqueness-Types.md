@@ -106,9 +106,9 @@ A value can be "lent" to another function using `lend`. Arguments to `lend` are 
 
 Unlike a unique value, a borrowed value may be referred to as many times as desired. However, there is a restriction on how a borrowed value can be used. After all, much like a library book or your neighbour's lawnmower, if a function borrows a value it is expected to return it in exactly the condition in which it was received! 
 
-The restriction is that when a `Borrowed` type is matched, any pattern variables under the `Read` which have a unique type may not be referred to at all on the right hand side (unless they are themselves `lent` to another function). Additionally (and perhaps annoyingly...) the _scope_ of a let binding is assumed to be evaluated in full before the value is evaluated, so even a `Borrowed` value cannot be used in a let binding if it is also used in the scope. This ensures that the value cannot be passed to any function which destructively updates the value.
+The restriction is that when a `Borrowed` type is matched, any pattern variables under the `Read` which have a unique type may not be referred to at all on the right hand side (unless they are themselves `lent` to another function). 
 
-The reason for the `let` restriction is to prevent definitions of the following form being valid, where the `let` bound function using a borrowed type is run _after_ the unique value `xs` has been discarded with `free`:
+Uniqueness information is stored in the type, and in particular in function types. Once we're in a unique context, any new function which is constructed will be required to have unique type, which prevents the following sort of bad program being implemented:
 
     foo : UList Int -> IO ()
     foo xs = do let f = \x : Int => showU xs
