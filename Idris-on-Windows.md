@@ -1,5 +1,7 @@
 Idris works well on Windows using mingw. Installation requires several steps but is straightforward.
 
+(See also: [[Windows Binaries|Windows-Binaries]])
+
 ## Automated installation
 There is a [PowerShell script](https://github.com/melted/get-idris) that performs an automated build of Idris. It will download [MSYS2](http://sourceforge.net/projects/msys2/) and GHC and perform the necessary configuration of MSYS. It requires Powershell 3.0.
 
