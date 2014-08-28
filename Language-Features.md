@@ -29,6 +29,7 @@ This page lists all of Idris' language features, with (eventually) brief notes a
 * `codata`
   + Also `Inf : Type -> Type` type constructor for mixed data/codata. In fact `codata` is implemented by putting recusive arguments under `Inf`.
 * `syntax` rules for defining pattern and term syntactic sugar
+* [Uniqueness typing](https://github.com/idris-lang/Idris-dev/wiki/Uniqueness-Types) using the `UniqueType` universe.
 
 ### Namespaces and type-directed disambiguation
 
