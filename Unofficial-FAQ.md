@@ -68,6 +68,13 @@ But so can `lhs2TeX`.
 And I'm sure that in a few years time things will be different and software will cope better and it will make sense to revisit this.
 For now, however, I would prefer not to allow arbitrary unicode symbols in operators.
 
+## What does `Incorrect ibc version -- please rebuild` warning mean?
+
+`Idris` has an intermediary bytecode representation that contains a successfully typed `Idris` program: `ibc` files. As part of the bytecode representation the version of `Idris` used is noted. When upgrading between different versions of `Idris` stale `ibc` files can be accidently left lying around. Using stale `ibc` files with the current release will result in a `ibc` version mismatch. 
+
+This warning can be easily fixed by purging your project of all generated `ibc` files and rebuilding your project. 
+The `idris-dev` has a `relib` target for such purposes.
+
 ## Can I have lazy evaluation if I want it?
 
 Idris has typed laziness as of Februrary 2014. As stated in an [email by Edwin Brady](https://groups.google.com/forum/#!topic/idris-lang/cpKH8-QY0TI)
