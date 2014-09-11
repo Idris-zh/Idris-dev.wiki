@@ -59,13 +59,13 @@ codata State : Type -> Type -> Type where
 
 stateA : State String Nat
 label stateA              = "A"
-stateA withInput Z      = stateA
-stateA withInput (S n') = stateB
+stateA `withInput` Z      = stateA
+stateA `withInput` (S n') = stateB
 
 stateB : State String Nat
 label stateB            = "A"
-stateB withInput Z      = stateB
-stateB withInput (S n') = stateA
+stateB `withInput` Z      = stateB
+stateB `withInput` (S n') = stateA
 ```
 While the infix copatterns does add some value in this case, the general usefulness of having infix copatterns might be questionable.
 
