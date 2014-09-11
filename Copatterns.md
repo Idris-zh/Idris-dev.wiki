@@ -28,6 +28,7 @@ Records could be defined directly in terms of the observations we can make on th
 record Person : Type where
   name : Person -> String
   age  : Person -> Nat
+  constructor MkPerson name age
 ```
 ## Codata
 We envision that codata definitions could look as follows:
