@@ -44,7 +44,7 @@ We can consider the partial order for `:search` to be, in some sense, inductivel
 
 ### Possible edits
 
-Here is a simple approximate list of the edits that are possible in :search. They are not entirely formal, and do not necessarily reflect :search's actual behavior. For example, the *argument application* rule may be used directly on arguments that are bound after other arguments, without using several application of the *argument transposition* rule.
+Here is a simple approximate list of the edits that are possible in :search. They are not entirely formal, and do not necessarily reflect :search's actual behavior. For example, the *argument application* rule may be used directly on arguments that are bound after other arguments, without using several applications of the *argument transposition* rule.
 
 * **Argument transposition**
 ```
