@@ -109,7 +109,7 @@ Bool               <=    Show a => a
 Show e => List e   <=    Show (List a) => List a
 ```
 
-This rule is particularly useful in conjunction with argument application.
+This rule is used by looking at the instances for a particular type class. While the scheme is shown only for single-parameter type classes, it naturally generalized to multi-parameter type classes. This rule is particularly useful in conjunction with argument application.
 
 * **Type class introduction**
 ```
