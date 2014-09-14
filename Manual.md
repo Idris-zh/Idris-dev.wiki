@@ -228,7 +228,7 @@ trans : (a = b) -> (b = c) -> a = c
 Transitivity of propositional equality
 ````
 
-`:search` does a type-based search, in the spirit of Hoogle:
+`:search` does a type-based search, in the spirit of Hoogle. See [[Type-directed search (:search)]] for more details. Here is an example:
 ```
 Idris> :search a -> b -> a
 = Prelude.Basics.const : a -> b -> a
@@ -248,146 +248,7 @@ smaller than x (which is typically a pattern argument)
 
 
 > Prelude.Classes.(+) : Num a => a -> a -> a
-
-
-> Prelude.Classes.(-) : Num a => a -> a -> a
-
-
-> Prelude.Algebra.(<*>) : Ring a => a -> a -> a
-
-
-> Prelude.Algebra.(<+>) : Semigroup a => a -> a -> a
-
-
-> Prelude.Algebra.(<->) : Group a => a -> a -> a
-
-
-> Prelude.Classes.div : Integral a => a -> a -> a
-
-
-> Prelude.Algebra.join : JoinSemilattice a => a -> a -> a
-
-
-> Prelude.Classes.max : Ord a => a -> a -> a
-
-
-> Prelude.Algebra.meet : MeetSemilattice a => a -> a -> a
-
-
-> Prelude.Classes.min : Ord a => a -> a -> a
-
-
-> Prelude.Classes.mod : Integral a => a -> a -> a
-
-
-> Prelude.Bool.(&&) : Bool -> Lazy Bool -> Bool
-Boolean AND only evaluates the second argument if the first is
-True.
-
-> Prelude.Fin.(-) : Fin n -> Fin m -> Fin n
-Substract two Fins, keeping the bound of the minuend
-
-> Prelude.List.(::) : a -> List a -> List a
-Cons cell
-
-> Lazy' : LazyType -> Type -> Type
-The underlying implementation of Lazy and Inf.
-
-> Prelude.Vect.Vect : Nat -> Type -> Type
-
-
-> Prelude.List.drop : Nat -> List a -> List a
-Drop the first n elements of xs
-
-> Prelude.Stream.drop : Nat -> Stream a -> Stream a
-Drop the first n elements from the stream
-
-> Prelude.List.dropWhile : (a -> Bool) -> List a -> List a
-Remove the longest prefix of a list such that all removed
-elements satsify some Boolean predicate.
-
-> Prelude.List.filter : (a -> Bool) -> List a -> List a
-
-
-> Prelude.List.intercalate : List a -> List (List a) -> List a
-
-
-> Prelude.List.intersperse : a -> List a -> List a
-Insert some separator between the elements of a list.
-
-> Prelude.List.nubBy : (a -> a -> Bool) -> List a -> List a
-
-
-> Prelude.Nat.Additive.set___pi_arg : Nat ->
-                                      Additive -> Additive
-
-
-> Prelude.Nat.Multiplicative.set___pi_arg : Nat ->
-                                            Multiplicative -> Multiplicative
-
-
-> Prelude.showLitChar : Char -> String -> String
-
-
-> Prelude.showLitString : List Char -> String -> String
-
-
-> Prelude.Strings.strCons : Char -> String -> String
-Adds a character to the front of the specified string.
-
-> Prelude.List.take : Nat -> List a -> List a
-Take the first n elements of xs
-
-> Prelude.List.takeWhile : (a -> Bool) -> List a -> List a
-Take the longest prefix of a list such that all elements satsify
-some Boolean predicate.
-
-> Prelude.while : IO Bool -> IO () -> IO ()
-
-
-> Prelude.Bool.(||) : Bool -> Lazy Bool -> Bool
-Boolean OR only evaluates the second argument if the first is
-False.
-
-> Prelude.List.(++) : List a -> List a -> List a
-Append two lists
-
-> Prelude.Strings.(++) : String -> String -> String
-Appends two strings together.
-
-> Prelude.Classes.(/) : Float -> Float -> Float
-Fractional division of two Floats.
-
-> Prelude.Cast.Cast : Type -> Type -> Type
-Type class for transforming a instance of a data type to another
-type.
-
-> Prelude.Either.Either : Type -> Type -> Type
-A sum type
-
-> FFunction : FTy -> FTy -> FTy
-
-
-> Prelude.Classes.divB16 : Bits16 -> Bits16 -> Bits16
-
-
-> Prelude.Classes.divB32 : Bits32 -> Bits32 -> Bits32
-
-
-> Prelude.Classes.divB64 : Bits64 -> Bits64 -> Bits64
-
-
-> Prelude.Classes.divB8 : Bits8 -> Bits8 -> Bits8
-
-
-> Prelude.Classes.divBigInt : Integer -> Integer -> Integer
-
-
-> Prelude.Classes.divInt : Int -> Int -> Int
-
-
-> Prelude.Nat.divNat : Nat -> Nat -> Nat
-
+... (More results)
 ```
 
 `:search` can also look for dependent types:
