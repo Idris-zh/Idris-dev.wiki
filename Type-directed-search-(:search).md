@@ -95,11 +95,11 @@ Note that the `n` shown in the scheme above may be 0; that is, there are no Pi t
 
 * **Typeclass application**
 ```
-    C : Type -> TypeClass     A : Type     
-,   y1 : T1, ..., yn : Tn  |-  instance : C A
+    C : Type -> TypeClass   
+,   y1 : T1, ..., yn : Tn  |-  A : Type, instance : C A
 ,   t : Type  |- M : Type
---------------------------------------------------------------
-(y1 : T1) -> ... (yn : Tn) -> [A/t]M     <=      C a => [a/t]M
+-----------------------------------------------------------------
+(y1 : T1) -> ... -> (yn : Tn) -> [A/t]M     <=      C a => [a/t]M
 ```
 Score: <= : 4 points, >= : 12 points
 
