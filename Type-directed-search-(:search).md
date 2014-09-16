@@ -33,7 +33,7 @@ f x xs = const xs x
 
 :search's functionality is based on the notion of type isomorphism. Informally, two types are isomorphic if we can identify terms of one type exactly with terms of the other. For example, we can consider the types `Nat -> a -> List a` and `a -> Nat -> List a` to be isomorphic, because if we have `f : Nat -> a -> List a`, then `flip f : a -> Nat -> List a`. Similarly, if `g : a -> Nat -> List a`, then `flip g : Nat -> a -> List a`.
 
-With `:search`, we create a partial order on types; that is, given two types `A` and `B`, we may choose to say that `A <= B`, `A >= B`, or both (in which case we say `A == B`), or neither. In this case, we say that `A <= B` if all of the terms inhabiting `A` correspond to terms of `B`, but it is not necessarily the case that *all* the terms of `B` correspond to terms of `A`. Here's an example:
+With :search, we create a partial order on types; that is, given two types `A` and `B`, we may choose to say that `A <= B`, `A >= B`, or both (in which case we say `A == B`), or neither. For :search, we say that `A <= B` if all of the terms inhabiting `A` correspond to terms of `B`, but it need not necessarily be the case that *all* the terms of `B` correspond to terms of `A`. Here's an example:
 
 ```
 a -> a            <=          Nat -> Nat
