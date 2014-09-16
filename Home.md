@@ -29,6 +29,7 @@ To see proposals and development for new features please view [this page](https:
 * [Windows](https://github.com/idris-lang/Idris-dev/wiki/Idris-on-Windows)
 * [Vagrant](https://github.com/joelclermont/vagrant-idris)
 * [Experimental Windows Binaries](https://github.com/idris-lang/Idris-dev/wiki/Windows-Binaries)
+* [Fedora](https://github.com/idris-lang/Idris-dev/wiki/Idris-on-Fedora)
 
 ## Getting more
 * [Unofficial list of third-party libraries](https://github.com/idris-lang/Idris-dev/wiki/Libraries)
