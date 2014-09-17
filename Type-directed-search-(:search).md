@@ -59,7 +59,7 @@ Example:
 a -> Vect n a -> Vect (S n) a    <=    Vect n a -> a -> Vect (S n) a
 ```
 
-Note that in order for it to make sense to change the order of arguments, neither of the types may depend on the value bound by the other argument!
+Note that in order for it to make sense to change the order of arguments, neither of the arguments' types may depend on the value bound by the other argument!
 
 * **Symmetry of equality**
 ```
@@ -91,9 +91,9 @@ Examples:
 a -> a    <=    Nat -> Nat
 a -> a    <=    List e -> List e
 ```
-Note that the `n` shown in the scheme above may be 0; that is, there are no Pi terms to be added on the right side. For example, that's the case for the first example shown above.
+Note that the `n` shown in the scheme above may be 0; that is, there are no Pi terms to be added on the right side. For example, that's the case for the first example shown above. This is probably the most important, and most widely used, rule of all.
 
-* **Typeclass application**
+* **Type class application**
 ```
     C : Type -> TypeClass   
 ,   y1 : T1, ..., yn : Tn  |-  A : Type, instance : C A
@@ -109,7 +109,7 @@ Bool               <=    Show a => a
 Show e => List e   <=    Show (List a) => List a
 ```
 
-This rule is used by looking at the instances for a particular type class. While the scheme is shown only for single-parameter type classes, it naturally generalized to multi-parameter type classes. This rule is particularly useful in conjunction with argument application.
+This rule is used by looking at the instances for a particular type class. While the scheme is shown only for single-parameter type classes, it naturally generalizes to multi-parameter type classes. This rule is particularly useful in conjunction with argument application.
 
 * **Type class introduction**
 ```
@@ -137,6 +137,35 @@ The score for the entire chain is, at minimum, the sum of the scores of the indi
 
 Search results are listed in order of ascending score. The symbol which is shown along with the search result reflects the type of the chain which resulted in the minimum score.
 
-## Notes
+## Implementation of :search
+
+Practically, naive and undirected application of the rules enumerated above is not possible; not only is this obviously inefficient, but the two application rules (particularly *argument application*) are really impossible to use without context given by other types. Therefore, we use a heuristic algorithm that is meant to be practical, though it might not find ways to relate two types which may actually be related by the rules listed above.
+
+Suppose we wish to match two types, `S` and `T`. We think of the problem as a non-deterministic state machine. There is a `State` datatype which keeps track of how well we've matched `S` and `T` so far. It contains:
+
+* Names of argument variables (Pi-bound variables) in either type which have yet to be matched
+* A directed acyclic graph (DAG) of arguments (Pi-bindings) for `S` and `T` which have yet to be matched
+* A list of typeclass constraints for `S` and `T` which have yet to be matched
+* A record of the rules which have been used so far to get to this point
+
+A function `nextSteps : State -> [State]` finds the next states which may follow from a given state. Some states, where everything has been matched, are considered final. The algorithm can be roughly broken down into multiple stages; if we start from having two types, `S` and `T`, which we wish to match, they are as follows:
+
+1. For each of `S` and `T`, split the types up into their return types and directed acyclic graphs of the arguments, where there is an edge from argument A to argument B if the term bound in A appears in the type of B. The topological sorts of the DAG represent all the possible ways in which the arguments may be permuted.
+2. For type `T`, recursively find (saturated) uses of the `=` type constructor and produce a list of modified versions of `T` containing all possible flips of the `=` constructor (this corresponds to the *symmetry of equality rule*).
+3. For each modified type for `T`, try to unify the return type of the modified `T` with `S`, considering arguments from both `S` and `T` to be holes, so that the unifier may match pieces of the two types. For each modified version of `T` where this succeeds, an initial `State` can be made. The arguments and typeclasses are updated accordingly with the results of unification. The remainder of the algorithm involves applying `nextSteps` to these states until either no states remain (corresponding to no path from `S` to `T`) or a final state is found. `nextSteps` also has several stages:
+4. Try to unify arguments of `S` with arguments of `T`, much like is done with the return types. We work "backwards" through the arguments: we try matching all remaining arguments of `S` which lack outgoing edges in the DAG of remaining arguments (that is, the bound value doesn't appear in the type of any other remaining arguments) with the all of the corresponding remaining arguments of `T`. This is done recursively until no arguments of either `S` or `T` remain; otherwise, we give up at this point. This step corresponds to application of the *argument application rule*, as well as the *argument transposition* rule.
+5. Now, we try to match the type classes. First, we take all possible subsets of type class constraints for `S` and `T`. So if `S` and `T` have a total of `n` type class constraints, this produces `2^n` states for every state, and this quickly becomes infeasible as `n` grows large. This is probably the biggest bottleneck of the algorithm at the moment. This step corresponds to applications of the *type class introduction* rule.
+6. Try to match type class constraints for `S` with those for `T`. We attempt to unify each type class constraint for `S` with each constraint for `T`. This may result in applications of the *type class application* rule. Once we are unable to match any more type class constraints between `S` and `T`, we proceed to the final step.
+7. Try instantiating type classes with their instances (in either `S` or `T`). This corresponds to applications of the *type class application* rule. After instantiating a type class, we hopefully open up more opportunities to match typeclass constraints of `S` with those of `T`, so we return to the previous step.
+
+The code for :search is located in the [Idris.TypeSearch module](https://github.com/idris-lang/Idris-dev/blob/master/src/Idris/TypeSearch.hs).
+
+### Aggregating results
+
+The search for chains of rules/edits which relate two types can be viewed as a shortest path problem where nodes correspond to types and edges correspond to rules relating two types. The weights or distances on each edge correspond to the score of each rule. We then may imagine that we have a single start node, our search type `S`, and several final nodes: all of the types for terms which are currently in context. The problem, then, is to find the shortest paths (where they exist) to all of the final nodes. In particular, we wish to find the "closest" types (those with the minimum score) first, as we'd like to display them first.
+
+This problem nicely maps to usage of Dijkstra's algorithm. We search for all types simultaneously so we can find the closest ones with the minimum amount of work. In practice, this results in using a priority queue of priority queues. We first ask "which goal type should we work on next?", and then ask "which state should we expand upon next?" By using this strategy, the best results can be shown quickly, even if it takes a bit of time to find worse results (or at least rule them out).
+
+## Miscellaneous Notes
 
 Whether arguments are explicit or implicit does not affect search results.
