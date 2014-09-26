@@ -6,6 +6,7 @@ Things change, so please bear this in mind when consuming the material. Where po
 
 | Title                | Description                                         | Date | Version of `Idris` |
 | -------------------- | --------------------------------------------------- | ---- | ------------------| 
+|[Episode 2: Edwin Brady on `Idris`](http://typetheorypodcast.com/2014/09/episode-2-edwin-brady-on-idris/#t=0:03.527)| @edwinb talks about `Idris` on the Type Theory Podcast. | 2014-09-26 | nvt |
 |[Idris: Practical Dependent Types with Practical Examples](https://www.youtube.com/watch?v=4i7KrG1Afbk)| A talk by @puffnfresh on `Idris` at [The Strange Loop](https://thestrangeloop.com/) | 2014-09-22 | 0.9.14.2 |
 |[Tic Tac Type: Dependent Types with Idris](https://speakerdeck.com/markhibberd/tic-tac-type-dependent-types-with-idris)| This talk will step through an end-to-end example in Idris, from fundamentals like building type-safe APIs, and performing IO through to building user interfaces. | 2014-05-09 | 0.9.12|
 |[Idris: verifying a monoid](https://www.youtube.com/watch?v=P82dqVrS8ik)| Ensuring an instance of the Monoid type-class actually satisfies the "monoid laws" (i.e. associativity, left identity and right identity) using Idris, a dependently typed programming language. | 2014-04-27 | 0.9.12|
