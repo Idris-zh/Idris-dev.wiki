@@ -50,6 +50,20 @@ Idris> with List sum [1,2,3]
 6 : Integer
 ````
 
+### Adding let bindings
+
+To add a let binding to the REPL, use `:let`. It's likely you'll also need to provide a type annotation.
+`:let` also works for other declarations as well, such as `data`.
+
+```
+Idris> :let x : String; x = "hello"
+Idris> x
+"hello" : String
+Idris> :let data Foo : Type where Bar : Foo
+Idris> Bar
+Bar : Foo
+```
+
 ### Getting type information
 
 To ask Idris for the type of some expression, use the `:t` command. Additionally, if used with an overloaded name, Idris will provide all overloadings and their types. To ask for the type of an infix operator, surround it in parentheses.
