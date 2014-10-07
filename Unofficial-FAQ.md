@@ -132,24 +132,6 @@ Update syntax is first class, so `record { name = n }` is itself a function. Upd
 
 * Field names live in their own sub-namespace. So in the above example, `name` and `age` live in the `Person` namespace.
 
-## Empty data declarations don't work?
-
-For example,
-```Idris
-data Void : Type where
-```
-
-* (2012-01-26) Use {}-blocks for now
-
-For example,
-
-```Idris
-data Void : Type where {
-}
-```
-
-* (2012-01-26) There is an empty type, `_|_`, and an eliminator `FalseElim`.
-
 ## Where is Agda's () pattern and what is `impossible`?
 
 * `impossible` is a keyword used under certain circumstances to signal that a particular function pattern can never match. However, `impossible` cannot be used under all such circumstances, and is actually fairly limited. For the general case of proving that a particular pattern is impossible, construct a value of type `_|_` and use `FalseElim` to return a value of the correct type.
