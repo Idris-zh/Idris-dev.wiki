@@ -13,7 +13,7 @@ For example:
 + High level, more dependently typed bindings for the above.
 + Polishing the packaging system
 + Proof automation, for example:
- + A Presburger arithmetic solver.
+ + A Presburger arithmetic solver (in progress [here](https://github.com/forestbelton/cooper)).
  + Commutative ring rewriting.
 + Packaging for Mac, for ease of installation (ideally not requiring a Haskell platform installed)
 + Packaging for Windows
