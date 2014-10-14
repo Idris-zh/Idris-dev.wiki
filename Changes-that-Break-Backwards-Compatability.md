@@ -9,7 +9,7 @@ This page documents when backwards compatability has been broken, which versions
 | Module name                | Old Name | New Name |
 |----------------------------|----------|----------|
 |built in |	refl 	|Refl 	|
-|Builtins | _\|_ | Void |
+|Builtins | \_\|\_ | Void |
 |Builtins | FalseElim |void |
 |Builtins 	|Sg_Into 	|MkSigma |	
 |Bool |	so 	|So 	|
