@@ -1,5 +1,5 @@
-Although backwards compatability is a good goal to aim for, sometimes it is not possible.
-This page documents when backwards compatability has been broken, which versions of `Idris` were affected, and what the changes were.
+Although backwards compatibility is a good goal to aim for, sometimes it is not possible.
+This page documents when backwards compatibility has been broken, which versions of `Idris` were affected, and what the changes were.
 
 ## Consistent Naming
 `Idris v0.9.14.3` introduced consistent naming accross the `Idris` prelude and base packages. These changes were discussed in [Issue #1516](https://github.com/idris-lang/Idris-dev/issues/1516), and fixed in [PR #1553](https://github.com/idris-lang/Idris-dev/pull/1553).
