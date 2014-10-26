@@ -104,16 +104,16 @@ Another case where partial evaluation can be useful is in automatically making s
 Then using `my_map` will yield specialised versions, for example to double every value in a list of `Int`s we could write:
 
     doubleAll : List Int -> List Int
-    doubleAll xs = my_map double xs
+    doubleAll xs = my_map (*2) xs
 
 This would yield a specialised version of `my_map`, used in `doubleAll` as follows:
 
     doubleAll : List Int -> List Int
-    doubleAll xs = PE_my_map_8a3d479a xs
+    doubleAll xs = PE_my_map_1f8225c4 xs
 
-    PE_my_map_8a3d479a : List Int -> List Int
-    PE_my_map_8a3d479a [] = []
-    PE_my_map_8a3d479a (x :: xs) = ((double x) :: (PE_my_map_8a3d479a xs))
+    PE_my_map_1f8225c4 : List Int -> List Int
+    PE_my_map_1f8225c4 [] = []
+    PE_my_map_1f8225c4 (x :: xs) = ((PE_*_954510b4 x 2) :: (PE_my_map_1f8225c4 xs))
 
 ## Specialising Interpreters
 
