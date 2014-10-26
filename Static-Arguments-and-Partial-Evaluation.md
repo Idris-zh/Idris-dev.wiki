@@ -2,6 +2,8 @@ As of version 0.9.15, Idris has support for _partial evaluation_ of statically k
 
 (This is an implementation of the partial evaluator described in [this ICFP 2010 paper](http://eb.host.cs.st-andrews.ac.uk/writings/icfp10.pdf). Please refer to this for more precise definitions of what follows.)
 
+Partial evaluation is switched on by default. It can be disabled with the `--no-partial-eval` flag.
+
 ## Introductory Example
 
 Consider the power function over natural numbers, defined as follows (we'll call it `my_pow` since `pow` already exists in the Prelude):
