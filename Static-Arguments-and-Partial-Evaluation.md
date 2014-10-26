@@ -1,5 +1,3 @@
-# Static Arguments and Partial Evaluation
-
 As of version 0.9.15, Idris has support for _partial evaluation_ of statically known arguments. This involves creating specialised versions of functions with arguments annotated as `[static]`.
 
 (This is an implementation of the partial evaluator described in [this ICFP 2010 paper](http://eb.host.cs.st-andrews.ac.uk/writings/icfp10.pdf).)
@@ -47,13 +45,75 @@ When an argument is annotated in this way, Idris will try to create a specialise
     powFn : Nat -> Nat
     powFn x = plus (PE_my_pow_3f3e5ad8 x) 1
 
-What is this mysterious `PE_my_pow_3f3e5ad8`? It's a specialised power function where the statically known argument has been specialised away. We can see it with `:printdef` too:
+What is this mysterious `PE_my_pow_3f3e5ad8`? It's a specialised power function where the statically known argument has been specialised away. The name is generated from a hash of the specialised arguments, and we can see its definition with `:printdef` too:
 
     *petest> :printdef PE_my_pow_3f3e5ad8 
     PE_my_pow_3f3e5ad8 : Nat -> Nat
     PE_my_pow_3f3e5ad8 (0arg) = mult (0arg) (mult (0arg) (PE_fromInteger_7ba9767f 1))
 
 The `(0arg)` is an internal argument name (programmers can't give variable names beginning with a digit after all). Notice also that there is a specialised version of `fromInteger` for `Nat`s, since type class dictionaries are themselves a particularly common case of statically known arguments!
+
+## Specialising Type Classes
+
+Type class dictionaries are very often statically known, so Idris automatically marks any type class constraint as `[static]` and builds specialised versions of top level functions where the class is instantiated. For example, given:
+
+    calc : Int -> Int
+    calc x = (x * x) + x
+
+If we print this definition, we'll see a specialised version of `+` is used:
+
+    *petest> :printdef calc
+    calc : Int -> Int
+    calc x = PE_+_954510b4 (PE_*_954510b4 x x) x
+
+More interestingly, consider `vadd` which adds corresponding elements in a vector of anything numeric:
+
+    vadd : Num a => Vect n a -> Vect n a -> Vect n a
+    vadd [] [] = []
+    vadd (x :: xs) (y :: ys) = x + y :: vadd xs ys
+  
+If we use this on something concrete as follows...
+
+    test : List Int -> List Int
+    test xs = let xs' = fromList xs in
+                  toList $ vadd xs' xs'
+
+...then in fact, we get a specialised version of `vadd` in the definition of `test`, and indeed the specialised version of `toList`:
+
+    test : List Int -> List Int
+    test xs = let xs' = fromList xs
+              in PE_toList_888ae67 (PE_vadd_33f98d3d xs' xs')
+
+Here's the specialised version of `vadd`:
+
+    PE_vadd_33f98d3d : Vect n Int -> Vect n Int -> Vect n Int
+    PE_vadd_33f98d3d [] [] = []
+    PE_vadd_33f98d3d (x :: xs) (y :: ys) = ((PE_+_954510b4 x y) ::
+                                           (PE_vadd_33f98d3d xs ys))
+
+Note that the recursive structure has been preserved, and the recursive call to `vadd` has been replaced with a recursive call to the specialised version. We've also got the same specialised version of `+` that we had above in `calc`.
+
+## Specialising Higher Order Functions
+
+Another case where partial evaluation can be useful is in automatically making specialised versions of higher order functions. Unlike type class dictionaries, this is not done automatically, but we might consider writing `map` as follows:
+
+    my_map : [static] (a -> b) -> List a -> List b
+    my_map f [] = []
+    my_map f (x :: xs) = f x :: my_map f xs
+
+Then using `my_map` will yield specialised versions, for example to double every value in a list of `Int`s we could write:
+
+    doubleAll : List Int -> List Int
+    doubleAll xs = my_map double xs
+
+This would yield a specialised version of `my_map`, used in `doubleAll` as follows:
+
+    doubleAll : List Int -> List Int
+    doubleAll xs = PE_my_map_8a3d479a xs
+
+    PE_my_map_8a3d479a : List Int -> List Int
+    PE_my_map_8a3d479a [] = []
+    PE_my_map_8a3d479a (x :: xs) = ((double x) :: (PE_my_map_8a3d479a xs))
 
 ## Specialising Interpreters
 
