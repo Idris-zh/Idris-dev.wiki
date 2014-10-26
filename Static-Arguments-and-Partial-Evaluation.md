@@ -1,6 +1,6 @@
 As of version 0.9.15, Idris has support for _partial evaluation_ of statically known arguments. This involves creating specialised versions of functions with arguments annotated as `[static]`.
 
-(This is an implementation of the partial evaluator described in [this ICFP 2010 paper](http://eb.host.cs.st-andrews.ac.uk/writings/icfp10.pdf).)
+(This is an implementation of the partial evaluator described in [this ICFP 2010 paper](http://eb.host.cs.st-andrews.ac.uk/writings/icfp10.pdf). Please refer to this for more precise definitions of what follows.)
 
 ## Introductory Example
 
