@@ -14,7 +14,7 @@ This page lists all of Idris' language features, with (eventually) brief notes a
   + "Bound" implicit arguments `{n : Nat} -> {a : Type} -> Vect n a`
   + "Unbound" implicit arguments --- `Vect n a` is equivalent to the above in a type, `n` and `a` are implicitly bound. This applies to names beginning with a lower case letter in an argument position.
 * 'Tactic' implicit arguments, which are solved by running a tactic script or giving a default argument, rather than by unification.
-* Unit type `()`, empty type `_|_`
+* Unit type `()`, empty type `Void`
 * Tuples (desugaring to nested pairs)
 * Dependent pair syntax `(x : T ** P x)` (there exists an `x` of type `T` such that `P x`)
 * Inline `case` expressions
