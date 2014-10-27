@@ -29,6 +29,7 @@ This page lists all of Idris' language features, with (eventually) brief notes a
 * `codata`
   + Also `Inf : Type -> Type` type constructor for mixed data/codata. In fact `codata` is implemented by putting recusive arguments under `Inf`.
 * `syntax` rules for defining pattern and term syntactic sugar
+  * these are used in the standard library to define `if ... then ... else` expressions and an Agda-style preorder reasoning syntax.
 * [Uniqueness typing](https://github.com/idris-lang/Idris-dev/wiki/Uniqueness-Types) using the `UniqueType` universe.
 * [Partial evaluation](https://github.com/idris-lang/Idris-dev/wiki/Static-Arguments-and-Partial-Evaluation) by `[static]` argument annotations.
 
@@ -77,6 +78,24 @@ This is because the checker cannot tell that `filter` will always produce a valu
     qsort (x :: xs) = qsort (assert_smaller (x :: xs) (filter (<= x) xs)) ++ 
                       (x :: qsort (assert_smaller (x :: xs) (filter (>= x) xs))))
 
+
+## Syntax in the standard library
+
+### Preorder reasoning
+This syntax is defined in the module `Syntax.PreorderReasoning` in the `base` package. It provides a syntax for composing proofs of reflexive-transitive relations, using overloadable functions called `step` and `qed`. This module also defines `step` and `qed` functions allowing the syntax to be used for demonstrating equality. Here is an example:
+```idris
+import Syntax.PreorderReasoning
+multThree : (a, b, c : Nat) -> a * b * c = c * a * b
+multThree a b c =
+  (a * b * c) ={ sym (multAssociative a b c) }= 
+  (a * (b * c)) ={ cong (multCommutative b c) }=
+  (a * (c * b)) ={ multAssociative a c b }=
+  (a * c * b) ={ cong {f = (*b)} (multCommutative a c) }=
+  (c * a * b) QED
+```
+Note that the parentheses are required -- only a simple expression can be on the left of `={ }=` or `QED`. Also, when using preorder reasoning syntax to prove things about equality, remember that you can only relate the entire expression, not subexpressions. This might occasionally require the use of `cong`.
+
+Finally, although equality is the most obvious application of preorder reasoning, it can be used for any reflexive-transitive relation. Something like `step1 ={ just1 }= step2 ={ just2 }= end QED` is translated to `(step step1 just1 (step step2 just2 (qed end)))`, selecting the appropriate definitions of `step` and `qed` through the normal disambiguation process. The standard library, for example, also contains an implementation of preorder reasoning on isomorphisms.
 
 ## Tactics
 
