@@ -4,12 +4,10 @@ Guidelines for writing programs in Idris.
 
 ## Naming Conventions
 
-+ Names should be in [Camel Case](http://en.wikipedia.org/wiki/Camelcase).
-+ Types should be in _Upper Camel Case_ i.e. `UpperCamelCase`
-+ Functions should be in _Lower Camel Case_ i.e. `lowerCamelCase`
-+ Effects should be in _Upper Case_ i.e. `STDIO`
-+ Data Constructors should...
-+ Type Constructors should...
++ In general, names should be in [Camel Case](http://en.wikipedia.org/wiki/Camelcase).
++ Type constructors and data constructors should be in _Upper Camel Case_, e.g. `Pair` and `MkPair`.
++ Functions should be in _Lower Camel Case_, e.g. `isHexDigit`.
++ Effects should be in _Upper Case_, e.g. `STDIO`.
 
 ## Layout Guidelines
 ### Case Statements
