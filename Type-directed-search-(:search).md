@@ -56,7 +56,7 @@ Score: 1 point
 
 Example:
 ```
-a -> Vect n a -> Vect (S n) a    <=    Vect n a -> a -> Vect (S n) a
+a -> Vect n a -> Vect (S n) a    ==    Vect n a -> a -> Vect (S n) a
 ```
 
 Note that in order for it to make sense to change the order of arguments, neither of the arguments' types may depend on the value bound by the other argument!
