@@ -183,3 +183,44 @@ will just be ignored in the Idris installation.
 But having them installed from Debian, doesn't hurt (impede)
 installation any more (as used to be the case for older versions
 of Idris/cabal) 
+
+
+Idris on debian wheezy
+
+This excellent guide entails how to get a recent version of Haskell on 
+debian wheezy: http://www.extellisys.com/articles/haskell-on-debian-wheezy
+
+This is necessary for building the most recent version of idris without
+pulling ones hair out. Once this has been done, there is one more dependency
+needed to link idris, this can be installed via the following command
+
+```bash
+sudo apt-get install libtinfo-dev
+```
+
+You may also need to edit your .bashrc to reflect the location of our new
+shiny binaries. We can do this by adding the following to our file:
+
+```bash 
+export PATH=$PATH:/usr/local/opt/ghc-7.8.3-x86_64-min/bin
+```
+
+Now, after restarting bash or reloading the profile, you should see this
+upon running these commands:
+
+```bash  
+$  cabal --version
+cabal-install version 1.20.0.3
+using version 1.20.0.0 of the Cabal library 
+$  ghc --version
+The Glorious Glasgow Haskell Compilation System, version 7.8.3
+```
+
+Next, we simply install idris via cabal
+
+```haskell
+cabal update
+cabal install idris
+```
+
+Not so soon after, and we're done :). 
