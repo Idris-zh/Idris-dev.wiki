@@ -1,4 +1,4 @@
-Idris on Debian jessie
+### Idris on Debian jessie
 
 [updated in may 2014 for idris 0.9.12 / ghc 7.6 from debian]
 
@@ -185,7 +185,7 @@ installation any more (as used to be the case for older versions
 of Idris/cabal) 
 
 
-Idris on debian wheezy
+### Idris on debian wheezy
 
 This excellent guide entails how to get a recent version of Haskell on 
 debian wheezy: http://www.extellisys.com/articles/haskell-on-debian-wheezy
