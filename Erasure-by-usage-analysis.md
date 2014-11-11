@@ -156,6 +156,8 @@ However, there's no direct connection between being dotted and being erased. The
 
 Ideally, few or no extra annotations are needed -- in practice, it turns out that having free implicits automatically dotted is enough to get good erasure.
 
+Therefore, just compile with `--warnreach` to see warnings if erasure cannot remove parts of the program.
+
 However, those programs that have been written without runtime behaviour in mind, will need some help to get in the form that compiles to a reasonable binary. Generally, it's sufficient to follow erasure warnings (which may be sometimes unhelpful at the moment).
 
 ### Benchmarks
