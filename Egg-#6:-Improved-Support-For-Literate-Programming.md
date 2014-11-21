@@ -194,7 +194,7 @@ The structure of the special comment blocks are open for debate, and an example 
 % %default public
 %%
 
-\title[A Title}
+\title{A Title}
 \begin{document}
 \maketitle
 
@@ -288,7 +288,7 @@ Further file associations include:
 | ----- | ----------|
 | Bird  | `.lidr`   |
 | LaTeX | `.tex`     |
-| Markdown | `.markdown |
+| Markdown | `.markdown` |
 | Org-Mode | `.org` |
 
 ## OPT Phase 6: Improve Literate Mode in Editor Support
