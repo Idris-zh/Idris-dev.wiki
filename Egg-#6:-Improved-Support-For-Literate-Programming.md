@@ -106,8 +106,6 @@ A feature of a literate mode should be that the programmer should be able to spe
 For example, in `lhs2tex` the *spec* environment hides Haskell code during PDF file generation.
 Current practises as seen from lhs2tex, and haskell, indicate the preference for:
 
-**Bird-Style**
-
 ### Bird Style
 
 An example document written using Markdown and Bird style would be:
@@ -155,6 +153,7 @@ With LaTeX there is the option to use LaTeX's comments to indicate hidden code, 
 For example:
 
 ```latex
+% module LiterateModule
 \documentclass{article}
 
 % import Effects
