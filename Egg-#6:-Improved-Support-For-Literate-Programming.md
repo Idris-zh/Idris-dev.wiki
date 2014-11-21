@@ -221,29 +221,27 @@ Within Markdown, fenced code blocks should be used to recognise visible Idris co
 HTML comments with an *indicator* should be used for hidden code.
 An example:
 
-```markdown
-<!--idris
-module LiterateModule
--->
-# Hello
-
-<!--idris
-import Effects
-import Effect.StdIO
-
-%default public
--->
-
-Hello again.
-
-<!--idris
-abstract func : ()
--->
-
-```idris
-func : Nat -> Nat
-```
-```
+    <!--idris
+    module LiterateModule
+    -->
+    # Hello
+    
+    <!--idris
+    import Effects
+    import Effect.StdIO
+    
+    %default public
+    -->
+    
+    Hello again.
+    
+    <!--idris
+    abstract func : ()
+    -->
+    
+    ```idris
+    func : Nat -> Nat
+    ```
 
 ### Org-Mode
 
