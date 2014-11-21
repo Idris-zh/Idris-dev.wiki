@@ -243,6 +243,7 @@ abstract func : ()
 ```idris
 func : Nat -> Nat
 ```
+```
 
 ### Org-Mode
 
