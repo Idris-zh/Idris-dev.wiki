@@ -33,6 +33,8 @@ sudo apt install \
  libghc-pretty-show-dev libghc-network-dev libghc-mtl-dev libghc-lens-dev
 ```
 
+Aside: On Ubuntu 14.10 the wildcard `*` in `libghc-bytestring-*-dev` must be changed to `.*`.
+
 Unfortunatly, many of these libraries will none-the-less be outdated due to more recent versions of said libraries not being incorporated down-stream. This should be all of them. If not one can run:
 
 ```bash
