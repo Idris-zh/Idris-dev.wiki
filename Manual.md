@@ -524,6 +524,9 @@ Foo.rhs = proof
 ````
 Two goals were created: one for `Z` and one for `S`.
 
+* **sourceLocation** - Solve the current goal with information about the location in the source code where the tactic was invoked. This is mostly for embedded DSLs and programmer tools like assertions that need to know where they are called. See `Language.Reflection.SourceLocation` for more information.
+
+
 #### Less commonly-used tactics
 * **applyTactic** - Apply a user-defined tactic. This should be a function of type `List (TTName, Binder TT) -> TT -> Tactic`, where the first argument represents the proof context and the second represents the goal. If your tactic will produce a proof term directly, use the `Exact` constructor from `Tactic`.
 * **attack** - ?
