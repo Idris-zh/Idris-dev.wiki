@@ -1,10 +1,10 @@
 This page details installation instructions for Idris on Ubuntu. These instructions have been tested on `Ubuntu 14.04 LTS` and `Idris <= 0.9.15`.
 
 ## Haskell Environment
-`Idris` is built on top of `Haskell` and the first steps are to get `haskell-platform` installed. These commands will install Haskell-Platform 2013. There is not suitable `ppa` for Haskell-Platform 2014, yet.
+`Idris` is built on top of `Haskell` and the first steps are to get `haskell-platform` installed. These commands will install Haskell-Platform 2013. There is not a suitable `ppa` for Haskell-Platform 2014, yet.
 
 ```bash
-sudo apt-get install llvm-3.3 libgc-dev libncurses-dev libgmp-dev haskell-platform cabal-install
+sudo apt-get install llvm-3.3 libgc-dev libncurses-dev libgmp-dev haskell-platform cabal-install expect
 ```
 
 Once haskell-platform has been installed we then install the latest version of cabal and updated the cabal package list.
