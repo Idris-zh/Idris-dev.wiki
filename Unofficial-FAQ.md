@@ -302,12 +302,6 @@ URL = {http://journals.cambridge.org/article_S095679681300018X},
 
 ## Building Idris
 
-### Can Idris be built without the LLVM backend?
-
-Yes, it can. If the ````LLVM```` flag is set to false in the cabal invocation the LLVM backend will be
-stubbed out and none of its dependencies will be required to build Idris. The flag is passed like this: 
-````cabal install -f -LLVM````
-
 ### How do I get cabal to find `gc.h`?
 
 This is an open bug; see https://github.com/edwinb/Idris-dev/issues/427.  The work-around, if you're using linux (or some other OS) with `pkg-config` installed, is to install gc (you can manually install gc from http://www.hpl.hp.com/personal/Hans_Boehm/gc/gc_source/; I installed 7.2d, but I don't think it matters much), and then, assuming you are building from source, apply https://github.com/edwinb/Idris-dev/pull/428 locally.
