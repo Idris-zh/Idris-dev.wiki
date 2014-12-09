@@ -86,6 +86,7 @@ covering
 ```
 -- Single Line
 {- Multiline -}
+||| Docstring (goes before definition)
 ```
 ## Directives
 ```
