@@ -90,7 +90,7 @@ Examples:
 ```
         a -> a    <=    Nat -> Nat
         a -> a    <=    List e -> List e
-Vect n (Fin n)    <=    Vect 5 (Fin 5)
+Vect k (Fin k)    <=    Vect 5 (Fin 5)
 ```
 Note that the `n` shown in the scheme above may be 0; that is, there are no Pi terms to be added on the right side. For example, that's the case for the first example shown above. This is probably the most important, and most widely used, rule of all.
 
