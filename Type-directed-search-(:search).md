@@ -106,8 +106,8 @@ Score: <= : 4 points, >= : 12 points
 
 Examples
 ```
-Show a => a                 <=     Bool
-Show (List a) => List a     <=     Show e => List e
+Read a => a                 <=     Bool
+Read (List a) => List a     <=     Read e => List e
 ```
 
 This rule is used by looking at the instances for a particular type class. While the scheme is shown only for single-parameter type classes, it naturally generalizes to multi-parameter type classes. This rule is particularly useful in conjunction with argument application. Again, note that the `n` in the scheme above may be 0.
