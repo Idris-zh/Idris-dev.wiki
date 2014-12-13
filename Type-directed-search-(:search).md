@@ -33,10 +33,10 @@ f x xs = const xs x
 
 :search's functionality is based on the notion of type isomorphism. Informally, two types are isomorphic if we can identify terms of one type exactly with terms of the other. For example, we can consider the types `Nat -> a -> List a` and `a -> Nat -> List a` to be isomorphic, because if we have `f : Nat -> a -> List a`, then `flip f : a -> Nat -> List a`. Similarly, if `g : a -> Nat -> List a`, then `flip g : Nat -> a -> List a`.
 
-With :search, we create a partial order on types; that is, given two types `A` and `B`, we may choose to say that `A <= B`, `A >= B`, or both (in which case we say `A == B`), or neither. For :search, we say that `A <= B` if all of the terms inhabiting `A` correspond to terms of `B`, but it need not necessarily be the case that *all* the terms of `B` correspond to terms of `A`. Here's an example:
+With :search, we create a partial order on types; that is, given two types `A` and `B`, we may choose to say that `A <= B`, `A >= B`, or both (in which case we say `A == B`), or neither. For :search, we say that `A >= B` if all of the terms inhabiting `A` correspond to terms of `B`, but it need not necessarily be the case that *all* the terms of `B` correspond to terms of `A`. Here's an example:
 
 ```
-a -> a            <=          Nat -> Nat
+a -> a            >=          Nat -> Nat
 ```
 The left-hand type has just a single inhabitant, `id`, which corresponds to the term `id {a = Nat}`, which has the right-hand type. However, there are various terms inhabiting the right-hand type (such as `S`) which cannot correspond with terms of type `a -> a`.
 
@@ -82,15 +82,15 @@ Note that this rule means that we can flip equalities anywhere they occur (i.e.,
 ```
   e : A  |-  M : Type        y1 : T1, ..., yn : Tn  |-  x : A
 -----------------------------------------------------------------
-(z : A) -> [z/e]M     <=   (y1 : T1) -> ... -> (yn :Tn) -> [x/e]M
+(z : A) -> [z/e]M     >=   (y1 : T1) -> ... -> (yn :Tn) -> [x/e]M
 ```
 Score: <= : 3 points, >= : 9 points
 
 Examples:
 ```
-a -> a            <=    Nat -> Nat
-a -> a            <=    List e -> List e
-Vect k (Fin k)    <=    Vect 5 (Fin 5)
+a -> a            >=    Nat -> Nat
+a -> a            >=    List e -> List e
+Vect k (Fin k)    >=    Vect 5 (Fin 5)
 ```
 Note that the `n` shown in the scheme above may be 0; that is, there are no Pi terms to be added on the right side. For example, that's the case for the first example shown above. This is probably the most important, and most widely used, rule of all.
 
@@ -100,14 +100,14 @@ Note that the `n` shown in the scheme above may be 0; that is, there are no Pi t
 ,   y1 : T1, ..., yn : Tn  |-  A : Type, instance : C A
 ,   t : Type  |- M : Type
 -----------------------------------------------------------------
-C a => [a/t]M     <=      (y1 : T1) -> ... -> (yn : Tn) -> [A/t]M
+C a => [a/t]M     >=      (y1 : T1) -> ... -> (yn : Tn) -> [A/t]M
 ```
 Score: <= : 4 points, >= : 12 points
 
 Examples
 ```
-Read a => a                 <=     Bool
-Read (List a) => List a     <=     Read e => List e
+Ord a => a                           >=    Int
+Show (List e) => List e -> String    >=    Show a => List a -> String
 ```
 
 This rule is used by looking at the instances for a particular type class. While the scheme is shown only for single-parameter type classes, it naturally generalizes to multi-parameter type classes. This rule is particularly useful in conjunction with argument application. Again, note that the `n` in the scheme above may be 0.
@@ -116,13 +116,13 @@ This rule is used by looking at the instances for a particular type class. While
 ```
 t : Type |- M : Type      C : Type -> TypeClass
 -----------------------------------------------
-    (t : Type) -> M      <=      C t => M
+    (t : Type) -> M      >=      C t => M
 ```
 Score: <= : 2 points, >= : 6 points
 
 Example:
 ```
-a -> a -> Bool    <=    Eq a => a -> a -> Bool
+a -> a -> Bool    >=    Eq a => a -> a -> Bool
 ```
 
 ### Scoring and listing search results
