@@ -20,7 +20,7 @@ cabal update
 Next we install as many haskell libraries as possible from Ubuntu's repositories. We do this to reduce the amount of local installs using `cabal`. This has the added benefit of providing these libraries use for other users/programs on the system.
 
 ```bash
-sudo apt install \
+sudo apt-get install \
  libghc-ansi-terminal-dev libghc-ansi-wl-pprint-dev libghc-blaze-builder-dev libghc-blaze-html-dev \
  libghc-cereal-dev libghc-cpphs-dev libghc-data-default-class-dev libghc-dlist-dev                 \
  libghc-exceptions-dev libghc-fingertree-dev libghc-free-dev libghc-haskeline-dev                  \
