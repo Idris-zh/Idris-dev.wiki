@@ -4,8 +4,9 @@ The page collates the various instructions for installing `Idris` on Platform `X
 * [Ubuntu](https://github.com/idris-lang/Idris-dev/wiki/Idris-on-Ubuntu)
 * [Debian](https://github.com/idris-lang/Idris-dev/wiki/Idris-on-Debian)
 * [FreeBSD](https://github.com/idris-lang/Idris-dev/wiki/Idris-on-FreeBSD)
-* [Git+Sandbox](https://github.com/idris-lang/Idris-dev/wiki/Installing-an-Idris-Development-version-in-a-sandbox)
 * [Windows](https://github.com/idris-lang/Idris-dev/wiki/Idris-on-Windows)
 * [Vagrant](https://github.com/joelclermont/vagrant-idris)
 * [Experimental Windows Binaries](https://github.com/idris-lang/Idris-dev/wiki/Windows-Binaries)
 * [Fedora](https://github.com/idris-lang/Idris-dev/wiki/Idris-on-Fedora)
+
+For those who like to keep with the latest upstream development for `Idris`, [instructions for deploying Idris `HEAD` in a cabal sandbox are available.](https://github.com/idris-lang/Idris-dev/wiki/Installing-an-Idris-Development-version-in-a-sandbox)
