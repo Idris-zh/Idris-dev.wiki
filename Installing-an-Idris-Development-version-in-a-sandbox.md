@@ -1,15 +1,30 @@
-This has rough edges, but I thought it might be worth sharing anyway,
-needs some refinement:
+This page documents how a development version of `Idris` can be installed using [cabal-sandboxes](https://www.haskell.org/cabal/users-guide/installing-packages.html#developing-with-sandboxes).
 
-I am on debian jessie (= testing), but I assume most of the steps
-should apply equally well on other systems.
+These instructions have been tested on both Ubuntu 14.04 LTS and Debian Jessie, however, it is assumed that most of these instructions should apply equally well to other systems.
 
-git clone the latest version (thereby creating a directory dev):
+## Optional Step Highlight Versions
+
+While not strictly necessary, it can be convenient to have [highlight-versions](http://hackage.haskell.org/package/highlight-versions) installed. `highlight-versions` can be used to easily see the dependencies that would be installed. 
+
+```bash
+cabal install highlight-versions
+```
+
+## Idris Dependencies using System Package Manager.
+
+The first step in our installation process is to install external and internal dependencies that can be satisfied by our system's package manager.
+[Instructions for your favourite platform are available.](https://github.com/idris-lang/Idris-dev/wiki/Installation-Instructions).
+
+## Clone and Initialise Sandbox
+
+With the dependancies resolved we can then set up our installation environment.
+First we obtain the latest version:
 
 ```bash
 git clone git://github.com/idris-lang/Idris-dev dev
 ```
-step into that directory, and make it a sandbox:
+
+Second we step into that directory, and turn it into a sandbox:
 
 ```bash
 cd dev
@@ -17,113 +32,35 @@ cabal sandbox init
 cabal update
 ```
 
-While not strictly necessary, I find it convenient to have highlight-versions
-installed, so I can see what packages would be installed:
+## Installing Idris
+
+If you are interested in the dependancies that will be installed during installation , the following command will list them.
 
 ```bash
-cabal install highlight-versions
+cabal install --dry-run --only-dependencies | highlight-versions 
 ```
 
-That way I "can see" e.g. what packages would be installed
-if I try to install idris next, or rather Idris' dependencies,
-as Idris itself we will install from our git repo:
-
+If not the dependancies can be installed directly as follows:
 
 ```bash
-cabal install --dry-run --only-dependencies idris | highlight-versions
+cabal install --only-dependencies
 ```
 
-Provided that the highlight-versions command is found i.e.
-
-[Still experimenting with regards to cabal sandbox best practices...need to 
-go into more detail here later, how I activate my sandbox: set paths etc.]
-
-You could just give the path to highlight-versions
-as .cabal-sandbox/bin/highlight-versions for the time being:
-
-```bash
-reuleaux@mirabelle {master} ~/dev $ cabal install --dry-run --only-dependencies idris | .cabal-sandbox/bin/highlight-versions 
-Resolving dependencies...
-In order, the following would be installed (use -v for more details):
-annotated-wl-pprint-0.5.3
-base64-bytestring-1.0.0.1
-blaze-markup-0.6.1.0
-blaze-html-0.7.0.2
-charset-0.3.7
-language-java-0.2.6
-scientific-0.3.3.0
-attoparsec-0.11.3.4 (0.12.1.0) (latest: 0.12.1.0)
-aeson-0.7.0.6 (0.8.0.0) (latest: 0.8.0.0)
-css-text-0.1.2.1
-parsers-0.11.0.1 (0.12.1) (latest: 0.12.1)
-transformers-compat-0.3.3.3 (0.3.3.4) (latest: 0.3.3.4)
-lens-4.3.1
-optparse-applicative-0.9.0
-trifecta-1.5 (1.5.1) (latest: 1.5.1)
-vector-binary-instances-0.2.1.0
-xss-sanitize-0.3.5.2
-cheapskate-0.1.0.1
-reuleaux@mirabelle {master} ~/dev $
-```
-
-To sum up:
-
-* We need to install some of Idris dependencies from hackage
-  (therefore --only-dependencies)
-
-* Idris itself we are going to install from the git repo
-  just cloned
-
-* the list of dependencies above may vary, depending on what
-  Haskell packages you have already installed for your OS / Distribution,
-  and it may be a good idea to make this list shorter by installing
-  more (Debian / <your distribution>) packages first.
-
-  Need to go into more detail here, but the procedure is the same as
-  described in the Idris-on-Debian wiki page (which needs an update
-  for sandboxes)
-
-When you are satisfied with what "would be installed", you can actually
-install those packages: leave out the --dry-run and the "| highlight-versions"
-
-
-```bash
-$ cabal install --only-dependencies idris
-```
-
-Some requirements (that I take for granted), maybe necessary,
-and should be mentioned here (cf. Idris-on-Debian wiki): haskell-platform
-etc.
-
-Once you have installed those deps, you can just install Idris itself,
+Once you have installed those dependencies, you can just install Idris itself,
 in the simplest case with just make
 
-
 ```bash
-$ make
+make
 ```
 
-[should also describe here, how to compile with test support...]
+## Using Dev Version.
 
-
-[hm, while the latest Idris version had a problem with trifecta 1.5,
-this version from git seems to just work fine with trifecta 1.5,
-not 100% sure what's going on here, though]
-
-You can call idris now
-
+When using cabal sandboxes, binary files are installed within the sandbox in `.cabal-sandbox/bin`.
+As such the development idris environment will also be installed in `./cabal-sandbox/`.
+You can call the development version of `Idris` from the git repository's root as follows:
 
 ```bash
-reuleaux@mirabelle {master} ~/dev $ ./.cabal-sandbox/bin/idris 
-     ____    __     _                                          
-    /  _/___/ /____(_)____                                     
-    / // __  / ___/ / ___/     Version 0.9.14-git:92af9ba
-  _/ // /_/ / /  / (__  )      http://www.idris-lang.org/      
- /___/\__,_/_/  /_/____/       Type :? for help               
-
-Idris is free software with ABSOLUTELY NO WARRANTY.            
-For details type :warranty.
-Idris>
+./.cabal-sandbox/bin/idris 
 ```
 
-
+However, if you wish to make use of this development version in other projects on your system, then consider adding `./cabal-sandbox/bin` to your `PATH`. 
