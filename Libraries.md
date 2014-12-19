@@ -20,6 +20,7 @@ Here are some third-party libraries for Idris:
 | SDL                  | SDL bindings                                        | [edwinb/SDL-idris](https://github.com/edwinb/SDL-idris)   |
 | usb                  | Low level bindings to libusb-1.0 high level USB effects. | [idris-hackers/usb](https://github.com/idris-hackers/usb) |
 | Sodium               | An experimental Idris Binding to libSodium          | [edwinb/sodium-idris](https://github.com/edwinb/sodium-idris) |
+| curses               | Curses bindings                                     | [JakobBruenker/curses-idris](https://github.com/JakobBruenker/curses-idris/)
 
 ### Web
 
