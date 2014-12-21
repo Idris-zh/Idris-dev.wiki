@@ -157,9 +157,6 @@ g a notA = notA a
 
 Here, the impossibility is not caught by the compiler during the unification phase, so `impossible` doesn't work (and if you try, the compiler will complain that "this is a valid case"). Instead, we need to implement a function body.
 
-## Where are Haskell's as-patterns? ##
-As-patterns (of the form `list@(x:xs)`) are not available in Idris at the moment.
-
 ## Can't propositional arguments be made implicit?
 
 For example, `isCons l = True` in the following,
