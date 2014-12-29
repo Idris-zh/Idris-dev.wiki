@@ -6,6 +6,7 @@ Things change, so please bear this in mind when consuming the material. Where po
 
 | Title                | Description                                         | Date | Version of `Idris` |
 | -------------------- | --------------------------------------------------- | ---- | ------------------| 
+| [Programming with Dependent Types in `Idris`](http://media.ccc.de/browse/congress/2014/31c3_-_6162_-_en_-_saal_6_-_201412281400_-_programming_with_dependent_types_in_idris_-_raichoo.html#video) | @raichoo talks about `Idris` at 31C3| 2014-12-29 | 0.9.15.1 |
 |[Episode 2: Edwin Brady on `Idris`](http://typetheorypodcast.com/2014/09/episode-2-edwin-brady-on-idris/#t=0:03.527)| @edwinb talks about `Idris` on the Type Theory Podcast. | 2014-09-26 | nvt |
 |[Idris: Practical Dependent Types with Practical Examples](https://www.youtube.com/watch?v=4i7KrG1Afbk)| A talk by @puffnfresh on `Idris` at [The Strange Loop](https://thestrangeloop.com/) | 2014-09-22 | 0.9.14.2 |
 |[Tic Tac Type: Dependent Types with Idris](https://speakerdeck.com/markhibberd/tic-tac-type-dependent-types-with-idris)| This talk will step through an end-to-end example in Idris, from fundamentals like building type-safe APIs, and performing IO through to building user interfaces. | 2014-05-09 | 0.9.12|
