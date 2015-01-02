@@ -10,3 +10,5 @@ The page collates the various instructions for installing `Idris` on Platform `X
 * [Fedora](https://github.com/idris-lang/Idris-dev/wiki/Idris-on-Fedora)
 
 For those who like to keep with the latest upstream development for `Idris`, [instructions for deploying Idris `HEAD` in a cabal sandbox are available.](https://github.com/idris-lang/Idris-dev/wiki/Installing-an-Idris-Development-version-in-a-sandbox)
+
+**Note** If you find that `Idris` takes a long time to install please consider checking your cabal config. [Users have reported](https://github.com/idris-lang/Idris-dev/issues/1821#event-213553708) that asking cabal to generate all documentation will impact build times.
