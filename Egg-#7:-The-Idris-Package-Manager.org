@@ -25,6 +25,7 @@ Format can be discussed at [[https://github.com/idris-lang/Idris-dev/issues/1825
 + Should idrisdoc be built and installed.
 ** Idris Package operation
 + Regardless of sub-commands or separate executable what is the behaviour of Idris w.r.t. to packages. Currently there is support for: install, build doc, check, clean, and build packages.
-
+** Executables
++ Should the package manager handle executables?
 ** Bike Shedding topics.
 + What do we call this?
