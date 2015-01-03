@@ -10,7 +10,7 @@ I have also added leading questions to help facilitate discussion under these to
 + What information should be stored within the 'iPKG' files? Currently the format stores: a module index, source directory, executable information, main module, build options, binding information.
 + Is the current format acceptable, or should a another configuration format be used?
 
-Format can be discussed at [Issue #1825](https://github.com/idris-lang/Idris-dev/issues/1825)
+Format can be discussed at [[https://github.com/idris-lang/Idris-dev/issues/1825][Issue #1825]]
 
 * Package Distribution
 + Should a centralised system be used?
