@@ -6,7 +6,7 @@ The idea being that for each 'issue' presented a corresponding issue on the issu
 Some of these topics may already have corresponding issues on the issue tracker. *Please go there for discussion.*
 I have also added leading questions to help facilitate discussion under these topics.
 
-* The 'ipkg' file format.
+** The 'ipkg' file format.
 + What information should be stored within the 'iPKG' files? Currently the format stores: a module index, source directory, executable information, main module, build options, binding information.
 + Is the current format acceptable, or should a another configuration format be used?
 * Package Distribution
@@ -14,14 +14,14 @@ I have also added leading questions to help facilitate discussion under these to
 + How is this system to be realised?
 + How is this system to be verified?
 + What is the workflow for package submission?
-* Package Use aka Dependancy Management
+** Package Use aka Dependancy Management
 + Should we wait until modules have been properly implemented.
 + How to deal with multiple versions of packages?
-* Package Installation
+** Package Installation
 + What should the lib directory look like?
 + Should idrisdoc be built and installed.
-* Idris Package operation
+** Idris Package operation
 + Regardless of sub-commands or separate executable what is the behaviour of Idris w.r.t. to packages. Currently there is support for: install, build doc, check, clean, and build packages.
 
-* Bike Shedding topics.
+** Bike Shedding topics.
 + What do we call this?
