@@ -17,7 +17,7 @@ Format can be discussed at [[https://github.com/idris-lang/Idris-dev/issues/1825
 + How is this system to be realised?
 + How is this system to be verified?
 + What is the workflow for package submission?
-** Package Use aka Dependancy Management
+** Package Use and Versioning aka Dependancy Management
 + Should we wait until modules have been properly implemented.
 + How to deal with multiple versions of packages?
 ** Package Installation
