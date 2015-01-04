@@ -20,6 +20,9 @@ Format can be discussed at [[https://github.com/idris-lang/Idris-dev/issues/1825
 ** Package Use and Versioning aka Dependancy Management
 + Should we wait until modules have been properly implemented.
 + How to deal with multiple versions of packages?
+
+Dependancy management can be discussed at [[https://github.com/idris-lang/Idris-dev/issues/1832][Issue #1832]]
+
 ** Package Installation
 + What should the lib directory look like?
 + Should idrisdoc be built and installed.
