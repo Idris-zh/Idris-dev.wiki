@@ -29,3 +29,5 @@ Format can be discussed at [[https://github.com/idris-lang/Idris-dev/issues/1825
 + Should the package manager handle executables?
 ** Bike Shedding topics.
 + What do we call this?
+** Implementation language
++ How much of this can we write in Idris instead of Haskell?
