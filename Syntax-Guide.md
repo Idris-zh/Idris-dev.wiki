@@ -36,6 +36,12 @@ or
 ```idris
 data List a = Nil | (::) a (List a)
 ```
+The second, more general kind of data type, is defined using Agda or GADT style syntax.  This syntax defines a data type that is parameterized by some values (in the ```Vect``` exampe, ```Nat``` and ```Type```).
+```idris
+data Vect : Nat -> Type -> Type where
+  Nil  : Vect Z a
+  (::) : (x : a) -> (xs : Vect n a) -> Vect (S n) a
+```
 ## Operators
 ### Arithmetic
 ```
