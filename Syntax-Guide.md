@@ -68,7 +68,7 @@ plusOne x = x + 1
 Functions can also have multiple inputs, for example
 ```idris
 makeHello : String -> String -> String
-makeHello name hobby = "hello, my name is " ++ name ++ " and my hobby is " ++ hobby
+makeHello first last = "hello, my name is " ++ first ++ " " ++ last
 ```
 ### Anonymous
 Arguments in anonymous functions are separated by comma.
