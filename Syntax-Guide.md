@@ -55,9 +55,15 @@ case <test> of
 ```
 ## Functions
 ### Named
+Named functions are defined in the same way as variables, with the type followed by the definition.
 ```
 <id> : <argument type> -> <return type>
 <id> arg = <expr>
+```
+Example
+```idris
+plusOne : Int -> Int
+plusOne x = x + 1
 ```
 ### Anonymous
 Arguments in anonymous functions are separated by comma.
