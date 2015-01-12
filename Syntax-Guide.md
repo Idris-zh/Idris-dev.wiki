@@ -78,6 +78,18 @@ Functions can also have named arguments.  This is required if you want to annota
 makeHello : (first : String) -> (last : String) -> String
 makeHello first last = "hello, my name is " ++ first ++ " " ++ last
 ```
+Like Haskell, Idris functions can be defined by pattern matching.  For example
+```idris
+sum : List Int -> Int
+sum []        = 0
+sum (x :: xs) = x + (sum xs)
+```
+Similarly case analysis looks like
+```idris
+answerString : Bool -> String
+answerString False = "Wrong answer"
+answerString True = "Correct answer"
+```
 ### Anonymous
 Arguments in anonymous functions are separated by comma.
 ```
