@@ -4,9 +4,17 @@ As with the [[Manual]] this guide is in-progress and unofficial, and naturally c
 Examples are mostly adapted from the Idris tutorial.
 
 ## Variables
+A variable is always defined by defining its type on one line, and its value on the next line, using the syntax
 ```
 <id> : <type>
 <id> = <value>
+```
+Examples
+```idris
+x : Int
+x = 100
+hello : String
+hello = "hello"
 ```
 ## Operators
 ### Arithmetic
