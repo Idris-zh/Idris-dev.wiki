@@ -70,6 +70,14 @@ Functions can also have multiple inputs, for example
 makeHello : String -> String -> String
 makeHello first last = "hello, my name is " ++ first ++ " " ++ last
 ```
+Functions can also have named arguments.  This is required if you want to annotate parameters in a docstring.  The following shows the same ```makeHello``` function as above, but with named parameters which are also annotated in the docstring
+```idris
+||| Makes a string introducing a person
+||| @first The person's first name
+||| @last The person's last name
+makeHello : (first : String) -> (last : String) -> String
+makeHello first last = "hello, my name is " ++ first ++ " " ++ last
+```
 ### Anonymous
 Arguments in anonymous functions are separated by comma.
 ```
