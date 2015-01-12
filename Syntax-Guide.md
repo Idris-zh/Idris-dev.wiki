@@ -66,7 +66,7 @@ plusOne : Int -> Int
 plusOne x = x + 1
 ```
 Functions can also have multiple inputs, for example
-```
+```idris
 makeHello : String -> String -> String
 makeHello name hobby = "hello, my name is " ++ name ++ " and my hobby is " ++ hobby
 ```
