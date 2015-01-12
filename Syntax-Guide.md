@@ -36,7 +36,7 @@ or
 ```idris
 data List a = Nil | (::) a (List a)
 ```
-The second, more general kind of data type, is defined using Agda or GADT style syntax.  This syntax defines a data type that is parameterized by some values (in the ```Vect``` exampe, ```Nat``` and ```Type```).
+The second, more general kind of data type, is defined using Agda or GADT style syntax.  This syntax defines a data type that is parameterized by some values (in the ```Vect``` exampe, a value of type ```Nat``` and a value of type ```Type```).
 ```idris
 data Vect : Nat -> Type -> Type where
   Nil  : Vect Z a
