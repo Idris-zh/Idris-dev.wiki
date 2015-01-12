@@ -116,6 +116,14 @@ answerString : Bool -> String
 answerString False = "Wrong answer"
 answerString True = "Correct answer"
 ```
+### Dependent Functions
+Dependent functions are functions where the return value depends on the input value.  In order to define a dependent function, named parameters must be used, since the parameter will appear in the return type.  For example, consider
+```idris
+zeros : (n : Nat) -> Vect n Int
+zeros Z     = []
+zeros (S k) = 0 :: (zeros k)
+```
+In this example, the return type is ```Vect n Int``` which is an expression which depends on the input parameter ```n```.
 ### Anonymous
 Arguments in anonymous functions are separated by comma.
 ```
