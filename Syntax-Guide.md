@@ -16,6 +16,26 @@ x = 100
 hello : String
 hello = "hello"
 ```
+## Types
+In Idris, types are first class values.  So a type declaration is the same as just declaration of a variable whose type is ```Type```.  In Idris, variables that denote a type must being with a capital letter.  Example:
+```idris
+MyIntType : Type
+MyIntType = Int
+```
+a more interesting example:
+```idris
+MyListType : Type
+MyListType = List Int
+```
+### Data types
+Idris provides two kinds of syntax for defining data types.  The first, Haskell style syntax, defines a regular algebraic data type.  For example
+```idris
+data Either a b = Left a | Right b
+```
+or
+```idris
+data List a = Nil | (::) a (List a)
+```
 ## Operators
 ### Arithmetic
 ```
