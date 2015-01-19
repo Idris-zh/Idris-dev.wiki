@@ -2,11 +2,11 @@ Here are some third-party libraries for Idris:
 
 ### Parsing
 
-| Package              | Description                                         | Repository    |
-| -------------------- | --------------------------------------------------- | ------------- |
-| Lightyear            | Parser combinators                                  | [ziman/lightyear](https://github.com/ziman/lightyear)            |
-| idris-monadic-parser | A lightweight alternative                           | [tauli/idris-monadic-parser](https://github.com/tauli/idris-monadic-parser) |
-
+| Package              | Description                                               | Repository    |
+| -------------------- | --------------------------------------------------------- | ------------- |
+| Lightyear            | Parser combinators                                        | [ziman/lightyear](https://github.com/ziman/lightyear)            |
+| idris-monadic-parser | A lightweight alternative                                 | [tauli/idris-monadic-parser](https://github.com/tauli/idris-monadic-parser) |
+| commonmark           | Markdown parser using [CommonMark](http://commonmark.org/)| [soimort/idris-commonmark](https://github.com/soimort/idris-commonmark) |
 ### Data
 
 | Package              | Description                                         | Repository    |
