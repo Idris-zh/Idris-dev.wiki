@@ -543,7 +543,7 @@ The command `:e` launches your default editor on the current module. After contr
 
 ### Invoking the compiler
 
-The current module can be compiled to an executable using the command `:c <FILENAME>` or `:compile <FILENAME>'. This command allows to specify codegen, so for example JavaScript can be generated using `:c javascript <FILENAME>`. The `:exec` command will compile the program to a temporary file and run the resulting executable.
+The current module can be compiled to an executable using the command `:c <FILENAME>` or `:compile <FILENAME>`. This command allows to specify codegen, so for example JavaScript can be generated using `:c javascript <FILENAME>`. The `:exec` command will compile the program to a temporary file and run the resulting executable.
 
 ### IO actions
 Unlike GHCI, the Idris REPL is not inside of an implicit IO monad. This means that a special command must be used to execute IO actions. `:x tm` will execute the IO action `tm` in an Idris interpreter.
