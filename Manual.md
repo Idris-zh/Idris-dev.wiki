@@ -609,30 +609,30 @@ If you're having a hard time debugging why the unifier won't accept something (o
 ## Implicit arguments
 ### Pattern matching
 Pattern matching is only allowed on implicit arguments when they are referred by name, e.g.:
-````
+```idris
 foo : {n : Nat} -> Nat
 foo {n = Z} = Z
 foo {n = S k} = k
-````
+```
 or
-````
+```idris
 foo : {n : Nat} -> Nat
 foo {n = n} = n
-````
+```
 The latter could be shortened to the following:
-````
+```idris
 foo : {n : Nat} -> Nat
 foo {n} = n
-````
+```
 That is, `{x}` behaves like `{x=x}`.
 
 ## Typeclasses
 ### Existence of an instance
 In order to show that an instance of some typeclass is defined for some type, one could use the `%instance` keyword:
-````
+```idris
 foo : Num Nat
 foo = %instance
-````
+```
 
 # Language Extensions
 ## Type Providers
