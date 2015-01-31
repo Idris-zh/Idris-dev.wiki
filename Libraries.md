@@ -30,9 +30,9 @@ Here are some third-party libraries for Idris:
 
 ### System Libraries
 
-| Package     | Description | Repository    |
-| ----------  | ----------- | ------------- |
-| FILL ME IN  | FILL ME IN  | FILL ME IN    |
+| Package     | Description                     | Repository    |
+| ----------  | ------------------------------- | ------------- |
+| posix       | FFI calls to handle files, etc. | [idris-hackers/idris-posix](https://github.com/idris-hackers/idris-posix) |
 
 ### Networking
 
