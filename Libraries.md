@@ -12,6 +12,7 @@ Here are some third-party libraries for Idris:
 | Package              | Description                                         | Repository    |
 | -------------------- | --------------------------------------------------- | ------------- |
 | text                 | Packed encoded strings. Working but not very efficient due to abuse of String as raw byte storage. | [ziman/text](https://github.com/ziman/text) |
+| idris-lens           | Library for lenses.                                 | [idris-hackers/idris-lens](https://github.com/idris-hackers/idris-lens) |
 
 ### Bindings
 
