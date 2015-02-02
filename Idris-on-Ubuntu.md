@@ -13,7 +13,7 @@ Once this has been installed we then download a list of the latest available pac
 cabal update
 ```
 
-You may now wish to add `$HOME/.cabal/bin` to your `$PATH`, so 
+You may now wish to add `$HOME/.cabal/bin` to your `$PATH`, so that executables installed by `cabal` will be on your path.
 Once install the `Idris` executable will be available at `~/.cabal/bin/idris`.
 
 
