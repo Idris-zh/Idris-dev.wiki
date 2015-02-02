@@ -14,7 +14,7 @@ cabal update
 ```
 
 You may now wish to add `$HOME/.cabal/bin` to your `$PATH`, so that executables installed by `cabal` will be on your path.
-Once install the `Idris` executable will be available at `~/.cabal/bin/idris`.
+Once install the Idris executable will be available at `~/.cabal/bin/idris`.
 
 
 ```bash
