@@ -339,6 +339,16 @@ lemma: No more goals.
  Nat -> Nat
 -lemma>
 ````
+You can also supply your own name for the assumption:
+```
+----------                 Goal:                  ----------
+Nat -> Nat -> Nat
+-lemma> intro number
+----------              Assumptions:              ----------
+ number : Nat
+----------                 Goal:                  ----------
+Nat -> Nat
+```
 
 * **intros** - Exactly like intro, but it operates on all left terms at once.
 
