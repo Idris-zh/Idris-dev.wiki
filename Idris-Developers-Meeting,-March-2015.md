@@ -1,0 +1,46 @@
+There will be an Idris Developers Meeting in St Andrews, Scotland, from Monday 16th-Friday 20th March 2015. The meeting is open to anyone who is interested in contributing to Idris, implementing libraries or applications in Idris, or just interested in watching progress. 
+
+Location
+--------
+
+It will be hosted by the [School of Computer Science](http://www.cs.st-andrews.ac.uk/) at the [University of St Andrews](http://www.st-andrews.ac.uk/). ([map](http://osm.org/go/e6gEAExX?way=27027491))
+
+* We will begin at 9:30am on Monday, meeting in the coffee area in the Jack Cole Building
+* For those arriving on Sunday evening, we will meet at 8pm in Aikman's on Bell Street ([map](http://www.openstreetmap.org/#map=19/56.33928/-2.79896))
+
+Content
+-------
+
+Watch this space for updates as the week progresses. There will be:
+
+* Talks (Please add to this list)
+  + ...
+* Discussion (Please add to this list)
+  + Documentation (Tutorial materials in particular)
+  + Libraries
+  + ...
+* Focussed hacking sessions (Please add to this list)
+  + ...
+
+Registration
+------------
+
+Space will be fairly limited, so if you plan to attend, please send an email to [Edwin Brady](mailto:edwin.brady@gmail.com) stating:
+
+* Which days you will be attending
+* Whether you'd like to give a talk (please also add this to the list above)
+
+Optionally, you can also add your name to the list below.
+
+Attendees
+---------
+
+* Edwin Brady
+
+Practicalities
+-------------
+There is a [hostel](http://www.standrewshostel.com)
+
+## Progress Log
+
+(Please fill this in as the meeting progresses!)
