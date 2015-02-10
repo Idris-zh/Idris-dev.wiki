@@ -543,7 +543,7 @@ Two goals were created: one for `Z` and one for `S`.
 * **equiv** - Replaces the goal with a new one that is convertible with the old one
 * **fill** - ?
 * **focus** - ?
-* **mrefine** - ?
+* **mrefine** - Refining by matching against a type
 * **reflect** - ?
 * **solve** - Takes a guess with the correct type and fills a hole with it, closing a proof obligation. This happens automatically in the interactive prover, so `solve` is really only relevant in tactic scripts used for helping implicit argument resolution.
 * **try** - ?
