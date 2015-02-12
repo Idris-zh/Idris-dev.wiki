@@ -16,8 +16,20 @@ Watch this space for updates as the week progresses. There will be:
 * Talks (Please add to this list)
   + ...
 * Discussion (Please add to this list)
-  + Documentation (Tutorial materials in particular)
+  + Documentation 
+    + Generation of new (and updated) tutorial materials.
+    + Generation of a language specification.
+    + Format and dissemination of documentation.
+    + Library documentation.
+      + Should the 'idrisdoc' for the libraries in `libs` be placed in a more accessible place?
+      + Should documentation for libraries be generated in a single accessible place rather than a project's root?
   + Libraries
+  + The 'Idris Package Manager'.
+  + Externally hosted Idris Backends.
+    + Can we find maintainers?
+  + Branding
+    + Should we outsource the creation of: logo's, marks, a mascot, and a colour scheme?
+    + Does the website need a facelift?
   + ...
 * Focussed hacking sessions (Please add to this list)
   + ...
