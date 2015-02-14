@@ -14,6 +14,7 @@ Content
 Watch this space for updates as the week progresses. There will be:
 
 * Talks (Please add to this list)
+  + Idris Quasiquotation (David Christiansen)
   + ...
 * Discussion (Please add to this list)
   + Documentation 
@@ -48,6 +49,7 @@ Attendees
 ---------
 
 * Edwin Brady
+* David Christiansen
 
 Practicalities
 -------------
