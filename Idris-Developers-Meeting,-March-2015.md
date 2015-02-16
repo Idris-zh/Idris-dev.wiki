@@ -28,9 +28,11 @@ Watch this space for updates as the week progresses. There will be:
   + The 'Idris Package Manager'.
   + Externally hosted Idris Backends.
     + Can we find maintainers?
-  + Branding
-    + Should we outsource the creation of: logo's, marks, a mascot, and a colour scheme?
-    + Does the website need a facelift?
+  + Branding: We now have a logo and a website.
+    + Should we consider the creation on a lambda/pi Idris mark, for use alongside the logo? or is the 'dragon ear' the mark as well as the logo?
+    + Should similar considerations be given to an Idris mascot, and also a colour scheme?
+    + Should we outsource the above if required?
+    + Should we consider authorised merch for Idris?
   + ...
 * Focussed hacking sessions (Please add to this list)
   + ...
