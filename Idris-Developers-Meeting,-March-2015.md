@@ -50,6 +50,7 @@ Attendees
 
 * Edwin Brady
 * David Christiansen
+* Andreas Reuleaux
 
 Practicalities
 -------------
