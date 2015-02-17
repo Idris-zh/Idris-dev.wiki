@@ -21,6 +21,7 @@ Watch this space for updates as the week progresses. There will be:
     + Generation of new (and updated) tutorial materials.
     + Generation of a language specification.
     + Format and dissemination of documentation.
+    + [Licensing](http://creativecommons.org/) of new documentation
     + Library documentation.
       + Should the 'idrisdoc' for the libraries in `libs` be placed in a more accessible place?
       + Should documentation for libraries be generated in a single accessible place rather than a project's root?
