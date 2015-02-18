@@ -15,6 +15,7 @@ Watch this space for updates as the week progresses. There will be:
 
 * Talks (Please add to this list)
   + Idris Quasiquotation (David Christiansen)
+  + Guarded Recursion in Idris (Sune Alkærsig and Thomas Didriksen)
   + ...
 * Discussion (Please add to this list)
   + Documentation 
@@ -54,6 +55,8 @@ Attendees
 * Edwin Brady
 * David Christiansen
 * Andreas Reuleaux
+* Thomas Didriksen
+* Sune Alkærsig
 
 Practicalities
 -------------
