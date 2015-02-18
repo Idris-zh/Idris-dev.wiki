@@ -55,8 +55,8 @@ Attendees
 * Edwin Brady
 * David Christiansen
 * Andreas Reuleaux
-* Thomas Didriksen
-* Sune Alkærsig
+* Thomas Didriksen (Monday-Thursday)
+* Sune Alkærsig (Monday-Thursday)
 
 Practicalities
 -------------
