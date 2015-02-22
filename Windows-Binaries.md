@@ -2,8 +2,7 @@ There is now an experimental pre-built Idris for Windows. It can be downloaded f
 
 ### Windows 64-bit
 
- * [idris-win64-0.9.13.1.zip (100MB download)](http://borges.xim.se/idris/idris-win64-0.9.13.1.zip)
- * [idris-win64-0.9.14.2.zip (116MB download)](http://borges.xim.se/idris/idris-win64-0.9.14.2.zip)
+ * [idris-win64-0.9.16.zip (100MB download)](http://borges.xim.se/idris/idris-win64-0.9.16.zip)
 
 ### Windows 32-bit
 
