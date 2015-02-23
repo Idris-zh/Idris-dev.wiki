@@ -19,19 +19,30 @@ Watch this space for updates as the week progresses. There will be:
   + A new tactic system (David Christiansen)
   + ...
 * Discussion (Please add to this list)
-  + Documentation 
-    + Generation of new (and updated) tutorial materials.
-    + Generation of a language specification.
+  + Website
+    + Does the content of the website need updating/adjusting?
+    + Is there content from the GitHub Wiki pages that should be on the Website, and vice-versa?
+  + Documentation
+    + Generation of new (and updated of) tutorial materials.
+       + 10 minute and 30 minute guides...
+       + Add beginner, intermediate, and advanced parts to the idris tutorial.
+    + Generation of a language specification to describe:
+       + Language constructs and their use.
+       + Underlying implementation details such as elaborater operation, and FFI.
+       + Design rationale and guidance.
     + Format and dissemination of documentation.
-    + [Licensing](http://creativecommons.org/) of new documentation
-    + Library documentation.
+       + Is the Wiki the best place for specifications and other tutorial materials?
+       + Should idris-lang.org be used, or a idris-dev.github.io page?
+       + [Licensing](http://creativecommons.org/) of new (and old) documentation
+    + API documentation.
       + Should the 'idrisdoc' for the libraries in `libs` be placed in a more accessible place?
       + Should documentation for libraries be generated in a single accessible place rather than a project's root?
   + Libraries
+     + Does `libs` need sorting/pruning/adding?
   + The 'Idris Package Manager'.
   + Externally hosted Idris Backends.
     + Can we find maintainers?
-  + Branding: We now have a logo and a website.
+  + Branding: We now have a logo and a re branded website.
     + Should we consider the creation on a lambda/pi Idris mark, for use alongside the logo? or is the 'dragon ear' the mark as well as the logo?
     + Should similar considerations be given to an Idris mascot, and also a colour scheme?
     + Should we outsource the above if required?
