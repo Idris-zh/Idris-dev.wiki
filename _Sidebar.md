@@ -4,6 +4,8 @@
 
 [[Manual]]
 
+[[New Foreign Function Interface]]
+
 [[Documenting Idris Code]]
 
 [[Syntax Guide]]
