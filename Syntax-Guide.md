@@ -117,7 +117,7 @@ answerString False = "Wrong answer"
 answerString True = "Correct answer"
 ```
 ### Dependent Functions
-Dependent functions are functions where the return value depends on the input value.  In order to define a dependent function, named parameters must be used, since the parameter will appear in the return type.  For example, consider
+Dependent functions are functions where the type of the return value depends on the input value.  In order to define a dependent function, named parameters must be used, since the parameter will appear in the return type.  For example, consider
 ```idris
 zeros : (n : Nat) -> Vect n Int
 zeros Z     = []
