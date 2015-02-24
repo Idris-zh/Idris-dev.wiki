@@ -49,7 +49,7 @@ Watch this space for updates as the week progresses. There will be:
     + Should we consider authorised merch for Idris?
   + ...
 * Focussed hacking sessions (Please add to this list)
-  + ...
+  + Evaluate different components that were contributed by people as to whether they still work, should still be included, or removed and proposed as a future feature/project.
 
 Registration
 ------------
