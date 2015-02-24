@@ -35,7 +35,7 @@ Watch this space for updates as the week progresses. There will be:
        + Should idris-lang.org be used, or a idris-dev.github.io page?
        + [Licensing](http://creativecommons.org/) of new (and old) documentation
     + API documentation.
-      + Should the 'idrisdoc' for the libraries in `libs` be placed in a more accessible place?
+      + [Should the 'idrisdoc' for the libraries in `libs` be placed in a more accessible place?](https://github.com/idris-lang/Idris-dev/issues/1249)
       + Should documentation for libraries be generated in a single accessible place rather than a project's root?
   + Libraries
      + Does `libs` need sorting/pruning/adding?
@@ -49,6 +49,16 @@ Watch this space for updates as the week progresses. There will be:
     + Should we consider authorised merch for Idris?
   + ...
 * Focussed hacking sessions (Please add to this list)
+  + [Refactoring of Idris Internals](https://github.com/idris-lang/Idris-dev/issues/1539)
+  + [Tidying of `IdrisMain`](https://github.com/idris-lang/Idris-dev/issues/1454)
+  + Things in the Issue Tracker marked as:
+    + [Feature Request](https://github.com/idris-lang/Idris-dev/labels/Feature%20request)
+      + [Deprecation Annotation](https://github.com/idris-lang/Idris-dev/issues/1455)
+      + [Packages and Options](https://github.com/idris-lang/Idris-dev/issues/1448)
+      + [Documentation Coverage](https://github.com/idris-lang/Idris-dev/issues/1449)
+      + [Literate Programming Support](https://github.com/idris-lang/Idris-dev/issues/1736)
+    + [Low Hanging Fruit](https://github.com/idris-lang/Idris-dev/labels/Low%20hanging%20fruit)
+      + [Package Import Case Sensitivity](https://github.com/idris-lang/Idris-dev/issues/1865)
   + Evaluate different components that were contributed by people as to whether they still work, should still be included, or removed and proposed as a future feature/project.
 
 Registration
