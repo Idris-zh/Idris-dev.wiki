@@ -31,8 +31,9 @@ Watch this space for updates as the week progresses. There will be:
        + Underlying implementation details such as elaborater operation, and FFI.
        + Design rationale and guidance.
     + Format and dissemination of documentation.
-       + Is the Wiki the best place for specifications and other tutorial materials?
-       + Should idris-lang.org be used, or a idris-dev.github.io page?
+       + Keep on using the [Wiki](https://github.com/idris-lang/Idris-dev/wiki) and `LaTeX`?
+       + Standalone HTML [idris-lang.org](http://www.idris-lang.org), or `idris-dev.github.io`?
+       + Utilise [read-the-docs](http://www.readthedocs.org), this requires the use of [Sphinx](http://sphinx-doc.org).
        + [Licensing](http://creativecommons.org/) of new (and old) documentation
     + API documentation.
       + [Should the 'idrisdoc' for the libraries in `libs` be placed in a more accessible place?](https://github.com/idris-lang/Idris-dev/issues/1249)
