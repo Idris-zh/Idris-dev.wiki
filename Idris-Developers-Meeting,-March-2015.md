@@ -17,6 +17,7 @@ Watch this space for updates as the week progresses. There will be:
   + Idris Quasiquotation (David Christiansen)
   + Guarded Recursion in Idris (Sune Alkærsig and Thomas Didriksen)
   + A new tactic system (David Christiansen)
+  + A library for command-line flags / options (Guillaume Allais)
   + ...
 * Discussion (Please add to this list)
   + Website
