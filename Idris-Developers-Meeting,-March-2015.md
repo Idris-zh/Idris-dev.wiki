@@ -14,11 +14,12 @@ Content
 Watch this space for updates as the week progresses. There will be:
 
 * Talks (Most likely on Wednesday; please add to this list)
-  + Idris Quasiquotation (David Christiansen)
-  + Guarded Recursion in Idris (Sune Alkærsig and Thomas Didriksen)
+  + Idris quasiquotation (David Christiansen)
+  + Guarded recursion in Idris (Sune Alkærsig and Thomas Didriksen)
   + A new tactic system (David Christiansen)
   + A library for command-line flags / options (Guillaume Allais)
   + Uniqueness types and communication protocols (Edwin Brady)
+  + Progress on refactoring and dependent types (Andreas Reulaeux)
   + ...
 * Discussion (Please add to this list)
   + Website
