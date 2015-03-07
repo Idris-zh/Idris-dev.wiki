@@ -64,6 +64,8 @@ Watch this space for updates as the week progresses. There will be:
     + [Low Hanging Fruit](https://github.com/idris-lang/Idris-dev/labels/Low%20hanging%20fruit)
       + [Package Import Case Sensitivity](https://github.com/idris-lang/Idris-dev/issues/1865)
   + Evaluate different components that were contributed by people as to whether they still work, should still be included, or removed and proposed as a future feature/project.
+  + Improvements to Travis/CI: getting the issue found by #1907 fixed so we can merge it, consider adding Coverity scanning of the RTS, and Appveyor Windows testing if a Windows user shows up
+  + Packaging: automated binary package and HTML doc builds from each commit would be wonderful 
 
 Registration
 ------------
