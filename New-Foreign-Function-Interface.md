@@ -98,7 +98,7 @@ In order to write bindings to external libraries, the details of how `foreign` w
 The type of `foreign` is as follows:
 
 ```
-foreign : (ffi : FFI) -> (fname : ffi_fn ffi) -> (ty : Type) -> {auto fty : FTy ffi [] ty} -> ty
+foreign : (ffi : FFI) -> (fname : ffi_fn f) -> (ty : Type) -> {auto fty : FTy ffi [] ty} -> ty
 ```
 
 The important argument here is the implicit `fty`, which contains a proof (`FTy`) that the given type is valid according to the FFI description `ffi`:
