@@ -22,9 +22,11 @@ Watch this space for updates as the week progresses. There will be:
   + Progress on refactoring and dependent types (Andreas Reulaeux)
   + ...
 * Discussion (Please add to this list)
+  + Future funding sources
   + Website
     + Does the content of the website need updating/adjusting?
     + Is there content from the GitHub Wiki pages that should be on the Website, and vice-versa?
+    + Does anyone want to volunteer to help maintain the website?
   + Documentation
     + Generation of new (and updated of) tutorial materials.
        + 10 minute and 30 minute guides...
@@ -66,6 +68,7 @@ Watch this space for updates as the week progresses. There will be:
   + Evaluate different components that were contributed by people as to whether they still work, should still be included, or removed and proposed as a future feature/project.
   + Improvements to Travis/CI: getting the issue found by #1907 fixed so we can merge it, consider adding Coverity scanning of the RTS, and Appveyor Windows testing if a Windows user shows up
   + Packaging: automated binary package and HTML doc builds from each commit would be wonderful 
+  + Reflection/Ring Solver: Finish FranckS's ring solver by adding reflection 
 
 Registration
 ------------
