@@ -28,7 +28,7 @@ Watch this space for updates as the week progresses. There will be:
     + Is there content from the GitHub Wiki pages that should be on the Website, and vice-versa?
     + Does anyone want to volunteer to help maintain the website?
   + Documentation
-    + Generation of new (and updated of) tutorial materials.
+    + Generation of new (and updates of) tutorial materials.
        + 10 minute and 30 minute guides...
        + Add beginner, intermediate, and advanced parts to the idris tutorial.
     + Generation of a language specification to describe:
@@ -37,7 +37,7 @@ Watch this space for updates as the week progresses. There will be:
        + Design rationale and guidance.
     + Format and dissemination of documentation.
        + Keep on using the [Wiki](https://github.com/idris-lang/Idris-dev/wiki) and `LaTeX`?
-       + Standalone HTML [idris-lang.org](http://www.idris-lang.org), or `idris-dev.github.io`?
+       + Standalone HTML hosted on [idris-lang.org](http://www.idris-lang.org), or `idris-dev.github.io`?
        + Utilise [read-the-docs](http://www.readthedocs.org), this requires the use of [Sphinx](http://sphinx-doc.org).
        + [Licensing](http://creativecommons.org/) of new (and old) documentation
     + API documentation.
