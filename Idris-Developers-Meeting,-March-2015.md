@@ -110,3 +110,6 @@ Monday 16th
 * Edwin
   + Added provenance information to unification errors
   + Fixed a bug or two
+* David
+  + Wrote a pretty-printer for TT
+  + Added :core to REPL and its equivalent to IDE mode
