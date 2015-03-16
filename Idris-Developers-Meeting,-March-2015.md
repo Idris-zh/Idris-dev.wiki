@@ -31,10 +31,6 @@ Watch this space for updates as the week progresses. There will be:
     + Generation of new (and updates of) tutorial materials.
        + 10 minute and 30 minute guides...
        + Add beginner, intermediate, and advanced parts to the idris tutorial.
-    + Generation of a language specification to describe:
-       + Language constructs and their use.
-       + Underlying implementation details such as elaborater operation, and FFI.
-       + Design rationale and guidance.
     + Format and dissemination of documentation.
        + Keep on using the [Wiki](https://github.com/idris-lang/Idris-dev/wiki) and `LaTeX`?
        + Standalone HTML hosted on [idris-lang.org](http://www.idris-lang.org), or `idris-dev.github.io`?
@@ -45,14 +41,19 @@ Watch this space for updates as the week progresses. There will be:
       + Should documentation for libraries be generated in a single accessible place rather than a project's root?
   + Libraries
      + Does `libs` need sorting/pruning/adding?
-  + The 'Idris Package Manager'.
+       - Yes --- David will do it. A new "contrib" package will contain things that are less canonical.
   + Externally hosted Idris Backends.
     + Can we find maintainers?
   + Branding: We now have a logo and a re branded website.
     + Should we consider the creation on a lambda/pi Idris mark, for use alongside the logo? or is the 'dragon ear' the mark as well as the logo?
+      - The participants are not sure what "mark" means in contrast to logo. But we're keeping the thing we have.
     + Should similar considerations be given to an Idris mascot, and also a colour scheme?
+      - We won't have a mascot and a colour scheme will not be worked on this week
     + Should we outsource the above if required?
+      - It's not really required, but if we want it, we only really have pocket change
     + Should we consider authorised merch for Idris?
+      - Yes, Edwin will open up the Spreadshirt instance that he has.
+  + Record syntax
   + ...
 * Focussed hacking sessions (Please add to this list)
   + [Refactoring of Idris Internals](https://github.com/idris-lang/Idris-dev/issues/1539)
@@ -69,6 +70,14 @@ Watch this space for updates as the week progresses. There will be:
   + Improvements to Travis/CI: getting the issue found by #1907 fixed so we can merge it, consider adding Coverity scanning of the RTS, and Appveyor Windows testing if a Windows user shows up
   + Packaging: automated binary package and HTML doc builds from each commit would be wonderful 
   + Reflection/Ring Solver: Finish FranckS's ring solver by adding reflection 
+
+Things we decided not to do:
+----------------------------
+ + Generation of a language specification to describe:
+    + Language constructs and their use.
+    + Underlying implementation details such as elaborater operation, and FFI.
+    + Design rationale and guidance.
+ + The 'Idris Package Manager'.
 
 Registration
 ------------
