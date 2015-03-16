@@ -104,8 +104,9 @@ There is a [hostel](http://www.standrewshostel.com)
 
 ## Progress Log
 
-Edwin
------
+Monday 16th
+-----------
 
-Added provenance information to unification errors
-Fixed a bug or two
+* Edwin
+  + Added provenance information to unification errors
+  + Fixed a bug or two
