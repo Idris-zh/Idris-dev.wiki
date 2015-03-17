@@ -113,3 +113,9 @@ Monday 16th
 * David
   + Wrote a pretty-printer for TT
   + Added :core to REPL and its equivalent to IDE mode
+
+Tuesday 17th
+-------------
+
+* Jan
+  + Proposed, and provided a PR, for Sphinx-Based documentation for Idris.
