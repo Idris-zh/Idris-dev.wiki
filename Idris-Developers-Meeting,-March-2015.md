@@ -119,3 +119,6 @@ Tuesday 17th
 
 * Jan
   + Proposed, and provided a PR, for Sphinx-Based documentation for Idris.
+* Edwin
+  + Resolved some issues
+  + Tidying up type class resolution, in particular avoiding resolving too early
