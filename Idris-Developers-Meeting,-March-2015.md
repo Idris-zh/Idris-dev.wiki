@@ -113,6 +113,8 @@ Monday 16th
 * David
   + Wrote a pretty-printer for TT
   + Added :core to REPL and its equivalent to IDE mode
+* Matus
+  + Started work on [https://github.com/ziman/idris-bytes](byte buffers) -- hopefully a new back-end for [https://github.com/ziman/text](text).
 
 Tuesday 17th
 -------------
@@ -127,3 +129,5 @@ Tuesday 17th
   + Made it so the new tactic language can declare types
   + Fixed some issues
   + Discussed library reorg
+* Matus
+  + Implemented an alpha of byte buffers + ported `Data.Text` to it
