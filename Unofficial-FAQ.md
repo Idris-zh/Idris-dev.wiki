@@ -177,6 +177,10 @@ head : (xs : List a) -> {auto p : isCons xs = True} -> a
 head (x :: xs) = x
 ```
 
+## Why do we have `Float` and `Double` data types? Why not `Float32` and `Float64`?
+
+[In the past some users have mentioned](https://github.com/idris-lang/Idris-dev/issues/379) that `Float` and `Double` should be renamed `Float32` and `Float64` to adhere to 'more modern' naming conventions. Idris has `Float` and `Double` because that is what the developer decide upon at the time. If you feel that the names should be changed then please submit a PR addressing [Issue #379](https://github.com/idris-lang/Idris-dev/issues/379)
+
 ## Why are there both Haskell-style and GADT/Agda-style `data` declarations? Doesn't the latter subsume the former?
 
 * Sometimes Haskell-style is less verbose. 
