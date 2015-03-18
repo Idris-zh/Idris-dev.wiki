@@ -122,3 +122,4 @@ Tuesday 17th
 * Edwin
   + Resolved some issues
   + Tidying up type class resolution, in particular avoiding resolving too early
+  + Implemented 'determining parameters' for typeclasses - a way of annotating which parameters are used for resolving instances.
