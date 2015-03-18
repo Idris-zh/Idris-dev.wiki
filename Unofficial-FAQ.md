@@ -22,6 +22,10 @@ If you find that the shipped packages are lacking in documentation, please feel 
 [Guidelines for documentation](https://github.com/idris-lang/Idris-dev/wiki/Documentation-Guidelines) are also in development.
 A Haddock like HTML generator for `Idris` code will be developed in the near future.
 
+## Scraping IRC for Documentation and Comments.
+
+Idris has an irc channel (#idris) on freenode. Our policy is that we do not log irc chat at all; irc should be seen as a rolling conversation. That being said sometimes the discussions on IRC can be useful as a basis for generating FAQ answers, user/dev documentation, and the logging/resolving of issues. If you feel that an IRC discussion you have witnessed should be made into an issue/FAQ/documenation, please be considerate and ask permission of those involved for their opinions to be placed in a more permeant place. Please also be considerate if those people ask you to amend results if they believe that there was an error in the transcription.
+
 ## Can I do type aliases in `Idris`?
 
 Yes, yes you can!
