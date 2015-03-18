@@ -114,7 +114,7 @@ Monday 16th
   + Wrote a pretty-printer for TT
   + Added :core to REPL and its equivalent to IDE mode
 * Matus
-  + Started work on [https://github.com/ziman/idris-bytes](byte buffers) -- hopefully a new back-end for [https://github.com/ziman/text](text).
+  + Started work on [byte buffers](https://github.com/ziman/idris-bytes) -- hopefully a new back-end for [text](https://github.com/ziman/text).
 
 Tuesday 17th
 -------------
