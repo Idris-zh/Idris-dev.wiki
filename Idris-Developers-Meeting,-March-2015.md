@@ -131,3 +131,14 @@ Tuesday 17th
   + Discussed library reorg
 * Matus
   + Implemented an alpha of byte buffers + ported `Data.Text` to it
+
+Wednesday 18th
+--------------
+
+Talks
+
+Thursday 19th
+-------------
+
+* Edwin
+  + Various type class resolution improvements and fixes
