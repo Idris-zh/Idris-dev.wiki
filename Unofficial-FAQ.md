@@ -4,6 +4,10 @@ Based on conversations from the #idris IRC channel.
 
 * http://idris-lang.org/documentation/faq
 
+## Why isn't `Idris` lazy evaluated, why strict evaluation?
+
+An explanation of Idris's evaluation semantics can be found in the Journal Paper, but a more concise answer [can be found here](http://stackoverflow.com/questions/23149532/idris-eager-evaluation).
+
 ## How does the Javascript back-end work?
 
 It's covered in section 12.6 JavaScript Target of the tutorial. Some [javascript notes](JavscriptNotes) are in the works.
