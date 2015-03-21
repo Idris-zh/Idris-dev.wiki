@@ -8,8 +8,8 @@ There is now an experimental pre-built Idris for Windows. It can be downloaded f
 
 ### Windows 32-bit
 
- * [idris-win32-0.9.14.2-i686-mingw.7z (89MB download)](https://drive.google.com/file/d/0BzV3fJOpuHilcjlKQldWUkVqTlE/); with i686-w64-mingw32-4.9.1
- * [idris-win32-0.9.14.2-i686.7z (21MB download)](https://drive.google.com/file/d/0BzV3fJOpuHilYjM3RmNIbHdfeWc/); Idris binary only, but still requires GCC (and gmp, pthread).
+ * [idris-w32-0.9.17.zip (125MB download)](http://borges.xim.se/idris/idris-w32-0.9.17.zip) 
+     *  SHA1: 04e812d39e2a1562abca6897783d60306d018b82
 
 ### Troubleshooting
 
