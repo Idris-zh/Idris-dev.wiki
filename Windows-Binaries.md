@@ -1,4 +1,4 @@
-There is now an experimental pre-built Idris for Windows. It can be downloaded from the links below.
+There is now a pre-built Idris for Windows. It can be downloaded from the links below.
 
 ### Windows 64-bit
 
