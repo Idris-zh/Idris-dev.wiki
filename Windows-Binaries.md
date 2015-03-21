@@ -2,9 +2,8 @@ There is now an experimental pre-built Idris for Windows. It can be downloaded f
 
 ### Windows 64-bit
 
- * [idris-win64-0.9.16.zip (120MB download)](http://borges.xim.se/idris/idris-win64-0.9.16.zip) 
-     *  SHA1: 9c26e862552237332a46e118e925076c88ff295e
-     *  These binaries were built from [git HEAD + windows specific patches](https://github.com/melted/Idris-dev/commit/5f03f6fb01a7b56f5a79ee6bc6c74037cc718678) on 2015-02-22.
+ * [idris-win64-0.9.17.zip (120MB download)](http://borges.xim.se/idris/idris-win64-0.9.17.zip) 
+     *  SHA1: 95f4feef410051159fded246d55619481823d659
 
 
 ### Windows 32-bit
