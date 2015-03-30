@@ -2,7 +2,7 @@ Based on conversations from the #idris IRC channel.
 
 ## Where is the official FAQ?
 
-* http://idris-lang.org/documentation/faq
+* http://docs.idris-lang.org/en/latest/faq/faq.html
 
 ## Why isn't `Idris` lazy evaluated, why strict evaluation?
 
