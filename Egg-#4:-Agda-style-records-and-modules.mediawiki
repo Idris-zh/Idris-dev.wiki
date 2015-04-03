@@ -52,7 +52,7 @@ Notes:
 ==== Record Hierarchies ====
 
 You can use the keyword <code>open</code> in record declarations to mark some sub-fields as recursively auto-opening:
-
+<pre>
   record IsSemigroup : (a : Type) -> Type where
     fields
       open isMagma : IsMagma a  -- opens automatically
@@ -65,7 +65,7 @@ You can use the keyword <code>open</code> in record declarations to mark some su
     where
       open sg  -- automatically opens the underlying isMagma, too
                -- (but not someRandomMagma)
-
+</pre>
 ==== Record Instantiation ====
 In Agda, records can be constructed by explicitly assigning each field.  For example we might have an equivalence relation
 
