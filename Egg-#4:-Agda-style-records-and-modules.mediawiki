@@ -53,21 +53,18 @@ Notes:
 
 You can use the keyword <code>open</code> in record declarations to mark some sub-fields as recursively auto-opening:
 
-  record Magma : (a : Type) -> Type where
+  record IsSemigroup : (a : Type) -> Type where
     fields
-      (*) : a -> a -> a
-  
-  record Semigroup : (a : Type) -> Type where
-    fields
-      open isMagma : Magma a  -- opens automatically
+      open isMagma : IsMagma a  -- opens automatically
       assoc : (a * b) * c = a * (b * c)
   
-      someRandomMagma : Magma a  -- does not open automatically
+      someRandomMagma : IsMagma a  -- does not open automatically
   
-  f : Semigroup a -> ...
+  f : IsSemigroup a -> ...
   f sg = ... foo * bar ... assoc ...
     where
       open sg  -- automatically opens the underlying isMagma, too
+               -- (but not someRandomMagma)
 
 ==== Record Instantiation ====
 In Agda, records can be constructed by explicitly assigning each field.  For example we might have an equivalence relation
