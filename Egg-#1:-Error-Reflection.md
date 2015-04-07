@@ -1,3 +1,7 @@
+# Status
+
+This has been merged.
+
 # Motivation
 
 Many embedded languages struggle with the problem of readable error messages for users who don't know about how the types work with the embedding under the hood. Error reflection is intended to give EDSL authors the ability to customize compiler errors so that they match the user's domain.
@@ -15,7 +19,3 @@ Steps:
 2. Add a way to register functions as handlers. Done.
 3. Actually call the functions with reflected errors. Remains to be done.
 4. Consider performance.
-
-# Status
-
-Implementation has begun in [this branch](https://github.com/david-christiansen/Idris-dev/tree/error-reflection)
