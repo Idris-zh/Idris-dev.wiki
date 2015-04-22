@@ -20,3 +20,4 @@ For example:
 + Create Idris versions of toy programs for [the benchmark game](http://benchmarksgame.alioth.debian.org/)
 + Implement something like Interlisp's DWIM for fixing type errors
 + Checking for documentation rot in the `Idris` libraries (see `libs/`), and `Haskell` implementation in `src`.
++ Implement Numerical syntax sugar for "Fin" types
