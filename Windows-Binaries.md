@@ -7,8 +7,8 @@ There is now a pre-built Idris for Windows. It can be downloaded from the links 
 
 ### Windows 32-bit
 
- * [idris-w32-0.9.17.zip (125MB download)](http://borges.xim.se/idris/idris-w32-0.9.17.zip) 
-     *  SHA1: 04e812d39e2a1562abca6897783d60306d018b82
+ * [idris-win32-0.9.18.zip (125MB download)](http://borges.xim.se/idris/idris-win32-0.9.18.zip) 
+     *  SHA1: f9201bae731fe6f669353682d823df23e32d9203
 
 ### Troubleshooting
 
