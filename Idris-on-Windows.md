@@ -19,7 +19,7 @@ If you want to use Idris outside of the MSYS shell you need to put the Idris exe
 3. Update MSYS2 packages by running `pacman -Syu`
 4. Install the needed tools with `pacman -S make binutils msys2-w32api-runtime mingw-w64-x86_64-gcc mingw-w64-x86_64-pkg-config mingw-w64-x86_64-libffi`
 5. Install alex with `cabal install alex`
-6. Idris needs the CC environment variable to be set to find the C compiler. Add `export CC=gcc` to `~/.bash_profile`. Rerun `mingw64_shell.bat` to pick up the change or enter the same export on the commandline to get it in your currect session.
+6. Idris needs the CC environment variable to be set to find the C compiler. Add `export CC=gcc` to `~/.bash_profile`. Rerun `mingw64_shell.bat` to pick up the change or enter the same export on the command line to get it in your currect session.
 7. Clone the Idris repo in a place to your liking and cd to that directory.
 8. Say that you want libffi support by making a `custom.mk`containing `CABALFLAGS += -f FFI` in the Idris-dev directory. This flag enables use of the FFI from the REPL.
 9. Start the build with `make`
