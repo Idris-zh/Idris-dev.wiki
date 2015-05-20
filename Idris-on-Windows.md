@@ -14,7 +14,7 @@ If you want to use Idris outside of the MSYS shell you need to put the Idris exe
 1. Install [MinGHC](https://github.com/fpco/minghc), choose 7.8.4 and 64-bits. There is still a bug for 7.10.1 making it hard to install.
 
 ### Installation
-1. Download and install [MSYS2](http://sourceforge.net/projects/msys2/). Choose the 54-bit version.
+1. Download and install [MSYS2](http://sourceforge.net/projects/msys2/). Choose the 64-bit version.
 2. Open an MSYS2 shell by starting `mingw64_shell.bat`
 3. Update MSYS2 packages by running `pacman -Syu`
 4. Install the needed tools with `pacman -S make binutils msys2-w32api-runtime mingw-w64-x86_64-gcc mingw-w64-x86_64-pkg-config mingw-w64-x86_64-libffi`
