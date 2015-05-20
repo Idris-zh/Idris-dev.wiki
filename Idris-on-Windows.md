@@ -21,7 +21,8 @@ If you want to use Idris outside of the MSYS shell you need to put the Idris exe
 5. Install alex with `cabal install alex`
 6. Idris needs the CC environment variable to be set to find the C compiler. Add `export CC=gcc` to `~/.bash_profile`. Restart bash with `exec bash`
 7. Clone the Idris repo in a place to your liking and cd to that directory.
-8. Start the build with `make`
+8. Say that you want libffi support by making a `custom.mk`containing `CABAL_FLAGS += -f FFI` in the Idris-dev directory. This flag enables use of the FFI from the REPL.
+9. Start the build with `make`
 
 
 
