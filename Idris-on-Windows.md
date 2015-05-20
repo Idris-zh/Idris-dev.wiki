@@ -24,6 +24,13 @@ If you want to use Idris outside of the MSYS shell you need to put the Idris exe
 8. Say that you want libffi support by making a `custom.mk`containing `CABAL_FLAGS += -f FFI` in the Idris-dev directory. This flag enables use of the FFI from the REPL.
 9. Start the build with `make`
 
+### Note on building a 32-bit version
+
+Building for 32-bit follows mostly the same procedure as for 64-bit. Unfortunately the network package fails to build correctly on MSYS2, so you'll have to build that using the msys provided with MinGHC and then switch to MSYS2.
+
+### Note on building with 7.10.1
+
+The build fails on some packages with long names (`data-default-instances-*`) due to https://github.com/haskell/cabal/issues/2502. A workaround is to install these packages from a local directory: Go outside your Idris-dev directory, unpack the affected packages with cabal unpack <package name>; then install them with `cabal install <path to dir of the unpacked package>`. You have to do this from inside the Idris-dev directory if you're building in a sandbox.  
 
 
 
