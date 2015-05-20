@@ -19,6 +19,9 @@ If you want to use Idris outside of the MSYS shell you need to put the Idris exe
 3. Update MSYS2 packages by running `pacman -Syu`
 4. Install the needed tools with `pacman -S make binutils msys2-w32api-runtime mingw-w64-x86_64-gcc mingw-w64-x86_64-pkg-config mingw-w64-x86_64-libffi`
 5. Install alex with `cabal install alex`
+6. Idris needs the CC environment variable to be set to find the C compiler. Add `export CC=gcc` to `~/.bash_profile`. Restart bash with `exec bash`
+7. Clone the Idris repo in a place to your liking and cd to that directory.
+8. Start the build with `make`
 
 
 
