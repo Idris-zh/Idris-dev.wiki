@@ -1,4 +1,4 @@
-Idris works well on Windows using mingw. Installation requires several steps but is straightforward.
+Idris works well on Windows using MSYS2. Installation requires several steps but is straightforward.
 
 (See also: [[Windows Binaries|Windows-Binaries]])
 
