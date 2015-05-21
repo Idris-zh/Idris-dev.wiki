@@ -28,7 +28,7 @@ This is only needed if don't already have GHC installed.
 
 ### Note on building a 32-bit version
 
-Building for 32-bit follows mostly the same procedure as for 64-bit, just using the `i686` packages and `mingw32_shell.bat` in MSYS2 instead. Unfortunately the network package fails to build correctly on MSYS2, so you'll have to build that using the msys provided with MinGHC and then switch to MSYS2.
+Building for 32-bit follows mostly the same procedure as for 64-bit, just using the `i686` packages and `mingw32_shell.bat` in MSYS2 instead. Unfortunately the network package fails to build correctly on MSYS2, causing linking errors later in the build, so you'll have to build that using the msys provided with MinGHC and then switch to MSYS2.
 
 ### Note on building with GHC 7.10.1
 
