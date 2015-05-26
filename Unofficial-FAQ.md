@@ -4,9 +4,43 @@ Based on conversations from the #idris IRC channel.
 
 * http://docs.idris-lang.org/en/latest/faq/faq.html
 
-## Why isn't `Idris` lazy evaluated, why strict evaluation?
 
-An explanation of Idris's evaluation semantics can be found in the Journal Paper, but a more concise answer [can be found here](http://stackoverflow.com/questions/23149532/idris-eager-evaluation).
+## Why isn't Idris lazy?
+
+Idris is a total language, which means it has the [Church-Rosser](https://en.wikipedia.org/wiki/Church%E2%80%93Rosser_theorem) property, therefore we can reduce expressions however we want, lazily or eagerly, and the result will be the same.
+
+However, in practice, laziness presents problems for reasoning about performance. In particular, laziness can make it hard to reason about the predictability of a program. Laziness can be made efficient as evidenced by Haskell compilers such as GHC. Furthermore, some of the benefits of laziness cannot be realized in total languages.
+
+In Haskell, we can define new operators with "short circuit" behavior (like C's boolean evaluation for if-statements). This allows undefined or non-terminating terms to not be evaluated when the result is not needed. However, in a total language we don't have undefined and non-terminating terms so we need not worry about evaluating them.
+
+To summarize, the choice lazy vs. eager does not make a theoretical difference, we don't need to worry about evaluating an undefined or non-terminating term, and eager evaluation is more predictable.
+
+## Can I have lazy evaluation if I want it?
+
+Idris has typed laziness as of Februrary 2014. As stated in an [email by Edwin Brady](https://groups.google.com/forum/#!topic/idris-lang/cpKH8-QY0TI)
+
+It is defined like so:
+```{idris}
+data Lazy : Type -> Type where
+     Delay : (val : a) -> Lazy a
+
+Force : Lazy a -> a
+Force (Delay x) = x
+```
+
+Fortunately, Force and Delay can be left implicit - the elaborator knows about 'Lazy' and will insert Force and Delay as necessary to make a term well-typed. This means that in most cases you won't have to do anything special.
+
+Idris used to have laziness annotations:
+In a function declaration, a parameter can be made lazy be prefixing it with | (pipe character).  For example,
+
+```Idris
+or : Bool -> |Bool -> Bool
+or : True _     = True
+or : False True = True
+```
+
+only evaluates its second argument if the first is False.
+
 
 ## How does the Javascript back-end work?
 
@@ -50,15 +84,6 @@ foo : Type
 foo = Integer
 ```
 
-## Why isn't Idris lazy?
-
-Idris is a total language, which means it has the [Church-Rosser](https://en.wikipedia.org/wiki/Church%E2%80%93Rosser_theorem) property, therefore we can reduce expressions however we want, lazily or eagerly, and the result will be the same.
-
-However, in practice, laziness presents problems for reasoning about performance. In particular, laziness can make it hard to reason about the predictability of a program. Laziness can be made efficient as evidenced by Haskell compilers such as GHC. Furthermore, some of the benefits of laziness cannot be realized in total languages.
-
-In Haskell, we can define new operators with "short circuit" behavior (like C's boolean evaluation for if-statements). This allows undefined or non-terminating terms to not be evaluated when the result is not needed. However, in a total language we don't have undefined and non-terminating terms so we need not worry about evaluating them.
-
-To summarize, the choice lazy vs. eager does not make a theoretical difference, we don't need to worry about evaluating an undefined or non-terminating term, and eager evaluation is more predictable.
 
 ## Will there be support for unicode characters for operators?
 
@@ -82,32 +107,6 @@ For now, however, I would prefer not to allow arbitrary unicode symbols in opera
 
 This warning can be easily fixed by purging your project of all generated `ibc` files and rebuilding your project. 
 The `idris-dev` has a `relib` target for such purposes.
-
-## Can I have lazy evaluation if I want it?
-
-Idris has typed laziness as of Februrary 2014. As stated in an [email by Edwin Brady](https://groups.google.com/forum/#!topic/idris-lang/cpKH8-QY0TI)
-
-It is defined like so:
-```{idris}
-data Lazy : Type -> Type where
-     Delay : (val : a) -> Lazy a
-
-Force : Lazy a -> a
-Force (Delay x) = x
-```
-
-Fortunately, Force and Delay can be left implicit - the elaborator knows about 'Lazy' and will insert Force and Delay as necessary to make a term well-typed. This means that in most cases you won't have to do anything special.
-
-Idris used to have laziness annotations:
-In a function declaration, a parameter can be made lazy be prefixing it with | (pipe character).  For example,
-
-```Idris
-or : Bool -> |Bool -> Bool
-or : True _     = True
-or : False True = True
-```
-
-only evaluates its second argument if the first is False.
 
 ## Where are records?
 
