@@ -1,15 +1,5 @@
 [Home](https://github.com/idris-lang/Idris-dev/wiki)
 
-[[Language Features]]
-
-[[Manual]]
-
-[[New Foreign Function Interface]]
-
-[[Documenting Idris Code]]
-
-[[Syntax Guide]]
-
 [[Unofficial FAQ]]
 
 [[External Resources]]
