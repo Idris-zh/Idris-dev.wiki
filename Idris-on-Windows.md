@@ -32,7 +32,7 @@ Building for 32-bit follows mostly the same procedure as for 64-bit, just using 
 
 ### Note on building with GHC 7.10.1
 
-The build can fail on some packages with long names (`data-default-instances-*`) due to https://github.com/haskell/cabal/issues/2502. This has been fixed in cabal-install 1.22.6.0.
+The build can fail on some packages with long names (`data-default-instances-*`) due to https://github.com/haskell/cabal/issues/2502. This has been fixed in cabal-install 1.22.6.0, which can be installed with `cabal install cabal-install`.
 
 
 
