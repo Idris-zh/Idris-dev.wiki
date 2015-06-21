@@ -32,7 +32,7 @@ Building for 32-bit follows mostly the same procedure as for 64-bit, just using 
 
 ### Note on building with GHC 7.10.1
 
-The build can fail on some packages with long names (`data-default-instances-*`) due to https://github.com/haskell/cabal/issues/2502. A workaround is to install these packages from a local directory: go outside your Idris-dev directory; unpack the affected packages with `cabal unpack <package name>`; then install them with `cabal install <path to dir of the unpacked package>`. You have to do the `cabal install` from inside the Idris-dev directory if you're building in a sandbox. 
+The build can fail on some packages with long names (`data-default-instances-*`) due to https://github.com/haskell/cabal/issues/2502. This has been fixed in cabal-install 1.22.6.0.
 
 
 
