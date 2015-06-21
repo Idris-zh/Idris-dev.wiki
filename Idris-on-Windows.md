@@ -13,7 +13,7 @@ If you want to use Idris outside of the MSYS shell you need to put the Idris exe
 ### Install MinGHC
 This is only needed if don't already have GHC installed.
 
-1. Install [MinGHC](https://github.com/fpco/minghc), choose 7.8.4 and 64-bits. There is a bug in cabal in 7.10.1 affecting the install (see note below). Choose to add GHC to the PATH. 
+1. Install [MinGHC](https://github.com/fpco/minghc), choose 64 bits. If you choose GHC 7.10.1 you need to update cabal-install before proceeding (see note below). Choose to add GHC to the PATH. 
 
 ### Installation
 1. Download and install [MSYS2](http://sourceforge.net/projects/msys2/). Choose the 64-bit version.
