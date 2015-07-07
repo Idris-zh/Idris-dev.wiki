@@ -1,4 +1,4 @@
-There is now a pre-built Idris for Windows. It can be downloaded from the links below.
+There is now a pre-built Idris for Windows. It can be downloaded from the links below. These have libffi support.
 
 ### Windows 64-bit
 
