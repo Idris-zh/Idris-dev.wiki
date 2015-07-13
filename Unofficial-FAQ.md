@@ -120,6 +120,7 @@ record Foo (n : Nat) where
     constructor MkFoo
     name : string
     things : Vect n a
+```
 
 Now it is possible to instantiate a `Foo` record with `MkFoo someString someVect` and project the contents with `name` and `things`.
 
@@ -139,7 +140,7 @@ Update syntax is first class, so `record { name = n }` is itself a function. Upd
 
 * Field names live in their own sub-namespace. So in the above example, `name` and `age` live in the `Person` namespace.
 
-* (2012-01-27 - **OUTDATED - DOES NOT WORK ANYMORE AS OF 0.9.18**) The 'record' keyword is just like the 'data' keyword except that you can only have one constructor, and you need to annotate the binders with names to get projection functions.
+(2012-01-27 - **OUTDATED - DOES NOT WORK ANYMORE AS OF 0.9.18**) The 'record' keyword is just like the 'data' keyword except that you can only have one constructor, and you need to annotate the binders with names to get projection functions.
 
 For example,
 
