@@ -110,18 +110,18 @@ The `idris-dev` has a `relib` target for such purposes.
 
 ## Where are records?
 
-* (2012-01-27) The 'record' keyword is just like the 'data' keyword except that you can only have one constructor, and you need to annotate the binders with names to get projection functions.
+* (2015-07-13) The 'record' keyword doesn't work like the 'data' keyword anymore. Instead, records have
+their own syntax. You can only have one constructor, and you need to annotate the binders with names to get projection functions.
 
 For example,
 
 ```Idris
-record Foo : Nat -> Type where
-     MkFoo : (name : String) ->
-             (things : Vect a n) ->
-             Foo n
-```
+record Foo (n : Nat) where
+    constructor MkFoo
+    name : string
+    things : Vect n a
 
-Now it is possible to instantiate a `Foo` record with `MkFoo someString someVect` and project the contents with `name` and `thing`.
+Now it is possible to instantiate a `Foo` record with `MkFoo someString someVect` and project the contents with `name` and `things`.
 
 * (2012-01-27) Records can be updated with the syntax `record { field = val } x`. 
 
@@ -138,6 +138,19 @@ newName p n = record { name = n } p
 Update syntax is first class, so `record { name = n }` is itself a function. Updates can change the type of fields, provided that they do not change the type of the record or update the values of other fields (except if those fields are implicit).
 
 * Field names live in their own sub-namespace. So in the above example, `name` and `age` live in the `Person` namespace.
+
+* (2012-01-27 - **OUTDATED - DOES NOT WORK ANYMORE AS OF 0.9.18**) The 'record' keyword is just like the 'data' keyword except that you can only have one constructor, and you need to annotate the binders with names to get projection functions.
+
+For example,
+
+```Idris
+record Foo : Nat -> Type where
+     MkFoo : (name : String) ->
+             (things : Vect a n) ->
+             Foo n
+```
+
+Now it is possible to instantiate a `Foo` record with `MkFoo someString someVect` and project the contents with `name` and `things`.
 
 ## Where is Agda's () pattern and what is `impossible`?
 
