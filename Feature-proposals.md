@@ -1,4 +1,4 @@
-## Proposals
+## Feature Proposals (Eggs)
 * [[Egg #1: Error Reflection]]: Better error handling for embedded DSLs [Hatched]
 * [[Egg #2: Erasure annotations]]: Erase runtime-irrelevant terms [Hatched]
 * [[Egg #3: Structured String Literals]]: Type-safe literals for structured data (XML, JSON, etc.) [Hiatus]
@@ -9,7 +9,7 @@
 * [[Egg #7: The Idris Package Manager]] [Proposed]
 
 ### Status types
-| Type     | Description   |
+| Type     | Explanation   |
 |----------|------------------------------ |
 | Initial  | There is no complete description yet |
 | Proposed | There is a description available, but no implementation effort has begun |
