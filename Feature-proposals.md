@@ -4,7 +4,7 @@
 * [[Egg #3: Structured String Literals]]: Type-safe literals for structured data (XML, JSON, etc.) [Hiatus]
 * [[Egg #4: Agda style records and modules]]: Records with fields and constructors, and parameterised modules. [Hatched (Partially)]
     * Agda-style records have been implemented, but no module system
-* [[Egg #5: Unicode Support]]: Make Idris strings support unicode [Ongoing]
+* [[Egg #5: Unicode Support]]: Make Idris strings support unicode [Hatched (C backend)]
 * [[Egg #6: Improved Support For Literate Programming]] [Proposed]
 * [[Egg #7: The Idris Package Manager]] [Proposed]
 
