@@ -1,5 +1,5 @@
 > **This page has been obsoleted by the new guide**:
-> [Erase by usage analysis](https://github.com/idris-lang/Idris-dev/wiki/Erasure-by-usage-analysis)
+> [Erase by usage analysis](http://idris.readthedocs.org/en/latest/reference/erasure.html)
 
 ### Outline
 
