@@ -8,7 +8,7 @@
 * [[Egg #6: Improved Support For Literate Programming]] [Proposed]
 * [[Egg #7: The Idris Package Manager]] [Proposed]
 
-### Status type descriptions
+### Status types
 | Type     | Description   |
 |----------|------------------------------ |
 | Initial  | There is no complete description yet |
