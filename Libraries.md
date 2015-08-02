@@ -7,6 +7,12 @@ Here are some third-party libraries for Idris:
 | Lightyear            | Parser combinators                                        | [ziman/lightyear](https://github.com/ziman/lightyear)            |
 | idris-monadic-parser | A lightweight alternative                                 | [tauli/idris-monadic-parser](https://github.com/tauli/idris-monadic-parser) |
 | commonmark           | Markdown parser using [CommonMark](http://commonmark.org/)| [soimort/idris-commonmark](https://github.com/soimort/idris-commonmark) |
+
+### Pretty Printers
+| Package    |  Description                 | Repository          | 
+| ---------- | ---------------------------- | ------------------- |
+| wl-pprint  | Wadler/Leijen pretty printer | [shayan-najd/wl-pprint] (https://github.com/shayan-najd/wl-pprint) |
+
 ### Data
 
 | Package              | Description                                         | Repository    |
