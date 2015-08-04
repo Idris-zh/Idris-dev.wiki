@@ -57,3 +57,5 @@ Here are some third-party libraries for Idris:
 | Quantities           | Type-safe physical computations and unit conversions| [timjb/quantities](https://github.com/timjb/quantities)   |
 | Command Arg Parser   | A rudimentary command args parser. |[jfdm/idris-args](https://github.com/jfdm/idris-argparse)|
 | Config File Parser   | Rudimentary config file parser. Parses INI, JSON, YAML and property files. | [jfdm/idris-config](https://github.com/jfdm/idris-config) |
+| Bifunctors           | Bifunctors (+verified), biapplicatives (+verified), etc. Based on [Kmett's Haskell bifunctors package](https://github.com/ekmett/bifunctors). | [japesinator/Idris-Bifunctors](https://github.com/japesinator/Idris-Bifunctors) |
+| Profunctors          | Profunctors (+verified), lenses, isomorphisms, prisms. Based on [Kmett's Haskell profunctors package](https://github.com/ekmett/profunctors). | [japesinator/Idris-Profunctors](https://github.com/japesinator/Idris-Profunctors) |
