@@ -56,11 +56,11 @@ make
 ## Using Dev Version.
 
 When using cabal sandboxes, binary files are installed within the sandbox in `.cabal-sandbox/bin`.
-As such the development idris environment will also be installed in `./cabal-sandbox/`.
+As such the development idris environment will also be installed in `./.cabal-sandbox/`.
 You can call the development version of `Idris` from the git repository's root as follows:
 
 ```bash
 ./.cabal-sandbox/bin/idris 
 ```
 
-However, if you wish to make use of this development version in other projects on your system, then consider adding `./cabal-sandbox/bin` to your `PATH`. 
+However, if you wish to make use of this development version in other projects on your system, then consider adding `./.cabal-sandbox/bin` to your `PATH`. 
