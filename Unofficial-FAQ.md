@@ -198,6 +198,8 @@ head : (xs : List a) -> {auto p : isCons xs = True} -> a
 head (x :: xs) = x
 ```
 
+tbl
+
 ## Why do we have `Float` and `Double` data types? Why not `Float32` and `Float64`?
 
 [In the past some users have mentioned](https://github.com/idris-lang/Idris-dev/issues/379) that `Float` and `Double` should be renamed `Float32` and `Float64` to adhere to 'more modern' naming conventions. Idris has `Float` and `Double` because that is what the developer decide upon at the time. If you feel that the names should be changed then please submit a PR addressing [Issue #379](https://github.com/idris-lang/Idris-dev/issues/379)
@@ -282,6 +284,10 @@ This is because the type checker normalises the terms, while the proof shell req
 ## Where is mapM?
 
 Because Monad inherits from Applicative, some duplicated operations are not present. See ````traverse```` in ````Prelude.Applicative````.
+
+## Why can't I treat `(->)` as a function?
+
+`(->)` is a binder in Idris, not an operator, because `(->)` needs to be able to introduce new names for implicit arguments. Trying to write the type of `(->)` sheds some more light on this.
 
 ## Why do functions without accompanying definitions type check?
 
