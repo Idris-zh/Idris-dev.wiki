@@ -287,7 +287,7 @@ Because Monad inherits from Applicative, some duplicated operations are not pres
 
 ## Why can't I treat `(->)` as a function?
 
-`(->)` is a binder in Idris, not an operator, because `(->)` needs to be able to introduce new names for implicit arguments. Trying to write the type of `(->)` sheds some more light on this.
+`(->)` is a binder in Idris, not an operator, because `(->)` needs to be able to introduce new names for arguments. Trying to write the type of `(->)` sheds some more light on this.
 
 ## Why do functions without accompanying definitions type check?
 
