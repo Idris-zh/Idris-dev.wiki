@@ -1,4 +1,4 @@
-There is now a pre-built Idris for Windows. It can be downloaded from the links below. These are built with libffi support.
+Here are Windows binary builds of Idris, both 32-bit and 64-bit versions. They include everything needed to run Idris and build Idris programs, including a toolchain for the C backend. To install, just unzip the file in a suitable directory.
 
 ### Windows 64-bit
 
