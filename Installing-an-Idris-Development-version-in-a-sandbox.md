@@ -8,6 +8,7 @@ While not strictly necessary, it can be convenient to have [highlight-versions](
 
 ```bash
 cabal install highlight-versions
+export PATH=$PATH:.cabal-sandbox/bin
 ```
 
 ## Idris Dependencies using System Package Manager.
