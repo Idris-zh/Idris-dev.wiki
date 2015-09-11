@@ -7,6 +7,17 @@ By default `Idris` generates a `C` backend when generating an executable. Below 
 
 Note: The resulting .jar is automatically prefixed by a header including an .sh script to allow executing it directly.
 
+# CIL (.NET, Mono, Unity)
+
+```
+idris --codegen cil Main.idr -o HelloWorld.exe \
+  && mono HelloWorld.exe
+```
+
+The resulting assemblies can also be used with .NET or Unity.
+
+Requires [idris-cil](https://github.com/bamboo/idris-cil).
+
 # llvm
 # Javascript
 # Node.js
