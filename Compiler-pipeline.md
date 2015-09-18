@@ -1,0 +1,1 @@
+![idris compiler pipeline](https://xim.se/images/idris-pipeline.png)
