@@ -8,27 +8,18 @@ Note: You can also choose build in a Cabal Sandbox as mentioned [[here|Installin
 
 I will describe the installation of Idris in a Haskell sandbox, relying in great part on Debian packages.
 
-Having installed a basic Hakell environment, and in particular *Cabal* from Debian (your milage may vary, of course):
+Having installed a basic Hakell environment, and in particular *Cabal* from Debian (your mileage may vary, of course):
 
 ```bash
-# apt-get install ghc
-# apt-get install haskell-platform
-# apt-get install cabal-install
-# apt-get install libgmp-dev
+# apt-get install haskell-platform cabal-install libgmp-dev
 ```
-(These commands can be shortened, as `haskell-platform` depends on `ghc` e. g.).
 
 Further packages I install either from Debian or from within my
 isolated Haskell environment. Anyway, a few more Debian packages are
 needed:
 
 ```bash
-# apt-get install llvm-3.3-dev
-# apt-get install libghc-terminfo-dev
-# apt-get install pkg-config
-# apt-get install libgc-dev
-# apt-get install build-essential
-# apt-get install libghc-llvm-dev
+# apt-get install llvm-3.3-dev libghc-terminfo-dev pkg-config libgc-dev build-essential libghc-llvm-dev
 ```
 
 Update the cabal package list:
@@ -39,8 +30,8 @@ $ cabal update
 A sandbox is created easily:
 
 ```bash
-$ mkdir foo
-$ cd foo
+$ cabal unpack idris 
+$ cd idris-0.9.19
 $ cabal sandbox init
 ```
 
@@ -49,7 +40,7 @@ This should be enough to install Idris:
 ```bash
 $ cabal update
 $ cabal install alex
-$ cabal install idris -f FFI -f LLVM -f GMP
+$ cabal install -f FFI -f LLVM -f GMP
 ```
 If this command completed succesfully, you should be able to run Idris using:
 
