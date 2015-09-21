@@ -39,7 +39,7 @@ This should be enough to install Idris:
 
 ```bash
 $ cabal update
-$ cabal install alex
+$ cabal install --dependencies-only
 $ cabal install -f FFI -f LLVM -f GMP
 ```
 If this command completed succesfully, you should be able to run Idris using:
