@@ -38,7 +38,6 @@ $ cabal sandbox init
 This should be enough to install Idris:
 
 ```bash
-$ cabal update
 $ cabal install --dependencies-only
 $ cabal install -f FFI -f LLVM -f GMP
 ```
