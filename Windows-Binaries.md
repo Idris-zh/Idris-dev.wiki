@@ -10,6 +10,8 @@ Here are Windows binary builds of Idris, both 32-bit and 64-bit versions. They i
  * [idris-win32-0.9.19.1.zip (127MB download)](https://neon.se/idris/idris-win32-0.9.19.1.zip) 
      *  SHA1: c9e1a16d994b453897e139fa93492fabc01b1106
 
+Older binaries are archived [here](https://neon.se/idris.html). 
+
 ### Troubleshooting
 
 **I get a dialog that libwinpthread.dll is missing when trying to run my program**
