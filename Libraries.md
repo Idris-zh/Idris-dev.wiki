@@ -29,6 +29,13 @@ Here are some third-party libraries for Idris:
 | Sodium               | An experimental Idris Binding to libSodium          | [edwinb/sodium-idris](https://github.com/edwinb/sodium-idris) |
 | curses               | Curses bindings                                     | [JakobBruenker/curses-idris](https://github.com/JakobBruenker/curses-idris/)
 | SQLIte | Bindings for SQLite | [IdrisSqlite](https://github.com/david-christiansen/IdrisSqlite)|
+
+### JavaScript
+
+| Package | Description | Repository |
+| ------- | ----------- | ---------- |
+| IdrisScript | FFI Bindings to interact with the unsafe world of JavaScript | [idris-hackers/IdrisScript](https://github.com/idris-hackers/IdrisScript) |
+
 ### Web
 
 | Package              | Description                                         | Repository    |
