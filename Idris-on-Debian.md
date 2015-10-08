@@ -50,7 +50,7 @@ $ ./.cabal-sandbox/bin/idris
 You can also specify an alternative directory for the binary (a directory that you already added to your $PATH for example), like this:
 
 ```bash
-$ cabal install --bindir=/home/mp/.local/bin/ -f FFI -f LLVM -f GMP
+$ cabal install --bindir=$HOME/.local/bin/ -f FFI -f LLVM -f GMP
 ````
 *Note* Idris will then install all packages into the sandbox. So removing the unpacked Idris directory will also delete all the libraries you have installed.
 
