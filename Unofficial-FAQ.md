@@ -108,51 +108,6 @@ For now, however, I would prefer not to allow arbitrary unicode symbols in opera
 This warning can be easily fixed by purging your project of all generated `ibc` files and rebuilding your project. 
 The `idris-dev` has a `relib` target for such purposes.
 
-## Where are records?
-
-* (2015-07-13) The 'record' keyword doesn't work like the 'data' keyword anymore. Instead, records have
-their own syntax. You can only have one constructor, and you need to annotate the binders with names to get projection functions.
-
-For example,
-
-```Idris
-record Foo (n : Nat) where
-    constructor MkFoo
-    name : string
-    things : Vect n a
-```
-
-Now it is possible to instantiate a `Foo` record with `MkFoo someString someVect` and project the contents with `name` and `things`.
-
-* (2012-01-27) Records can be updated with the syntax `record { field = val } x`. 
-
-For example,
-
-```Idris
-record Person : Type where
-    MkPerson : (name : String) -> (age : Int) -> Person
-
-newName : Person -> String -> Person 
-newName p n = record { name = n } p
-```
-
-Update syntax is first class, so `record { name = n }` is itself a function. Updates can change the type of fields, provided that they do not change the type of the record or update the values of other fields (except if those fields are implicit).
-
-* Field names live in their own sub-namespace. So in the above example, `name` and `age` live in the `Person` namespace.
-
-(2012-01-27 - **OUTDATED - DOES NOT WORK ANYMORE AS OF 0.9.18**) The 'record' keyword is just like the 'data' keyword except that you can only have one constructor, and you need to annotate the binders with names to get projection functions.
-
-For example,
-
-```Idris
-record Foo : Nat -> Type where
-     MkFoo : (name : String) ->
-             (things : Vect a n) ->
-             Foo n
-```
-
-Now it is possible to instantiate a `Foo` record with `MkFoo someString someVect` and project the contents with `name` and `things`.
-
 ## Where is Agda's () pattern and what is `impossible`?
 
 * `impossible` is a keyword used under certain circumstances to signal that a particular function pattern can never match. However, `impossible` cannot be used under all such circumstances, and is actually fairly limited. For the general case of proving that a particular pattern is impossible, construct a value of type `Void` and use `void : Void -> a` to return a value of the correct type.
