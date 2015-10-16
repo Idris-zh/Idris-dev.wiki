@@ -36,17 +36,19 @@ It's covered in section 12.6 JavaScript Target of the tutorial. Some [javascript
 
 ## Is there some documentation for the standard lib? List of functions?
 
-Unfortunately, the default prelude and shipped packages for `Idris` are not necessarily complete with regards to documentation.
-Ways to find out the list of functions that are shipped with `Idris` are as follows:
+API documentation for the shipped packages is listed on [the documentation page](http://www.idris-lang.org/documentation/) Unfortunately, the default prelude and shipped packages for `Idris` are not necessarily complete with regards to documentation.
+Other ways to find functions include:
 
++ REPL commands:
+  * Use `:apropos` to search for text in documentation and function names.
+  * Use `:search` to search for functions of a given type.
+  * Use `:browse` to list the contents of a given namespace.
++ Use the REPL’s auto-complete functionality.
 + Grep through the source code in `libs/`
-+ Use the REPLs auto-complete functionality.
-+ Make use of the `:apropos` command.
 
 If you find that the shipped packages are lacking in documentation, please feel free to write some. Or bug someone to do so.
-`Idris` [does have support](https://github.com/idris-lang/Idris-dev/wiki/Documenting-Idris-Code) for providing rich documentation, that is viewable using the `:doc` command.
+`Idris` has syntax for providing rich documentation, which is then viewable using the `:doc` command and listed in generated HTML API documentation.
 [Guidelines for documentation](https://github.com/idris-lang/Idris-dev/wiki/Documentation-Guidelines) are also in development.
-A Haddock like HTML generator for `Idris` code will be developed in the near future.
 
 ## Scraping IRC for Documentation and Comments.
 
