@@ -43,6 +43,8 @@ Potential syntax:
 %subsection Properties of addition
 ````
 
+Alternatively, it is already possible to put things in namespaces, which can be inspected with `:browse`, and IDE-mode should already make this sort of thing possible then.
+
 ## Module Documentation
 
 For module documentation, Haskell uses the following Haddock format.
