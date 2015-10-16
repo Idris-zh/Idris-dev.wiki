@@ -30,18 +30,6 @@ Force (Delay x) = x
 
 Fortunately, Force and Delay can be left implicit - the elaborator knows about 'Lazy' and will insert Force and Delay as necessary to make a term well-typed. This means that in most cases you won't have to do anything special.
 
-Idris used to have laziness annotations:
-In a function declaration, a parameter can be made lazy be prefixing it with | (pipe character).  For example,
-
-```Idris
-or : Bool -> |Bool -> Bool
-or : True _     = True
-or : False True = True
-```
-
-only evaluates its second argument if the first is False.
-
-
 ## How does the Javascript back-end work?
 
 It's covered in section 12.6 JavaScript Target of the tutorial. Some [javascript notes](JavscriptNotes) are in the works.
