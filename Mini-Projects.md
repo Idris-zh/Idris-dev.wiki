@@ -16,7 +16,7 @@ For example:
  + A Presburger arithmetic solver (in progress [here](https://github.com/forestbelton/cooper)).
  + Commutative ring rewriting (in progress [here](https://github.com/FranckS/RingIdris))
 + Packaging for Mac, for ease of installation (ideally not requiring a Haskell platform installed)
-+ Packaging for Windows
++ Packaging for Linux distributions
 + Create Idris versions of toy programs for [the benchmark game](http://benchmarksgame.alioth.debian.org/)
 + Implement something like Interlisp's DWIM for fixing type errors
 + Checking for documentation rot in the `Idris` libraries (see `libs/`), and `Haskell` implementation in `src`.
