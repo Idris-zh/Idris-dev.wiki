@@ -18,7 +18,7 @@ The first step in our installation process is to install external and internal d
 
 ## Clone and Initialise Sandbox
 
-With the dependancies resolved we can then set up our installation environment.
+With the dependencies resolved we can then set up our installation environment.
 First we obtain the latest version:
 
 ```bash
@@ -35,13 +35,13 @@ cabal update
 
 ## Installing Idris
 
-If you are interested in the dependancies that will be installed during installation , the following command will list them.
+If you are interested in the dependencies that will be installed during installation , the following command will list them.
 
 ```bash
 cabal install --dry-run --only-dependencies | highlight-versions 
 ```
 
-If not the dependancies can be installed directly as follows:
+If not the dependencies can be installed directly as follows:
 
 ```bash
 cabal install --only-dependencies
