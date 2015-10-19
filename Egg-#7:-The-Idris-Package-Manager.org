@@ -35,3 +35,14 @@ Dependancy management can be discussed at [[https://github.com/idris-lang/Idris-
 ** Security Issues
 + Should SHA-3 Hashes be generated to track consistency of package uploads.
 + Should we request that packages be signed as well?
+
+** Thoughts from the perspective of a general package manager maintainer
+
+I ([[https://github.com/shlevy][shlevy]]) am a contributor to nixpkgs/NixOS, and I have some properties I would like to see in a language-specific package manager to enable easy incorporation into a more general framework:
+
+1. A clean library interface to all of the underlying stages of installation (ipkg parsing, dependency resolution, fetching, building, installing, etc.).
+2. A well-supported "offline" mode, where the source is already downloaded and the build/install works locally
+3. Support for arbitrary installation locations.
+4. Support for arbitrary dependency locations. Ideally it would be possible to specify multiple dependency locations for different dependencies.
+5. Support for declaring dependencies on non-Idris libraries, programs, etc. The Idris package manager itself may not be able to resolve (or even check) those, but if the ability is there and especially if people settle on conventions for how they refer to their libraries (e.g. curses vs ncurses vs something else?) then it will be much easier to ensure those are available.
+6. If there is to be a hackage-like central server, it would be nice if there were some quick-to-download metadata that included name, version, and hash (sha256 would be desirable for nixpkgs specifically).
