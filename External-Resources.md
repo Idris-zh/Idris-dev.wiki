@@ -8,14 +8,13 @@ Things change, so please bear this in mind when consuming the material. Where po
 
 | Title                | Description                                         | Date | Version of Idris |
 | -------------------- | --------------------------------------------------- | ---- | ------------------| 
-
 | [Type-Driven Development with Idris](https://www.manning.com/books/type-driven-development-with-idris) | by Edwin Brady (Manning Publications). |  2015-09-15  | 1.0 |
 |[Seven More Languages in Seven Weeks](https://pragprog.com/book/7lang/seven-more-languages-in-seven-weeks)| Idris is one of the Seven Languages. | November 2014| 0.9.14|
+
 # Videos
 
 | Title                | Description                                         | Date | Version of Idris |
 | -------------------- | --------------------------------------------------- | ---- | ------------------| 
-
 |[Type-Driven Development](https://www.youtube.com/watch?v=X36ye-1x_HQ)| Talk by @edwinbrady at Scala World 2015 | October, 2015| 0.9.20 |
 | [Dependently Typed Programming in Idris](https://vimeo.com/channels/galois/117221082) | A series of three introductory talks with exercises | January, 2015| 0.9.16 |
 | [Programming with Dependent Types in Idris](http://media.ccc.de/browse/congress/2014/31c3_-_6162_-_en_-_saal_6_-_201412281400_-_programming_with_dependent_types_in_idris_-_raichoo.html#video) | @raichoo talks about Idris at 31C3| 2014-12-29 | 0.9.15.1 |
