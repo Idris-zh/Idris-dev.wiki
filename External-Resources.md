@@ -16,6 +16,7 @@ Things change, so please bear this in mind when consuming the material. Where po
 | Title                | Description                                         | Date | Version of Idris |
 | -------------------- | --------------------------------------------------- | ---- | ------------------| 
 |[Type-Driven Development](https://www.youtube.com/watch?v=X36ye-1x_HQ)| Talk by @edwinbrady at Scala World 2015 | October, 2015| 0.9.20 |
+|[Coding for Types: The Universe Patern in Idris](https://www.youtube.com/watch?v=AWeT_G04a0A)| David Christiansen at Curry On | July 2015 | |
 | [Dependently Typed Programming in Idris](https://vimeo.com/channels/galois/117221082) | A series of three introductory talks with exercises | January, 2015| 0.9.16 |
 | [Programming with Dependent Types in Idris](http://media.ccc.de/browse/congress/2014/31c3_-_6162_-_en_-_saal_6_-_201412281400_-_programming_with_dependent_types_in_idris_-_raichoo.html#video) | @raichoo talks about Idris at 31C3| 2014-12-29 | 0.9.15.1 |
 |[Episode 2: Edwin Brady on Idris](http://typetheorypodcast.com/2014/09/episode-2-edwin-brady-on-idris/#t=0:03.527)| @edwinb talks about Idris on the Type Theory Podcast. | 2014-09-26 | nvt |
