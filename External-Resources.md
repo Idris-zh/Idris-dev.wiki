@@ -4,8 +4,19 @@ If you know of a resource that hasn't been linked here please add it.
 **Disclaimer** some of these materials were developed referencing earlier versions of Idris.
 Things change, so please bear this in mind when consuming the material. Where possible the most suitable released version (on hackage) of Idris used has been referenced.
 
+# Books
+
 | Title                | Description                                         | Date | Version of Idris |
 | -------------------- | --------------------------------------------------- | ---- | ------------------| 
+
+| [Type-Driven Development with Idris](https://www.manning.com/books/type-driven-development-with-idris) | by Edwin Brady (Manning Publications). |  2015-09-15  | 1.0 |
+|[Seven More Languages in Seven Weeks](https://pragprog.com/book/7lang/seven-more-languages-in-seven-weeks)| Idris is one of the Seven Languages. | November 2014| 0.9.14|
+# Videos
+
+| Title                | Description                                         | Date | Version of Idris |
+| -------------------- | --------------------------------------------------- | ---- | ------------------| 
+
+|[Type-Driven Development](https://www.youtube.com/watch?v=X36ye-1x_HQ)| Talk by @edwinbrady at Scala World 2015 | October, 2015| 0.9.20 |
 | [Dependently Typed Programming in Idris](https://vimeo.com/channels/galois/117221082) | A series of three introductory talks with exercises | January, 2015| 0.9.16 |
 | [Programming with Dependent Types in Idris](http://media.ccc.de/browse/congress/2014/31c3_-_6162_-_en_-_saal_6_-_201412281400_-_programming_with_dependent_types_in_idris_-_raichoo.html#video) | @raichoo talks about Idris at 31C3| 2014-12-29 | 0.9.15.1 |
 |[Episode 2: Edwin Brady on Idris](http://typetheorypodcast.com/2014/09/episode-2-edwin-brady-on-idris/#t=0:03.527)| @edwinb talks about Idris on the Type Theory Podcast. | 2014-09-26 | nvt |
@@ -17,4 +28,3 @@ Things change, so please bear this in mind when consuming the material. Where po
 | [Idris: General Purpose Programming with Dependent Types](http://youtu.be/vkIlW797JN8) | Edwin Brady gave a talk at a Haskell London meet-up. | 2014-01-20 | 0.9.10 |
 | [Scala vs. Idris](http://www.infoq.com/presentations/scala-idris) | Miles Sabin and Edwin Brady exemplify what can be done with a language with dependent types, what are the limitations and what could be done in the future when dependent types reach maturity. | 2013-09-20 | 0.9.9.1 |
 | [Idris Mini Course at ITU](http://edwinb.wordpress.com/2013/03/15/idris-course-at-itu-slides-and-video/) | Edwin Brady gave a course on Dependently Typed Functional Programming in Idris at IT University, Copenhagen. | 2013-03-11 | 0.9.7 |
-| [Type-Driven Development with Idris](https://www.manning.com/books/type-driven-development-with-idris) | by Edwin Brady (Manning Publications). [Chapter 1](https://manning-content.s3.amazonaws.com/download/8/99b07b5-ad1d-4272-860b-c323b3f5bf4c/Brady_TDDwithIdris_MEAP_ch1.pdf) |  2015-09-15  |
