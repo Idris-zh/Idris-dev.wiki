@@ -2,12 +2,12 @@ Here are Windows binary builds of Idris, both 32-bit and 64-bit versions. They i
 
 ### Windows 64-bit
 
- * [idris-0.9.20-win64.zip (121MB download)](https://neon.se/idris/idris-0.9.20-win64.zip) 
+ * [idris-0.9.20-win64.zip (122MB download)](https://neon.se/idris/idris-0.9.20-win64.zip) 
      *  SHA1: 5df053f5b8b96bd986706f9849babb4018e56a08
 
 ### Windows 32-bit
 
- * [idris-0.9.20-win32.zip (127MB download)](https://neon.se/idris/idris-0.9.20-win32.zip) 
+ * [idris-0.9.20-win32.zip (133MB download)](https://neon.se/idris/idris-0.9.20-win32.zip) 
      *  SHA1: 32efe37e12cbb6ac6a699bb602ad6c48fde0fa01
 
 Older binaries are archived [here](https://neon.se/idris.html). 
