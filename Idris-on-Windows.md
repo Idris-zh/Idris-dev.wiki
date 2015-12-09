@@ -16,7 +16,7 @@ This is only needed if don't already have GHC installed.
 1. Install [MinGHC](https://github.com/fpco/minghc), choose 64 bits. If you choose GHC 7.10.1 you need to update cabal-install before proceeding (see note below). Choose to add GHC to the PATH. 
 
 ### Installation
-1. Download and install [MSYS2](http://sourceforge.net/projects/msys2/). Choose the 64-bit version.
+1. Download and install [MSYS2](http://msys2.github.io/). Choose the 64-bit version.
 2. Open an MSYS2 shell by starting `mingw64_shell.bat`
 3. Update MSYS2 packages by running `pacman -Syu`
 4. Install the needed tools with `pacman -S make binutils msys2-w32api-runtime mingw-w64-x86_64-gcc mingw-w64-x86_64-pkg-config mingw-w64-x86_64-libffi perl`. Perl is needed for the testsuite, not the build.
