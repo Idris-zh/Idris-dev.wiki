@@ -9,3 +9,4 @@ Things to look out for when expecting Idris to be Haskell:
 * Haskell's `error` is in `Debug.Error.error` (`Debug.Error.error` is not really like Haskell's `error` though because it won't get caught like it can in Haskell.)
 *  Idris's Template-Haskell is "reflected elaboration"
 * `fmap` is `map` in Idris
+* record syntax has a slightly [different](http://docs.idris-lang.org/en/latest/tutorial/typesfuns.html#records) syntax in Idris.
