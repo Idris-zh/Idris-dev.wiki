@@ -6,3 +6,4 @@ Things to look out for when expecting Idris to be Haskell:
 * `:` in Haskell corresponds to `::` in Idris
 * `::` in Haskell corresponds to `:` in Idris
 * in Idris there is no `undefined`, holes (such as `?hole`) can be used instead of `undefined`
+* Haskell's `error` is in `Debug.Error.error`
