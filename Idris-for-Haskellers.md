@@ -1,0 +1,8 @@
+Things to look out for when expecting Idris to be Haskell:
+* In Idris `String` is not `[Char]`
+* `deriving` does not work yet
+* type annotations on top level functions are not optional
+* functions cannot be defined in any order in the source file, if function `a` uses `b` then `b` has to appear earlier in the source code than `a`, if two function use each other then they have to be in a `mutual` block
+* `:` in Haskell corresponds to `::` in Idris
+* `:: in Haskell corresponds to `:` in Idris
+
