@@ -7,3 +7,4 @@ Things to look out for when expecting Idris to be Haskell:
 * `::` in Haskell corresponds to `:` in Idris
 * in Idris there is no `undefined`, holes (such as `?hole`) can be used instead of `undefined`
 * Haskell's `error` is in `Debug.Error.error` (`Debug.Error.error` is not really like Haskell's `error` though because it won't get caught like it can in Haskell.)
+*  Idris's Template-Haskell is "reflected elaboration".
