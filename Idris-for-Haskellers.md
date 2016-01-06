@@ -11,3 +11,4 @@ Things to look out for when expecting Idris to be Haskell:
 * `fmap` is `map` in Idris
 * record syntax has a slightly [different](http://docs.idris-lang.org/en/latest/tutorial/typesfuns.html#records) syntax in Idris.
 * there is no `Read` typeclass in Idris
+* `:let` in the REPL [should](http://docs.idris-lang.org/en/latest/reference/repl.html#adding-let-bindings) be used instead of just `let` 
