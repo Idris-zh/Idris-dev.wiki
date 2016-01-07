@@ -14,4 +14,4 @@ Things to look out for when expecting Idris to be Haskell:
 * `:let` in the REPL [should](http://docs.idris-lang.org/en/latest/reference/repl.html#adding-let-bindings) be used instead of just `let`.
 * Unlike GHCI, the Idris REPL is [not](http://docs.idris-lang.org/en/latest/reference/repl.html#io-actions) inside of an implicit IO monad. Use `:x` in the REPL for executing IO actions.
 * Functions are overloaded, for example, `(++)` can mean `Prelude.List.(++) : List a -> List a -> List a` or `Prelude.Strings.(++) : String -> String -> String`. So Haskell's `foldl (++) [] ["1","2"]`, for example, needs to be written as `foldl Strings.(++) "" ["1","2"]` if the it is not possible to disambiguate between the possible meanings of `(++)` based on the argument and return types given to `(++)`
-* `data Tree = Node String [String]` should be `data Tree = Node String (List String)`
+* `data Tree = Node String [String]` should be `data Tree = Node String (List String)` in Idris.
