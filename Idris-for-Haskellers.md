@@ -16,3 +16,4 @@ Things to look out for when expecting Idris to be Haskell:
 * Functions are overloaded, for example, `(++)` can mean `Prelude.List.(++) : List a -> List a -> List a` or `Prelude.Strings.(++) : String -> String -> String`. So Haskell's `foldl (++) [] ["1","2"]`, for example, needs to be written as `foldl Strings.(++) "" ["1","2"]` if it is not possible to disambiguate between the possible meanings of `(++)` based on the argument and return types given to `(++)`
 * `data Tree = Node String [String]` should be written as `data Tree = Node String (List String)` in Idris, otherwise error messages like `Can't disambiguate since no name has a suitable type: ForeignEnv.::, Prelude.List.::, Prelude.Stream.::` can appear.
 * `2:: Int` should be written as `the Int 2` in Idris. 
+* Error messages not always tell you as clearly as in Haskell what is wrong if your code does not compile.
