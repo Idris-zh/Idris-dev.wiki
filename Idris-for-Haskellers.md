@@ -1,5 +1,5 @@
 Things to look out for when expecting Idris to be Haskell:
-* In Idris `String` is not `[Char]`; for example, Haskell's `foldl (++) [] ["1","2"]` needs to be written as `foldl Strings.(++) "" ["1","2"]` in Idris.
+* In Idris `String` is not `[Char]`; for example, Haskell's `foldl (++) [] ["1","2"]` needs to be written as `foldl Strings.(++) "" ["1","2"]` in Idris but surprisingly `concat $ replicate  5 "bla"` works like in Haskell.
 * `deriving` does not work yet.
 * Type annotations on top level functions are not optional.
 * Functions cannot be defined in any order in the source file, if function `a` uses `b` then `b` has to appear earlier in the source code than `a`, if two function use each other then they have to be in a `mutual` block.
