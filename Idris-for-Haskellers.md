@@ -16,3 +16,4 @@ Things to look out for when expecting Idris to be Haskell:
 * Unlike GHCI, the Idris REPL is [not](http://docs.idris-lang.org/en/latest/reference/repl.html#io-actions) inside of an implicit IO monad. Use `:x` in the REPL for executing IO actions.
 * `2:: Int` should be written as `the Int 2` in Idris. 
 * Error messages not always tell you yet as clearly as in Haskell *what* is wrong if your code does not compile. Error messages are helpful for locating roughly *where* the error is in the source code, but not always yet as to *what* the error is.
+* `head` does NOT work on arbitrary lists in Idris, only on lists that are non-empty: `Prelude.List.head : (l : List a) -> {auto ok : NonEmpty l} -> a`
