@@ -8,6 +8,7 @@ The page collates the various instructions for installing `Idris` on Platform `X
 * [Vagrant](https://github.com/joelclermont/vagrant-idris)
 * [Windows Binaries](https://github.com/idris-lang/Idris-dev/wiki/Windows-Binaries)
 * [Fedora](https://github.com/idris-lang/Idris-dev/wiki/Idris-on-Fedora)
+* [Arch](https://github.com/idris-lang/Idris-dev/wiki/Idris-on-Arch)
 
 For those who like to keep with the latest upstream development for `Idris`, [instructions for deploying Idris `HEAD` in a cabal sandbox are available.](https://github.com/idris-lang/Idris-dev/wiki/Installing-an-Idris-Development-version-in-a-sandbox)
 
