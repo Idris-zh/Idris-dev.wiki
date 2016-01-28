@@ -12,15 +12,16 @@ One of the best ways to get involved is writing documentation. That would be a h
 If you need to be added to the organization (so you can have bugs assigned to you and the like), contact David Christiansen ([github](https://github.com/david-christiansen), [mail](mailto:drc@itu.dk)).
 
 # Documentation and support
-The documentation, the [official tutorial](http://eb.host.cs.st-andrews.ac.uk/writings/idris-tutorial.pdf) in particular, will hopefully get you quite far in using Idris, but it must be noted that there are still some important features on which the documentation is spotty. The [mailing list](http://groups.google.com/group/idris-lang) and the Freenode channel are active and helpful, however, if you get stuck, and once you learn something that you did not find in the documentation, do consider [contributing to the tutorial](https://github.com/idris-hackers/idris-tutorial) or [to the wiki manual](https://github.com/idris-lang/Idris-dev/wiki/Manual)!
-* [Official Idris tutorial](http://eb.host.cs.st-andrews.ac.uk/writings/idris-tutorial.pdf)
-* [Official Idris FAQ (maintained by Edwin Brady)](http://www.idris-lang.org/documentation/faq)
+The documentation, the [official tutorial](https://idris.readthedocs.org/en/latest/tutorial/) in particular, will hopefully get you quite far in using Idris, but it must be noted that there are still some important features on which the documentation is spotty. The [mailing list](http://groups.google.com/group/idris-lang) and the Freenode channel are active and helpful, however, if you get stuck, and once you learn something that you did not find in the documentation, do consider [contributing to the tutorial](https://github.com/idris-hackers/idris-tutorial) or [to the language reference/manual](https://idris.readthedocs.org/en/latest/reference/index.html)!
+* [Official Idris tutorial](https://idris.readthedocs.org/en/latest/tutorial/)
+* [Official Idris FAQ (maintained by Edwin Brady)](https://idris.readthedocs.org/en/latest/faq/)
 * [Unofficial FAQ (maintained by anyone who wants to)](https://github.com/idris-lang/Idris-dev/wiki/Unofficial-FAQ)
 * [Generated API docs](http://www.idris-lang.org/docs/)
 * You can post questions to the [mailing list](http://groups.google.com/group/idris-lang), and #idris on Freenode is generally fairly active.
 * The still-incomplete [unofficial manual](https://github.com/idris-lang/Idris-dev/wiki/Manual) aims at being the kind of documentation that you can look things up in.
 * [[Idris for Haskellers]]
-* [Short intro by F. Teegen](http://www-ps.informatik.uni-kiel.de/~mh/lehre/seminare/ws14_master/docs/Teegen.pdf)
+* There is a list of [[External Resources]] available, some made by us some by others. However, we cannot guarantee their accuracy or completeness.
+
 
 ## Feature proposals
 To see proposals and development for new features please view [this page](https://github.com/idris-lang/Idris-dev/wiki/Feature-proposals).
