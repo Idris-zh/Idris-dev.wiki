@@ -20,6 +20,7 @@ The documentation, the [official tutorial](http://eb.host.cs.st-andrews.ac.uk/wr
 * You can post questions to the [mailing list](http://groups.google.com/group/idris-lang), and #idris on Freenode is generally fairly active.
 * The still-incomplete [unofficial manual](https://github.com/idris-lang/Idris-dev/wiki/Manual) aims at being the kind of documentation that you can look things up in.
 * [[Idris for Haskellers]]
+* [Short intro by F. Teegen](http://www-ps.informatik.uni-kiel.de/~mh/lehre/seminare/ws14_master/docs/Teegen.pdf)
 
 ## Feature proposals
 To see proposals and development for new features please view [this page](https://github.com/idris-lang/Idris-dev/wiki/Feature-proposals).
