@@ -4,6 +4,11 @@ If you know of a resource that hasn't been linked here please add it.
 **Disclaimer** some of these materials were developed referencing earlier versions of Idris.
 Things change, so please bear this in mind when consuming the material. Where possible the most suitable released version (on hackage) of Idris used has been referenced.
 
+# Articles
+| Title                | Description                                         | Date | Version of Idris |
+| -------------------- | --------------------------------------------------- | ---- | ------------------| 
+| [Short intro by F. Teegen](http://www-ps.informatik.uni-kiel.de/~mh/lehre/seminare/ws14_master/docs/Teegen.pdf) | Seminar Article | | |
+
 # Books
 
 | Title                | Description                                         | Date | Version of Idris |
