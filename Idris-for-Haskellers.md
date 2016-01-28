@@ -18,4 +18,4 @@ Things to look out for when expecting Idris to be Haskell:
 * Error messages not always tell you yet as clearly as in Haskell *what* is wrong if your code does not compile. Error messages are helpful for locating roughly *where* the error is in the source code, but not always yet as to *what* the error is.
 * `head` does NOT work on arbitrary lists in Idris, only on lists that are non-empty: `Prelude.List.head : (l : List a) -> {auto ok : NonEmpty l} -> a`
 * The arrow in a lambda expression in Idris is denoted by `=>` instead of `->` (Haskell).
-* There is no syntax for type alias in Idris, just use `myNewtype:Type` and then `myNewtype=(Int, String)`, for example.
+* There is no syntax for type alias in Idris, just use standard functions to define aliases, for example , `myNewtype:Type` and then `myNewtype=(Int, String)`.
