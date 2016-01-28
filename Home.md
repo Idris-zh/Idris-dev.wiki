@@ -7,7 +7,7 @@ If you'd like an easy place to get started, issues tagged [low-hanging fruit](ht
 
 There are also several [[Mini Projects]] that, if completed, would help as well. If you're in doubt, please ask a question on IRC or the [mailing list](http://groups.google.com/group/idris-lang).
 
-One of the best ways to get involved is writing documentation. That would be a highly valued contribution! The beginnings of a [user manual](https://github.com/idris-lang/Idris-dev/wiki/Manual) exist, and contributing to this is a great way to learn the language and associated tools.
+One of the best ways to get involved is writing documentation. That would be a highly valued contribution! The beginnings of a [user manual](https://idris.readthedocs.org/en/latest/) exist, and contributing to this is a great way to learn the language and associated tools.
 
 If you need to be added to the organization (so you can have bugs assigned to you and the like), contact David Christiansen ([github](https://github.com/david-christiansen), [mail](mailto:drc@itu.dk)).
 
