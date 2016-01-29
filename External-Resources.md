@@ -20,7 +20,7 @@ Things change, so please bear this in mind when consuming the material. Where po
 # Blogs, wikis
 | Title                | Description                                         | Date | Version of Idris |
 | -------------------- | --------------------------------------------------- | ---- | ------------------| 
-| Idris learning diary | From the perspective of a newbee | 2016 | 0.9.21 - 0.10.0
+| [Idris learning diary as a wiki](https://github.com/jhegedus42/idris-learning-diary/wiki) | From the perspective of a newbee | 2016 | 0.9.21 - 0.10.0
 
 
 # Videos
