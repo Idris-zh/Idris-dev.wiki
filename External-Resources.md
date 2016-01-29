@@ -9,12 +9,19 @@ Things change, so please bear this in mind when consuming the material. Where po
 | -------------------- | --------------------------------------------------- | ---- | ------------------| 
 | [Short intro by F. Teegen](http://www-ps.informatik.uni-kiel.de/~mh/lehre/seminare/ws14_master/docs/Teegen.pdf) | Seminar Article | | |
 
+
 # Books
 
 | Title                | Description                                         | Date | Version of Idris |
 | -------------------- | --------------------------------------------------- | ---- | ------------------| 
 | [Type-Driven Development with Idris](https://www.manning.com/books/type-driven-development-with-idris) | by Edwin Brady (Manning Publications). |  2015-09-15  | 1.0 |
 |[Seven More Languages in Seven Weeks](https://pragprog.com/book/7lang/seven-more-languages-in-seven-weeks)| Idris is one of the Seven Languages. | November 2014| 0.9.14|
+
+# Blogs, wikis
+| Title                | Description                                         | Date | Version of Idris |
+| -------------------- | --------------------------------------------------- | ---- | ------------------| 
+| Idris learning diary | From the perspective of a newbee | 2016 | 0.9.21 - 0.10.0
+
 
 # Videos
 
