@@ -19,4 +19,4 @@ Things to look out for when expecting Idris to be Haskell:
 * `head` does NOT work on arbitrary lists in Idris, only on lists that are non-empty: `Prelude.List.head : (l : List a) -> {auto ok : NonEmpty l} -> a`
 * The arrow in a lambda expression in Idris is denoted by `=>` instead of `->` (Haskell).
 * There is no syntax for type alias in Idris, just use standard functions to define aliases, for example , `myNewtype:Type` and then `myNewtype=(Int, String)`.
-* In Idris type-classes are called interfaces. In Idris it is possible to get hold of the vtable (type class records), pass it around and feed it to functions explicitly (in contrast to Haskell where this can only happen implicitly).
+* In Idris type-classes are called interfaces. In Idris it is possible to get hold of the [vtable](https://www.youtube.com/watch?v=6COvD8oynmI) (type class records), pass it around and feed it to functions explicitly (in contrast to Haskell where this can only happen implicitly).
