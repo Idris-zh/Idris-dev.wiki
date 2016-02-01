@@ -1,5 +1,7 @@
 Here are Windows binary builds of Idris, both 32-bit and 64-bit versions. They include everything needed to run Idris and build Idris programs, including a toolchain for the C backend. To install, just unzip the file in a suitable directory.
 
+** Due to [a bug](https://github.com/idris-lang/Idris-dev/issues/2934), for now unzip it in a directory without spaces. ** 
+
 ### Windows 64-bit
 
  * [idris-0.10-win64.zip (122MB download)](https://neon.se/idris/idris-0.10-win64.zip) 
