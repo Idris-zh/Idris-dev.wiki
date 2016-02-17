@@ -20,3 +20,4 @@ Things to look out for when expecting Idris to be Haskell:
 * The arrow in a lambda expression in Idris is denoted by `=>` instead of `->` (Haskell).
 * There is no syntax for type alias in Idris, [just use standard functions to define aliases](https://github.com/idris-lang/Idris-dev/wiki/Unofficial-FAQ#can-i-do-type-aliases-in-idris), for example , `myNewtype:Type` and then `myNewtype=(Int, String)`.
 * In Idris type-classes are called interfaces. In Idris it is possible to get hold of the [vtable](https://www.youtube.com/watch?v=6COvD8oynmI) (type class records), pass it around and feed it to functions explicitly (in contrast to Haskell where this can only happen implicitly).
+* `show`-ing a String in Idris is not idempotent ( as opposed to Haskell ), i.e. `show "10"` is not `"10"` but `"\"10\""`
