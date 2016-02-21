@@ -6,7 +6,7 @@ Things to look out for when expecting Idris to be Haskell:
 * In Idris `String` is not represented as a synonym for a list of characters. For example, Haskell's `foldl (++) [] ["1","2"]` needs to be written as `foldl Strings.(++) "" ["1","2"]` in Idris but surprisingly `concat $ replicate  5 "bla"` works just like in Haskell , because `String` is Monoid and `List` is Foldable.
 * `deriving` does not work yet.
 * Operators for cons and type annotations are swapped. Type annotations are denoted in Idris by `:` rather than `::`. Thus Idris's cons operator is `::`.
-* In Idris there is no `undefined`, holes (such as `?hole`) can be used instead of `undefined`.
+* In Idris there is no `undefined`, holes (such as `?hole`) can be used instead of `undefined`. Also, `believe_me` from the built-in-s can be used to define `undefined`. 
 * Haskell's `error` is in `Debug.Error.error` (`Debug.Error.error` is not really like Haskell's `error` though because it won't get caught like it can in Haskell.)
 *  Idris' Template-Haskell is "reflected elaboration"
 * `fmap` is `map` in Idris.
