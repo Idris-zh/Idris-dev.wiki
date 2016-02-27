@@ -11,13 +11,13 @@ Idris is a total language, which means it has the [Church-Rosser](https://en.wik
 
 However, in practice, laziness presents problems for reasoning about performance. In particular, laziness can make it hard to reason about the predictability of a program. Laziness can be made efficient as evidenced by Haskell compilers such as GHC. Furthermore, some of the benefits of laziness cannot be realized in total languages.
 
-In Haskell, we can define new operators with "short circuit" behavior (like C's boolean evaluation for if-statements). This allows undefined or non-terminating terms to not be evaluated when the result is not needed. However, in a total language we don't have undefined and non-terminating terms so we need not worry about evaluating them.
+In Haskell, we can define new operators with "short circuit" behavior (like C's Boolean evaluation for if-statements). This allows undefined or non-terminating terms to not be evaluated when the result is not needed. However, in a total language we don't have undefined and non-terminating terms so we need not worry about evaluating them.
 
 To summarize, the choice lazy vs. eager does not make a theoretical difference, we don't need to worry about evaluating an undefined or non-terminating term, and eager evaluation is more predictable.
 
 ## Can I have lazy evaluation if I want it?
 
-Idris has typed laziness as of Februrary 2014. As stated in an [email by Edwin Brady](https://groups.google.com/forum/#!topic/idris-lang/cpKH8-QY0TI)
+Idris has typed laziness as of February 2014. As stated in an [email by Edwin Brady](https://groups.google.com/forum/#!topic/idris-lang/cpKH8-QY0TI)
 
 It is defined like so:
 ```{idris}
@@ -30,9 +30,9 @@ Force (Delay x) = x
 
 Fortunately, Force and Delay can be left implicit - the elaborator knows about 'Lazy' and will insert Force and Delay as necessary to make a term well-typed. This means that in most cases you won't have to do anything special.
 
-## How does the Javascript back-end work?
+## How does the JavaScript back-end work?
 
-It's covered in section 12.6 JavaScript Target of the tutorial. Some [javascript notes](JavscriptNotes) are in the works.
+It's covered in section 12.6 JavaScript Target of the tutorial. Some [JavaScript notes](JavscriptNotes) are in the works.
 
 ## Is there some documentation for the standard lib? List of functions?
 
@@ -52,7 +52,7 @@ If you find that the shipped packages are lacking in documentation, please feel 
 
 ## Scraping IRC for Documentation and Comments.
 
-Idris has an irc channel (#idris) on freenode. Our policy is that we do not log irc chat at all; irc should be seen as a rolling conversation. That being said sometimes the discussions on IRC can be useful as a basis for generating FAQ answers, user/dev documentation, and the logging/resolving of issues. If you feel that an IRC discussion you have witnessed should be made into an issue/FAQ/documenation, please be considerate and ask permission of those involved for their opinions to be placed in a more permeant place. Please also be considerate if those people ask you to amend results if they believe that there was an error in the transcription.
+Idris has an IRC channel (#idris) on Freenode. Our policy is that we do not log IRC chat at all; IRC should be seen as a rolling conversation. That being said sometimes the discussions on IRC can be useful as a basis for generating FAQ answers, user/dev documentation, and the logging/resolving of issues. If you feel that an IRC discussion you have witnessed should be made into an issue/FAQ/documentation, please be considerate and ask permission of those involved for their opinions to be placed in a more permanent place. Please also be considerate if those people ask you to amend results if they believe that there was an error in the transcription.
 
 ## Can I do type aliases in `Idris`?
 
@@ -75,13 +75,13 @@ foo = Integer
 ```
 
 
-## Will there be support for unicode characters for operators?
+## Will there be support for Unicode characters for operators?
 
 Taken from the following [comment](https://github.com/idris-lang/Idris-dev/pull/694#issuecomment-29559291).
-There are several reasons why we should not support unicode operators:
+There are several reasons why we should not support Unicode operators:
 
 * It's hard to type (this is important if you're using someone else's code, for example). I know various editors have their own input methods, but you have to know what they are.
-* Not every piece of software easily supports it. It doesn't render properly on my phone email client, for example, occasionally messes up the terminal I run my irc client in, doesn't always render properly in my browser, etc. All of these are things I can fix but to have to do so as a barrier to entry to using a programming language doesn't seem to be a good idea to me.
+* Not every piece of software easily supports it. It doesn't render properly on my phone email client, for example, occasionally messes up the terminal I run my IRC client in, doesn't always render properly in my browser, etc. All of these are things I can fix but to have to do so as a barrier to entry to using a programming language doesn't seem to be a good idea to me.
 * Even if we leave it out of the standard library (which we will in any case!) as soon as people start using it in their library code, others have to deal with it.
 * Too many characters look too similar. We had enough trouble with confusion between 0 and O without worrying about all the different kinds of colons and brackets.
 * There seems to be a tendency to go over the top with use of Unicode. For example, using sharp and flat for delay and force (or is it the other way around?) in Agda seems gratuitous. I really don't want to encourage this sort of thing, when words are often better.
@@ -89,11 +89,11 @@ There are several reasons why we should not support unicode operators:
 I know that used with care it can make things look pretty.
 But so can `lhs2TeX`.
 And I'm sure that in a few years time things will be different and software will cope better and it will make sense to revisit this.
-For now, however, I would prefer not to allow arbitrary unicode symbols in operators.
+For now, however, I would prefer not to allow arbitrary Unicode symbols in operators.
 
 ## What does `Incorrect ibc version -- please rebuild` warning mean?
 
-`Idris` has an intermediary bytecode representation that contains a successfully typed `Idris` program: `ibc` files. As part of the bytecode representation the version of `Idris` used is noted. When upgrading between different versions of `Idris` stale `ibc` files can be accidently left lying around. Using stale `ibc` files with the current release will result in a `ibc` version mismatch. 
+`Idris` has an intermediary bytecode representation that contains a successfully typed `Idris` program: `ibc` files. As part of the bytecode representation the version of `Idris` used is noted. When upgrading between different versions of `Idris` stale `ibc` files can be accidentally left lying around. Using stale `ibc` files with the current release will result in a `ibc` version mismatch. 
 
 This warning can be easily fixed by purging your project of all generated `ibc` files and rebuilding your project. 
 The `idris-dev` has a `relib` target for such purposes.
@@ -193,7 +193,7 @@ Now you need to go into the file libffi.cabal and delete the following two lines
     pkgconfig-depends: libffi
     extra-libraries:    ffi
 
-In the commandline install the package then
+In the command line install the package then
 
     cabal install
 
@@ -201,7 +201,7 @@ Then just run make in the folder that you downloaded Idris to.
 
 ## Can I use `C` structs directly when binding functions through the FFI?
 
-Currently there is no support for this. It is technically feasible, but at the moment the focus has been on keeping the FFI simple. Patches implementing this functionality will be considered, but there is no guarantee at this time. The best approach would be to contact edwinb and the other idris developers before starting in on the work.
+Currently there is no support for this. It is technically feasible, but at the moment the focus has been on keeping the FFI simple. Patches implementing this functionality will be considered, but there is no guarantee at this time. The best approach would be to contact edwinb and the other Idris developers before starting in on the work.
 
 ## Why is the module system so basic/limited?
 
@@ -224,7 +224,7 @@ multOneRightStepCase = proof
   trivial
 ```
 
-This is because the type checker normalises the terms, while the proof shell requires the user to control normalisation by hand. This is to make it easier to use rewriting, which uses a purely syntactic match.
+This is because the type checker normalizes the terms, while the proof shell requires the user to control normalization by hand. This is to make it easier to use rewriting, which uses a purely syntactic match.
 
 ## Where is mapM?
 
@@ -282,7 +282,7 @@ If you have not forgot to `cabal update`, it could be caused by dependency issue
 cabal sandbox init
 cabal install idris
 ````
-If the problem is not in dependencies, it could be caused by unexpected updates of the packages used by Idris, in which case it might help to get a fresh (development) version from github:
+If the problem is not in dependencies, it could be caused by unexpected updates of the packages used by Idris, in which case it might help to get a fresh (development) version from Github:
 ````
 git clone git@github.com:idris-lang/Idris-dev.git
 make
