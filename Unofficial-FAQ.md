@@ -228,7 +228,7 @@ This is because the type checker normalizes the terms, while the proof shell req
 
 ## Where is mapM?
 
-Because Monad inherits from Applicative, some duplicated operations are not present. See ````traverse```` in ````Prelude.Applicative````.
+Because Monad inherits from Applicative, some duplicated operations are not present. See ````traverse```` in ````Prelude.Traversable````.
 
 ## Why can't I treat `(->)` as a function?
 
