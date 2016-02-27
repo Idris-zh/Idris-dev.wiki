@@ -17,18 +17,17 @@ This is only needed if don't already have GHC installed.
 
 ### Installation
 1. Download and install [MSYS2](http://msys2.github.io/). Choose the 64-bit version.
-2. Open an MSYS2 shell by starting `mingw64_shell.bat`, located in `C:\msys64`. Note that the `msys2_shell.bat` is different and will not work.
+2. Open an MSYS2 shell by starting `mingw64_shell.bat`, located in the directory you installed MSYS2 in, by default `C:\msys64`. Note that the `msys2_shell.bat` will not work.
 3. Update MSYS2 packages by running `pacman -Syu`
-4. Install the needed tools with `pacman -S make binutils msys2-w32api-runtime mingw-w64-x86_64-gcc mingw-w64-x86_64-pkg-config mingw-w64-x86_64-libffi perl`. Perl is needed for the testsuite, not the build.
-5. Install alex with `cabal install alex`
-6. Idris needs the CC environment variable to be set to find the C compiler. Add `export CC=gcc` to `~/.bash_profile`. Rerun `mingw64_shell.bat` to pick up the change or enter the same export on the command line to get it in your currect session.
-7. Clone the Idris repo in a place to your liking and cd to that directory.
-8. Say that you want libffi support by making a `custom.mk`containing `CABALFLAGS += -f FFI` in the Idris-dev directory. This flag enables use of the FFI from the REPL.
-9. Start the build with `make`
+4. Install the needed tools with `pacman -S make binutils msys2-w32api-runtime mingw-w64-x86_64-gcc mingw-w64-x86_64-pkg-config mingw-w64-x86_64-libffi`.
+5. Idris needs the CC environment variable to be set to find the C compiler. Add `export CC=gcc` to `~/.bash_profile`. Rerun `mingw64_shell.bat` to pick up the change or enter the same export on the command line to get it in your currect session.
+6. Clone the Idris repo in a place to your liking and cd to that directory.
+7. Say that you want libffi support by making a `custom.mk`containing `CABALFLAGS += -f FFI` in the Idris-dev directory. This flag enables use of the FFI from the REPL.
+8. Start the build with `make`
 
 ### Note on building a 32-bit version
 
-Building for 32-bit follows mostly the same procedure as for 64-bit, just using the `i686` packages and `mingw32_shell.bat` in MSYS2 instead. Unfortunately the network package fails to build correctly on MSYS2, causing linking errors later in the build, so you'll have to build that using the msys provided with MinGHC and then switch to MSYS2.
+Building for 32-bit follows the same procedure as for 64-bit, just using the `i686` packages and `mingw32_shell.bat` in MSYS2 instead.
 
 ### Note on building with GHC 7.10.1
 
