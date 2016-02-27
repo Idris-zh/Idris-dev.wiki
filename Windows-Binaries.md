@@ -1,4 +1,4 @@
-Here are Windows binary builds of Idris, both 32-bit and 64-bit versions. They include everything needed to run Idris and build Idris programs, including a toolchain for the C backend. The 7z files requires [7-zip](http://www.7-zip.org) to unpack. The binaries are built with libffi for compile-time FFI functionality.
+Here are Windows binary builds of Idris, both 32-bit and 64-bit versions. They include everything needed to run Idris and build Idris programs, including a toolchain for the C backend. The 7z files require [7-zip](http://www.7-zip.org) to unpack. The binaries are built with libffi for compile-time FFI functionality.
 
 ### Windows 64-bit
 
