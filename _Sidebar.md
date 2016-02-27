@@ -6,6 +6,8 @@
 
 [[Installation Instructions]]
 
+[[Windows Binaries]]
+
 Tool Support
  * [[Editors]]
 
