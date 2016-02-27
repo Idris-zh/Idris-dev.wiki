@@ -9,11 +9,9 @@ To use it create an empty directory to be used for the installation, place the s
 
 If you want to use Idris outside of the MSYS shell you need to put the Idris executable and gcc in your Windows path environment variable. `Idris.exe` is in `<Your windows home dir>\AppData\Roaming\cabal\bin`, gcc is in `msys/mingw32/bin` or `msys/mingw64/bin`.
 
-## Manual installation 
-### Install MinGHC
-This is only needed if don't already have GHC installed.
+## Manual installation
 
-1. Install [MinGHC](https://github.com/fpco/minghc), choose 64 bits. If you choose GHC 7.10.1 you need to update cabal-install before proceeding (see note below). Choose to add GHC to the PATH. 
+The installation instructions assume that GHC has already been installed.
 
 ### Installation
 1. Download and install [MSYS2](http://msys2.github.io/). Choose the 64-bit version.
