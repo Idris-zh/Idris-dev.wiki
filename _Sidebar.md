@@ -6,7 +6,11 @@
 
 [[Installation Instructions]]
 
-[[Windows Binaries]]
+Binary Packages
+ * [OSX](http://www.idris-lang.org/pkgs/idris-current.pkg)
+ * [[Windows Binaries]]
+ * [Fedora](https://copr.fedorainfracloud.org/coprs/petersen/idris/)
+ * [Arch Linux](https://github.com/LeifW/Idris-dev/releases)
 
 Tool Support
  * [[Editors]]
