@@ -2,12 +2,12 @@ Here are Windows binary builds of Idris, both 32-bit and 64-bit versions. They i
 
 ### Windows 64-bit
 
- * [idris-0.10.2-win64.exe (45MB self-extracting archive)](https://neon.se/idris/idris-0.10.2-win64.exe) [(as 7z)](https://neon.se/idris/idris-0.10.2-win64.7z) [(as zip)](https://neon.se/idris/idris-0.10.2-win64.zip)
+ * [idris-0.10.2-win64.exe (45MB self-extracting archive)](https://neon.se/idris/idris-0.10.3-win64.exe) [(as 7z)](https://neon.se/idris/idris-0.10.3-win64.7z)
 
 ### Windows 32-bit
 
- * [idris-0.10.2-win32.exe (43MB self-extracting archive)](https://neon.se/idris/idris-0.10.2-win32.exe)  [(as 7z)](https://neon.se/idris/idris-0.10.2-win32.7z)  [(as zip)](https://neon.se/idris/idris-0.10.2-win32.zip)
-
+ * [idris-0.10.2-win32.exe (43MB self-extracting archive)](https://neon.se/idris/idris-0.10.3-win32.exe)  [(as 7z)](https://neon.se/idris/idris-0.10.3-win32.7z)
+ 
 Older binaries are archived [here](https://neon.se/idris.html). Due to [a bug](https://github.com/idris-lang/Idris-dev/issues/2934), older versions than 0.10.1 need to be in a directory without spaces in the path.
 
 ### Troubleshooting
