@@ -30,6 +30,7 @@ Here are some third-party libraries for Idris:
 | Sodium               | An experimental Idris Binding to libSodium          | [edwinb/sodium-idris](https://github.com/edwinb/sodium-idris) |
 | curses               | Curses bindings                                     | [JakobBruenker/curses-idris](https://github.com/JakobBruenker/curses-idris/)
 | SQLIte | Bindings for SQLite | [IdrisSqlite](https://github.com/david-christiansen/IdrisSqlite)|
+| libmicrohttpd | Bindings for GNU libmicrohttpd | [Idris microhttpd](https://github.com/colin-adams/idris-libmicrohttpd)|
 
 ### JavaScript
 
