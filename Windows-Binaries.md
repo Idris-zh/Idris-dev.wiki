@@ -6,7 +6,7 @@ This is a binary build of Idris for Windows. It includes everything needed to ru
 
 Older binaries are archived [here](https://neon.se/idris.html). Due to [a bug](https://github.com/idris-lang/Idris-dev/issues/2934), older versions than 0.10.1 need to be in a directory without spaces in the path.
 
-As the 32-bit version fails a lot of tests I have removed it. It might return if the issues are fixable. 
+As the 32-bit version fails a lot of tests I have removed it. It might return if the [issue](https://github.com/idris-lang/Idris-dev/issues/3066) is fixable. 
 
 ### Troubleshooting
 
