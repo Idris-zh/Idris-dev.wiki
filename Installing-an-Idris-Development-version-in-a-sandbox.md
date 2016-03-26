@@ -65,3 +65,19 @@ You can call the development version of `Idris` from the git repository's root a
 ```
 
 However, if you wish to make use of this development version in other projects on your system, then consider adding `./.cabal-sandbox/bin` to your `PATH`. 
+
+## Updating the Version.
+
+There are a few simple steps you can follow to ensure that your development version is kept up-to-date when following bleeding edge Idris development.
+
+1. Never work on the `master` branch. Also work on dev branches that your create.
+2. Periodically ensure your copy of `master` is uptodate. The git commands are:
+```sh
+git checkout master
+git fetch upstream master
+git merge upstream/master
+```    
+3. When rebuilding Idris in your sandbox, it is a good idea to make sure that `libs/` has been purged of all `ibc` files. Sometimes during development files in `libs/` can become renamed or the generated `ibc` files become stale. Although, the `makefile` does have a `relic` target it sometimes doesn't catch all the `ibc` files that are no longer tracked by Idris. Thus running the command (or windows equivalent) is good to purge `libs` of all generated `ibc` files.
+```sh
+find libs -name "*.ibc" -delete
+```
