@@ -22,3 +22,4 @@ Community
 * [[Tutorial: Type Providers and Foreign Functions]]
 * [[The Zen of Idris]]
 * [[Profiling]]
+* [[Issue Labelling System]]
