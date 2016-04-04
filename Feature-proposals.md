@@ -1,3 +1,5 @@
+> ARCHIVED! This page has been part of a formal feature request process that has been discontinued and is solely there for historical reasons.
+
 ## Feature Proposals (Eggs)
 | Egg | Description | Status | Comment |
 |-----|-------------|--------|---------|
