@@ -97,6 +97,7 @@ This category describes issues that concern usability of language front-end, doc
 |U-Termination Checking| Termination checker does not accept a definition to be total (productive) even though it should be or accepts a non-total (non-productive) definition when it shouldn't |
 |U-Type Checking| Usability issues during type checking |
 |U-Elaboration| Terms or definitions are not elaborated as expected |
+|U-Build System| Suggestion for improvement of the build process |
 
 ### X - Extensions
 (Colour: #444444)
