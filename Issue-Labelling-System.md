@@ -93,12 +93,14 @@ This category describes issues that concern usability of language front-end, doc
 |U-Documentation| Missing or unclear documentation |
 |U-Library design| Design issue in a part of the provided libraries |
 |U-Pretty Printer| Prettied text is not as intended or could be more readable |
-|U-Unhelpful Error Message| Shown error message is wrong or lacks necessary information, which makes it hard to fix the underlying error |
+|U-Error Message| Shown error message is wrong or lacks necessary information, which makes it hard to fix the underlying error |
 |U-Termination Checking| Termination checker does not accept a definition to be total (productive) even though it should be or accepts a non-total (non-productive) definition when it shouldn't |
 |U-Type Checking| Usability issues during type checking |
 |U-Elaboration| Terms or definitions are not elaborated as expected |
 |U-Build System| Suggestion for improvement of the build process |
 |U-Parser|Parsing does not work as intended|
+|U-IDE Slave|Issues with the process that provides communication with editors|
+
 
 ### X - Extensions
 (Colour: #444444)
