@@ -98,6 +98,7 @@ This category describes issues that concern usability of language front-end, doc
 |U-Type Checking| Usability issues during type checking |
 |U-Elaboration| Terms or definitions are not elaborated as expected |
 |U-Build System| Suggestion for improvement of the build process |
+|U-Parser|Parsing does not work as intended|
 
 ### X - Extensions
 (Colour: #444444)
