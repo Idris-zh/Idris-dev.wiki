@@ -101,6 +101,7 @@ This category describes issues that concern usability of language front-end, doc
 |U-Parser|Parsing does not work as intended|
 |U-IDE Slave|Issues with the process that provides communication with editors|
 |U-Foreign Function Interface| Issues relating to definition of or interaction with foreign functions|
+|U-Interactive| Issues with interactive evaluation and the REPL |
 
 ### X - Extensions
 (Colour: #444444)
