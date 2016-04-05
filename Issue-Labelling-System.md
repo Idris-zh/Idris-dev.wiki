@@ -100,7 +100,7 @@ This category describes issues that concern usability of language front-end, doc
 |U-Build System| Suggestion for improvement of the build process |
 |U-Parser|Parsing does not work as intended|
 |U-IDE Slave|Issues with the process that provides communication with editors|
-
+|U-Foreign Function Interface| Issues relating to definition of or interaction with foreign functions|
 
 ### X - Extensions
 (Colour: #444444)
