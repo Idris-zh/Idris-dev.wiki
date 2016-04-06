@@ -99,9 +99,21 @@ This category describes issues that concern usability of language front-end, doc
 |U-Elaboration| Terms or definitions are not elaborated as expected |
 |U-Build System| Suggestion for improvement of the build process |
 |U-Parser|Parsing does not work as intended|
-|U-IDE Slave|Issues with the process that provides communication with editors|
+|U-Editor support|Issues with interactive editing commands or the process that provides editor support|
 |U-Foreign Function Interface| Issues relating to definition of or interaction with foreign functions|
 |U-Interactive| Issues with interactive evaluation and the REPL |
+|U-Package Management| Issues or ideas to improve the package handling system and package design |
+
+### W - Work
+(Colour: #c2e0c6)
+
+This category concerns a particular aspect of development that needs to be used to solve the problem.
+
+|Label|Description|
+|-----|-----------|
+|W-Testing| Issues concerning addition or modification of test suite |
+|W-Debugging| Issues that require comprehensive debugging |
+|W-Profiling| Issues that concern finding memory leaks or severe performance slowdowns |
 
 ### X - Extensions
 (Colour: #444444)
