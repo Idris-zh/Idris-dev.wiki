@@ -103,6 +103,7 @@ This category describes issues that concern usability of language front-end, doc
 |U-Foreign Function Interface| Issues relating to definition of or interaction with foreign functions|
 |U-Interactive| Issues with interactive evaluation and the REPL |
 |U-Package Management| Issues or ideas to improve the package handling system and package design |
+|U-Surprising Behaviour| A language construct or features does not act as one would expect|
 
 ### W - Work
 (Colour: #c2e0c6)
