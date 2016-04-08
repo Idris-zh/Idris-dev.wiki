@@ -115,6 +115,7 @@ This category concerns a particular aspect of development that needs to be used 
 |W-Testing| Issues concerning addition or modification of test suite |
 |W-Debugging| Issues that require comprehensive debugging |
 |W-Profiling| Issues that concern finding memory leaks or severe performance slowdowns |
+|W-Refactoring| Issues that regard larger proposed refactorings of the project|
 
 ### X - Extensions
 (Colour: #444444)
