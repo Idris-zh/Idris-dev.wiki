@@ -4,9 +4,13 @@ This is a binary build of Idris for Windows. It includes everything needed to ru
 
  * [idris-0.11-win64.exe (45MB self-extracting archive)](https://neon.se/idris/idris-0.11-win64.exe) [(as 7z)](https://neon.se/idris/idris-0.11-win64.7z)
 
+### Windows 32-bit
+
+ * [idris-0.11-win32.exe (45MB self-extracting archive)](https://neon.se/idris/idris-0.11-win32.exe) [(as 7z)](https://neon.se/idris/idris-0.11-win32.7z)
+
 Older binaries are archived [here](https://neon.se/idris.html). Due to [a bug](https://github.com/idris-lang/Idris-dev/issues/2934), older versions than 0.10.1 need to be in a directory without spaces in the path.
 
-As the 32-bit version fails a lot of tests I have removed it. It might return if the [issue](https://github.com/idris-lang/Idris-dev/issues/3066) is fixable. 
+These are newer than the Idris 0.11 release because of an [issue](https://github.com/idris-lang/Idris-dev/issues/3066) that affected primarily the 32-bit version. 
 
 ### Troubleshooting
 
