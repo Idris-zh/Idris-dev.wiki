@@ -17,8 +17,9 @@ This category represents issues where external contributions are more than welco
 
 | Label | Description |
 |-------|-------------|
-| C-Low Hanging Fruit | Tasks which are not expected to require major effort |
-| C-Patches Welcome | Tasks which are especially suitable for contribution |
+| C-Low Hanging Fruit | Tasks which are especially suitable for contribution, and are not expected to require major effort |
+| C-Moderate Effort   | Tasks which are suitable for contribution, with moderate effort required |
+| C-Project | Larger interesting project idea |
 
 ### F - Feedback
 (Colour: #bebe00)
