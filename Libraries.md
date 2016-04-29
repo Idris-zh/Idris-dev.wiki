@@ -21,6 +21,12 @@ Here are some third-party libraries for Idris:
 | text                 | Packed encoded strings. Working but not very efficient due to abuse of String as raw byte storage. | [ziman/text](https://github.com/ziman/text) |
 | idris-lens           | Library for lenses.                                 | [idris-hackers/idris-lens](https://github.com/idris-hackers/idris-lens) |
 
+### Testing
+
+| Package    | Description                   | Repository |
+| ---------- | ----------------------------- | ---------- |
+| QuickCheck | A port of QuickCheck to Idris | [david-christiansen/idris-quickcheck](https://github.com/david-christiansen/idris-quickcheck)
+
 ### Bindings
 
 | Package              | Description                                         | Repository    |
