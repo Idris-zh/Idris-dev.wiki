@@ -37,6 +37,7 @@ Here are some third-party libraries for Idris:
 | Package | Description | Repository |
 | ------- | ----------- | ---------- |
 | IdrisScript | FFI Bindings to interact with the unsafe world of JavaScript | [idris-hackers/IdrisScript](https://github.com/idris-hackers/IdrisScript) |
+| iQuery      | Idris Lib to interact with the DOM and Browser API for the JavaScript backend | [idris-hackers/iQuery](https://github.com/idris-hackers/iQuery)
 
 ### Web
 
@@ -66,6 +67,8 @@ Here are some third-party libraries for Idris:
 | Quantities           | Type-safe physical computations and unit conversions| [timjb/quantities](https://github.com/timjb/quantities)   |
 | Command Arg Parser   | A rudimentary command args parser. |[jfdm/idris-args](https://github.com/jfdm/idris-argparse)|
 | Config File Parser   | Rudimentary config file parser. Parses INI, JSON, YAML and property files. | [jfdm/idris-config](https://github.com/jfdm/idris-config) |
+| Free                 | Free Monads and useful constructions to work with them | [idris-hackers/idris-free](https://github.com/idris-hackers/idris-free)
 | Bifunctors           | Bifunctors (+verified), biapplicatives (+verified), etc. Based on [Kmett's Haskell bifunctors package](https://github.com/ekmett/bifunctors). | [japesinator/Idris-Bifunctors](https://github.com/japesinator/Idris-Bifunctors) |
 | Profunctors          | Profunctors (+verified), lenses, isomorphisms, prisms. Based on [Kmett's Haskell profunctors package](https://github.com/ekmett/profunctors). | [japesinator/Idris-Profunctors](https://github.com/japesinator/Idris-Profunctors) |
 | Probability          | Manipulation and display of probability distributions. Based on [Probabilistic Functional Programming](https://web.engr.oregonstate.edu/~erwig/pfp/). | [blackbrane/probability](https://github.com/blackbrane/probability)
+| Crypto               | Implementation of cryptographic primitives using Idris | [idris-hackers/idris-crypto](https://github.com/idris-hackers/idris-crypto)
