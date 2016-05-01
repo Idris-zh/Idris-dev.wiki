@@ -38,6 +38,7 @@ Here are some third-party libraries for Idris:
 | curses               | Curses bindings                                     | [JakobBruenker/curses-idris](https://github.com/JakobBruenker/curses-idris/)
 | SQLIte | Bindings for SQLite | [IdrisSqlite](https://github.com/david-christiansen/IdrisSqlite)|
 | libmicrohttpd | Bindings for GNU libmicrohttpd | [Idris microhttpd](https://github.com/colin-adams/idris-libmicrohttpd)|
+| libwebsockets | Bindings for libwebsockets | [Idris libwebsockets](https://github.com/colin-adams/idris-libwebsockets)|
 
 ### JavaScript
 
