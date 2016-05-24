@@ -33,7 +33,7 @@ For example:
 
 ## Bug Squashing
 
-+ Investigating and fixing the reports on the issue tracker ([low-hanging fruit](https://github.com/idris-lang/Idris-dev/issues?labels=Low+hanging+fruit&page=1&state=open) designates issues that we believe to be easier than others)
++ Investigating and fixing the reports on the issue tracker ([low-hanging fruit](https://github.com/idris-lang/Idris-dev/issues?labels=C-Low+hanging+fruit&page=1&state=open) designates issues that we believe to be easier than others)
 
 ## Distribution
 
