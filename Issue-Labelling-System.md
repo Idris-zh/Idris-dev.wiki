@@ -107,6 +107,7 @@ This category describes issues that concern usability of language front-end, doc
 |U-Surprising Behaviour| A language construct or features does not act as one would expect|
 |U-Literate Mode| Any issue that concerns the literate mode support in Idris|
 |U-Domain Specific Languages| Improvements or missing functionality regarding Idris features that enables writing nice embedded DSLs|
+| U-Reflection| Issues or improvements regarding pattern-matching based reflection mechanism (`%reflection`)|
 
 ### W - Work
 (Colour: #c2e0c6)
