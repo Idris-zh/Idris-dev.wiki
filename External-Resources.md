@@ -27,6 +27,7 @@ Things change, so please bear this in mind when consuming the material. Where po
 
 | Title                | Description                                         | Date | Version of Idris |
 | -------------------- | --------------------------------------------------- | ---- | ------------------| 
+|Type-Driven Development | Talk by @edwinbrady at [Big Techday 9](http://www.tngtech.com/en/big-techday/abstracts.html#c13833) | June, 2016 | ? |
 |[Type-Driven Development](https://www.youtube.com/watch?v=X36ye-1x_HQ)| Talk by @edwinbrady at Scala World 2015 | October, 2015| 0.9.20 |
 |[Coding for Types: The Universe Patern in Idris](https://www.youtube.com/watch?v=AWeT_G04a0A)| David Christiansen at Curry On | July 2015 | |
 | [Dependently Typed Programming in Idris](https://vimeo.com/channels/galois/117221082) | A series of three introductory talks with exercises | January, 2015| 0.9.16 |
