@@ -20,6 +20,7 @@ Here are some third-party libraries for Idris:
 | -------------------- | --------------------------------------------------- | ------------- |
 | text                 | Packed encoded strings. Working but not very efficient due to abuse of String as raw byte storage. | [ziman/text](https://github.com/ziman/text) |
 | idris-lens           | Library for lenses.                                 | [idris-hackers/idris-lens](https://github.com/idris-hackers/idris-lens) |
+| lens                 | van Laarhoven lenses for Idris                      | [HuwCampbell/idris-lens](https://github.com/HuwCampbell/idris-lens) |
 | idris-containers     | Various data structures for use in the Idris Language. | [jfdm/idris-containers](https://github.com/jfdm/idris-containers)
 
 ### Testing
@@ -74,6 +75,7 @@ Here are some third-party libraries for Idris:
 | Type providers demos | Demos of the type providers feature: CSV and SQLite | [david-christiansen/idris-type-providers](https://github.com/david-christiansen/idris-type-providers) |           
 | Quantities           | Type-safe physical computations and unit conversions| [timjb/quantities](https://github.com/timjb/quantities)   |
 | Command Arg Parser   | A rudimentary command args parser. |[jfdm/idris-args](https://github.com/jfdm/idris-argparse)|
+| Optparse Idris       | Mostly faithful port of Optparse Applicative |[HuwCampbell/optparse-idris](https://github.com/HuwCampbell/optparse-idris)|
 | Config File Parser   | Rudimentary config file parser. Parses INI, JSON, YAML and property files. | [jfdm/idris-config](https://github.com/jfdm/idris-config) |
 | Free                 | Free Monads and useful constructions to work with them | [idris-hackers/idris-free](https://github.com/idris-hackers/idris-free)
 | Bifunctors           | Bifunctors (+verified), biapplicatives (+verified), etc. Based on [Kmett's Haskell bifunctors package](https://github.com/ekmett/bifunctors). | [japesinator/Idris-Bifunctors](https://github.com/japesinator/Idris-Bifunctors) |
