@@ -108,6 +108,7 @@ This category describes issues that concern usability of language front-end, doc
 |U-Literate Mode| Any issue that concerns the literate mode support in Idris|
 |U-Domain Specific Languages| Improvements or missing functionality regarding Idris features that enables writing nice embedded DSLs|
 | U-Reflection| Issues or improvements regarding pattern-matching based reflection mechanism (`%reflection`)|
+| U-Module System| Issues regarding design or organization of modules and the module fetching mechanism |
 
 ### W - Work
 (Colour: #c2e0c6)
