@@ -8,7 +8,7 @@ This category represents issues that are under consideration or actively worked 
 | Label | Description |
 |-------|-------------|
 | A-Confirmed | Issue confirmed and needs to be fixed |
-| A-In Progress | Issues is actively being worked on, but not completed |
+| A-In Progress | Issue is actively being worked on, but not completed |
 | A-Under Review | Pull request is finished and waiting for review |
 
 ### C - Contribution
