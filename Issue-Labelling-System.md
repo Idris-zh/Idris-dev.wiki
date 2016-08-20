@@ -9,6 +9,7 @@ This category represents issues that are under consideration or actively worked 
 |-------|-------------|
 | A-Confirmed | Issue confirmed and needs to be fixed |
 | A-In Progress | Issues is actively being worked on, but not completed |
+| A-Under Review | Pull request is finished and waiting for review |
 
 ### C - Contribution
 (Colour: #006b75)
