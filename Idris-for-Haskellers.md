@@ -14,9 +14,10 @@ Things to look out for when expecting Idris to be Haskell:
 * There is no `Read` typeclass in Idris.
 * `:let` in the REPL [should](http://docs.idris-lang.org/en/latest/reference/repl.html#adding-let-bindings) be used instead of just `let`.
 * Unlike GHCI, the Idris REPL is [not](http://docs.idris-lang.org/en/latest/reference/repl.html#io-actions) inside of an implicit IO monad. Use `:x` in the REPL for executing IO actions.
-* `2:: Int` should be written as `the Int 2` in Idris. 
+* `2 :: Int` should be written as `the Int 2` in Idris. 
 * Error messages not always tell you yet as clearly as in Haskell *what* is wrong if your code does not compile. Error messages are helpful for locating roughly *where* the error is in the source code, but not always yet as to *what* the error is.
 * `head` does NOT work on arbitrary lists in Idris, only on lists that are non-empty: `Prelude.List.head : (l : List a) -> {auto ok : NonEmpty l} -> a`
-* The arrow in a lambda expression in Idris is denoted by `=>` instead of `->` (Haskell).
+* The arrow in a lambda expression or a case expression in Idris is denoted by `=>` instead of `->` (Haskell).
+* There should be commas between multiple parameters in lambda expression in Idris like `\s, n => s + n` instead of `\s n -> s + n` in Haskell.
 * There is no syntax for type alias in Idris, [just use standard functions to define aliases](https://github.com/idris-lang/Idris-dev/wiki/Unofficial-FAQ#can-i-do-type-aliases-in-idris), for example , `myNewtype:Type` and then `myNewtype=(Int, String)`.
 * In Idris type-classes are called interfaces. In Idris it is possible to get hold of the [vtable](https://www.youtube.com/watch?v=6COvD8oynmI) (type class records), pass it around and feed it to functions explicitly (in contrast to Haskell where this can only happen implicitly).
