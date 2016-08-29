@@ -6,7 +6,7 @@ The first method uses an [official pkg file](http://www.idris-lang.org/pkgs/idri
 
 ## HomeBrew
 
-The second method requires use of the [Homebrew package manager](http://brew.sh). Homebrew provides a package manager and simple installation system for packages and libraries that don't come standard with OS X. Note, the Homebrew formulas are community contributed and note provided by those developing on Idris.
+The second method requires use of the [Homebrew package manager](http://brew.sh). Homebrew provides a package manager and simple installation system for packages and libraries that don't come standard with OS X. Note, the Homebrew formulas are community contributed and not provided by those developing on Idris.
 
 
 ### Source Build
