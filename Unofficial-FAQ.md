@@ -70,10 +70,11 @@ type Foo = Integer
 can be replicated in `Idris` as:
 
 ```{Idris}
-foo : Type
-foo = Integer
+Foo : Type
+Foo = Integer
 ```
 
+When you want to use `Foo` in other modules, don't forget to `public export` it. Otherwise, the type checker doesn't know that `Foo` and `Integer` represent the same type.
 
 ## Will there be support for Unicode characters for operators?
 
