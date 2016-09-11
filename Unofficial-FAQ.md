@@ -32,7 +32,7 @@ Fortunately, Force and Delay can be left implicit - the elaborator knows about '
 
 ## How does the JavaScript back-end work?
 
-It's covered in section 12.6 JavaScript Target of the tutorial. Some [JavaScript notes](JavscriptNotes) are in the works.
+It's covered in section 12.6 JavaScript Target of the tutorial. Some [JavaScript notes](Javascript-Notes) are in the works.
 
 ## Is there some documentation for the standard lib? List of functions?
 
