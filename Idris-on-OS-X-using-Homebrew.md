@@ -1,1 +1,0 @@
-[Please see _Idris on Mac OS X_](Idris-on-Mac-OS-X)
