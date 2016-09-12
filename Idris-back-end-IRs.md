@@ -1,9 +1,10 @@
 Idris' implementation has a number of intermediate languages that back end developers can use as a starting point. Quoting Edwin from IRC:
 
     <edwinb> the data structures are in IRTS/ - I don't think they're that huge
-    <edwinb> IRTS/CodegenCommon.hs has the top level structure that contains all the IRs
-    <edwinb> you've basically got LDecl, which is untyped lambda calculus, DDecl, which is a first order language, 
-             and SDecl, which is ANF
+    <edwinb> IRTS/CodegenCommon.hs has the top level structure that contains all the 
+             IRs
+    <edwinb> you've basically got LDecl, which is untyped lambda calculus, DDecl, which 
+             is a first order language, and SDecl, which is ANF
     <edwinb> more or less
     <edwinb> oh, LDecl is lambda lifted too
 
