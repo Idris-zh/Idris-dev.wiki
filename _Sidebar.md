@@ -19,7 +19,6 @@ Community
 * [[Mini Projects]], for those interested in contributing
 * [[Libraries]], available elsewhere
 * [[Idris Developer Meetings]]
-* [[Tutorial: Type Providers and Foreign Functions]]
 * [[The Zen of Idris]]
 * [[Profiling]]
 * [[Issue Labelling System]]
