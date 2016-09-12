@@ -6,4 +6,4 @@ Idris' implementation has a number of intermediate languages that back end devel
     <edwinb> more or less
     <edwinb> oh, LDecl is lambda lifted too
 
-Obviously this page wants expanding! For those new to them, [lambda lifting](http://en.wikipedia.org/wiki/Lambda_lifting) and [ANF](http://en.wikipedia.org/wiki/Administrative_Normal_Form) both have tolerable wikipedia pages and are familiar to many functional compiler programmers, so it should be possible to find people to ask questions. Has anyone taken enough of a look at eg StackOverflow to know if there are good answers?
+Obviously this page wants expanding! For those new to them, [lambda lifting](http://en.wikipedia.org/wiki/Lambda_lifting) and [ANF](https://en.wikipedia.org/wiki/A-normal_form) both have tolerable wikipedia pages and are familiar to many functional compiler programmers, so it should be possible to find people to ask questions. Has anyone taken enough of a look at eg StackOverflow to know if there are good answers?
