@@ -16,9 +16,12 @@ Tool Support
  * [[Editors]]
 
 Community
-* [[Mini Projects]], for those interested in contributing
 * [[Libraries]], available elsewhere
 * [[Idris Developer Meetings]]
 * [[The Zen of Idris]]
+
+Development
+* [[Mini Projects]], for those interested in contributing
+* [[Feature-proposals]]
 * [[Profiling]]
 * [[Issue Labelling System]]
