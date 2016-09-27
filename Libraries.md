@@ -5,7 +5,7 @@ Here are some third-party libraries for Idris:
 | Package              | Description                                               | Repository    |
 | -------------------- | --------------------------------------------------------- | ------------- |
 | Lightyear            | Parser combinators                                        | [ziman/lightyear](https://github.com/ziman/lightyear)            |
-| idris-monadic-parser | A lightweight alternative                                 | [tauli/idris-monadic-parser](https://github.com/tauli/idris-monadic-parser) |
+| idris-monadic-parser | A lightweight alternative [deprecated]                    | [tauli/idris-monadic-parser](https://github.com/tauli/idris-monadic-parser) |
 | commonmark           | Markdown parser using [CommonMark](http://commonmark.org/)| [soimort/idris-commonmark](https://github.com/soimort/idris-commonmark) |
 | tomladris            | TOML parser based on Lightyear | [eklavya/tomladris](https://github.com/eklavya/tomladris) |
 
