@@ -6,6 +6,29 @@ Note: You can also choose build in a Cabal Sandbox as mentioned [[here|Installin
 
 ### Idris on Debian Jessie
 
+
+***
+
+Update: 2016-10-03 by JakeEP.
+
+For at least Debian Jessie 3.16.36-1+deb8u1 (my installation) the instructions below this update may not work. In particular you may be able to install with just:
+
+```
+sudo apt install haskell-platform
+sudo apt install libncurses5-dev
+mkdir Idris
+cd Idris
+cabal update
+cabal sandbox init
+cabal install idris
+```
+
+You may need a few packages I already had for my install (as are probably mentioned in the instructions below this update).
+
+libncurses5-dev is where the instructions below this update may fail you - if you are having problems with cabal telling you your installation will break, or when you --force-installs anyway and terminfo fails to install because it is missing curses.h, installing libncurses5-dev should fix this for you.
+
+***
+
 I will describe the installation of Idris in a Haskell sandbox, relying in great part on Debian packages.
 
 Having installed a basic Hakell environment, and in particular *Cabal* from Debian (your mileage may vary, of course):
