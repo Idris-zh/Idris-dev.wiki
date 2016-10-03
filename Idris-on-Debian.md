@@ -9,7 +9,7 @@ Note: You can also choose build in a Cabal Sandbox as mentioned [[here|Installin
 
 ***
 
-Update: 2016-10-03 by JakeEP.
+Update: 2016-10-03.
 
 For at least Debian Jessie 3.16.36-1+deb8u1 (my installation) the instructions below this update may not work. In particular you may be able to install with just:
 
