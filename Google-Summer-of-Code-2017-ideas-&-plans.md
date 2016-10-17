@@ -6,5 +6,10 @@ Recently, the 2017 version of GSoC has been [announced](https://opensource.googl
 
 ## Project ideas
 
+* NAD's total parser combinators
+* reimplement TT in Idris
+* reimplemenet TT* in Idris
+* add a TT* stage to the Idris compiler (unless @ziman does it in the meantime)
+
 ## Relevant links
 * Mentoring Manual: http://en.flossmanuals.net/GSoCMentoring/
