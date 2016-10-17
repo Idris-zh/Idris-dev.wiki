@@ -8,15 +8,13 @@ Recently, the 2017 version of GSoC has been [announced](https://opensource.googl
 
 * NAD's total parser combinators
   * http://www.cse.chalmers.se/~nad/publications/danielsson-parser-combinators.html
-* reimplement TT in Idris
-* reimplement TT* in Idris
-* reimplement Idris in Idris
-* implement libraries for compilers in Idris
-* add a TT* stage to the Idris compiler (unless @ziman does it in the meantime)
-* create a fast RTS
-* better garbage collection
-* add unboxing
-* malfunction back-end (?)
+* Reimplement TT/TT*/Idris in Idris
+* Implement libraries for compilers in Idris
+* Add a TT* stage to the Idris compiler (unless @ziman does it in the meantime)
+* Create a fast RTS
+* Better garbage collection
+* Add unboxing
+* Malfunction back-end (?)
 
 ## Relevant links
 * Mentoring Manual: http://en.flossmanuals.net/GSoCMentoring/
