@@ -7,6 +7,7 @@ Recently, the 2017 version of GSoC has been [announced](https://opensource.googl
 ## Project ideas
 
 * NAD's total parser combinators
+  * http://www.cse.chalmers.se/~nad/publications/danielsson-parser-combinators.html
 * reimplement TT in Idris
 * reimplement TT* in Idris
 * reimplement Idris in Idris
