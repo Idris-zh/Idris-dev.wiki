@@ -14,6 +14,7 @@ Recently, the 2017 version of GSoC has been [announced](https://opensource.googl
 * implement libraries for compilers in Idris
 * add a TT* stage to the Idris compiler (unless @ziman does it in the meantime)
 * create a fast RTS
+* better garbage collection
 * add unboxing
 * malfunction back-end (?)
 
