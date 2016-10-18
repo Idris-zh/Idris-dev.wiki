@@ -15,6 +15,7 @@ Recently, the 2017 version of GSoC has been [announced](https://opensource.googl
 * Better garbage collection
 * Add unboxing
 * Malfunction back-end (?)
+* [Fragnix](https://github.com/phischu/fragnix) style compilation, to improve compile times
 
 ## Relevant links
 * Mentoring Manual: http://en.flossmanuals.net/GSoCMentoring/
