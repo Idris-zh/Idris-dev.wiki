@@ -16,6 +16,7 @@ Recently, the 2017 version of GSoC has been [announced](https://opensource.googl
 * Add unboxing
 * Malfunction back-end (?)
 * [Fragnix](https://www.youtube.com/watch?v=owRZCA-dDVo) style compilation, to improve compile times
+* Design and implement ideas for improving error messages in Idris
 
 ## Relevant links
 * Mentoring Manual: http://en.flossmanuals.net/GSoCMentoring/
