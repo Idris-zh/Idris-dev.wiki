@@ -1,9 +1,9 @@
 ## Fedora package
 
-Idris has been packaged in Fedora for a while now, and is also available for EPEL 7.
+Idris has been packaged in Fedora for a while now, and is also available for Fedora 24.
 You can check the current packaged version [here](https://apps.fedoraproject.org/packages/idris).
 
-To install, run `yum install idris`, etc.
+To install, run `dnf install idris`, etc.
 
 Due to dependencies etc, the newest version of idris may not be packaged yet.
 
