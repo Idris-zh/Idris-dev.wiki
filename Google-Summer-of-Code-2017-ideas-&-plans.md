@@ -15,6 +15,7 @@ Recently, the 2017 version of GSoC has been [announced](https://opensource.googl
 * Better garbage collection
 * Add unboxing
 * Malfunction back-end (?)
+* Working LLVM backend & Runtime System
 * [Fragnix](https://www.youtube.com/watch?v=owRZCA-dDVo) style compilation, to improve compile times
 * Design and implement ideas for improving error messages in Idris
   * Inspiration from: http://elm-lang.org/blog/compiler-errors-for-humans
