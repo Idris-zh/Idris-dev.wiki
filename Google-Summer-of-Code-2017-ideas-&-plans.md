@@ -32,6 +32,8 @@ Recently, the 2017 version of GSoC has been [announced](https://opensource.googl
 * Regular expression library
 * Implement libraries for compilers in Idris
 * Model/Implement (parts of) USB protocol
+* Implement a fast immutable array library http://michael.steindorfer.name/publications/oopsla15.pdf
+
 
 ### Type Theory
 * Reimplement TT/TT*/Idris in Idris
