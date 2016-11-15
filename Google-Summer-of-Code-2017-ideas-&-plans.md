@@ -26,6 +26,7 @@ Recently, the 2017 version of GSoC has been [announced](https://opensource.googl
 * Implement a better garbage collection algorithm
 * Add support for unboxing
 * Syscall interface in the C/LLVM runtime
+* Reimplement type providers to use elaborator reflection instead
 
 #### Library
 * Parser generator (such as Happy in Haskell)
