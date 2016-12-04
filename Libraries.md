@@ -35,6 +35,10 @@ Here are some third-party libraries for Idris:
 | -------------------- | --------------------------------------------------- | ------------- |
 | SDL                  | SDL bindings                                        | [edwinb/SDL-idris](https://github.com/edwinb/SDL-idris)   |
 | SDL2                 | SDL2 bindings                                       | [steshaw/idris-sdl2](https://github.com/steshaw/idris-sdl2)   |
+| SDL2                 | SDL2 bindings (unrelated alernative to the above)   | [eckart/SDL2-idris](https://github.com/eckart/SDL2-idris) |                           
+| GLFW                 | GLFW bindings                                       | [eckart/glfw-idris](https://github.com/eckart/glfw-idris) |                           
+| OpenGL               | OpenGL bindings for 3D Graphics                     | [eckart/gl-idris](https://github.com/eckart/gl-idris) |                           
+| Cairo Graphics       | libcairo bindings (Vectorgraphics)                  | [eckart/cairo-idris](https://github.com/eckart/cairo-idris) |                           
 | usb                  | Low level bindings to libusb-1.0 high level USB effects. | [idris-hackers/usb](https://github.com/idris-hackers/usb) |
 | Sodium               | An experimental Idris Binding to libSodium          | [edwinb/sodium-idris](https://github.com/edwinb/sodium-idris) |
 | curses               | Curses bindings                                     | [JakobBruenker/curses-idris](https://github.com/JakobBruenker/curses-idris/)
