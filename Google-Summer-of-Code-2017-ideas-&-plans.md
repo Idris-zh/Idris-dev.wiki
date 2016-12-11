@@ -16,6 +16,7 @@ Recently, the 2017 version of GSoC has been [announced](https://opensource.googl
   * Possibly using [Fragnix](https://www.youtube.com/watch?v=owRZCA-dDVo) style compilation
 * Design and implement ideas for improving error messages in Idris
   * Inspiration from: http://elm-lang.org/blog/compiler-errors-for-humans
+* Rewrite the Parser (again) to make it have more useful error messages
 
 #### Backend
 * Add a TT* stage to the Idris compiler 
