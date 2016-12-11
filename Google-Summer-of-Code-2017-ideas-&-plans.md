@@ -2,7 +2,12 @@
 Many developers in the Idris project have expressed interest in participating in Google Summer of Code (GSoC).
 Recently, the 2017 version of GSoC has been [announced](https://opensource.googleblog.com/2016/10/announcing-google-code-in-2016-and.html), and so this page serves as a place to collect ideas and plans about possible projects and organisational structure.
 
-## Organisation ideas
+## Organisation
+There are some links from Google directed at defining and organising a summer of code as a mentoring organization:
+* [Notes for First-year Organizations](http://write.flossmanuals.net/gsoc-mentoring/notes-for-first-year-organizations/)
+* [What Makes a Good Mentor?](http://write.flossmanuals.net/gsoc-mentoring/what-makes-a-good-mentor/)
+* [Selecting a Student](http://write.flossmanuals.net/gsoc-mentoring/selecting-a-student/)
+* [Defining a Project](http://write.flossmanuals.net/gsoc-mentoring/defining-a-project/)
 
 ## Project ideas
 
