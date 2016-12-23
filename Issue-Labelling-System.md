@@ -1,6 +1,6 @@
 ## Label Descriptions
 
-### A - Active 
+### A - Activity
 (Colour: #fbca04)
 
 This category represents issues that are under consideration or actively worked on.
@@ -104,6 +104,7 @@ This category describes issues that concern usability of language front-end, doc
 |U-Editor support|Issues with interactive editing commands or the process that provides editor support|
 |U-Foreign Function Interface| Issues relating to definition of or interaction with foreign functions|
 |U-Interactive| Issues with interactive evaluation and the REPL |
+|U-Inconsistency| An inconsistency in the type system, e.g., a proof of `Void` |
 |U-Package Management| Issues or ideas to improve the package handling system and package design |
 |U-Surprising Behaviour| A language construct or features does not act as one would expect|
 |U-Literate Mode| Any issue that concerns the literate mode support in Idris|
