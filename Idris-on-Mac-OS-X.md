@@ -11,7 +11,7 @@ The second method requires use of the [Homebrew package manager](http://brew.sh)
 
 ### Source Build
 
-Homebrew offers a source oriented build that will install Idris from source, and will thus pull in compile time dependancies such as Cabal, GHC, and libGMP. Further, to install Idris you will require the installation of Xcode command line tools.
+Homebrew offers a source oriented build that will install Idris from source, and will thus pull in compile time dependencies such as Cabal, GHC, and libGMP. Further, to install Idris you will require the installation of Xcode command line tools.
 
 ```
 brew update
