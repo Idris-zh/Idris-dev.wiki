@@ -26,10 +26,10 @@ For example:
 ## Developer Experience
 
 + Implement something like Interlisp's DWIM for fixing type errors
-+ Generation of Project Stubbs. Provide support for generation of project stubbs for: new backends, idris library, idris binary.
-+ Flag to generate *ignore* files for git and mercurial
++ Generation of project stubs or "skeleton projects" like those produced by, e.g., `stack new`. Provide support for generation of project stubs for: new backends, Idris library, Idris binary.
++ Flag to generate *ignore* files for Git and Mercurial. 
 + Flag to show paths
-+ Improve Idris Docs for algebraic data types.
++ Improve Idris docs for algebraic data types.
 
 ## Bug Squashing
 
