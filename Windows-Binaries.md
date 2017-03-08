@@ -2,7 +2,7 @@ This is a binary build of Idris for Windows. It includes everything needed to ru
 
 ### Windows 64-bit
 
- * [idris-0.99-win64.exe (49MB self-extracting archive)](https://neon.se/idris/idris-0.99-win64.exe) [(as 7z)](https://neon.se/idris/idris-0.99-win64.7z)
+ * [idris-0.99.1-win64.exe (49MB self-extracting archive)](https://neon.se/idris/idris-0.99.1-win64.exe) [(as 7z)](https://neon.se/idris/idris-0.99.1-win64.7z)
 
 ### Windows 32-bit
 
