@@ -81,8 +81,8 @@ This category partitions issues into levels of severity.
 
 | Label | Description |
 |-------|-------------|
-|S-Major| A severe bug which should be fixed as soon as possible, preferrably before next release |
-|S-Minor| A smaller bug which should be fixed when time is available |
+|S-Critical | A severe bug which should be fixed as soon as possible, preferably before next release |
+|S-Normal | An ordinary bug which should be fixed when time is available |
 |S-Cleanup | An improvement on the code base which is nice to have |
 
 ### U - Usability
