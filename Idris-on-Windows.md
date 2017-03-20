@@ -16,11 +16,31 @@ The installation instructions assume that GHC has already been installed.
 ### Installation
 1. Download and install [MSYS2](http://msys2.github.io/). Choose the 64-bit version.
 2. Open an MSYS2 shell by starting `mingw64.exe`, located in the directory you installed MSYS2 in, by default `C:\msys64`.
+    - If you have a space in your windows account name, this will fail to make necessary configs
+    - If so, set your Windows environment variable HOME to c:\Ming64\Home\YourNameHereNoSpaces
+    - You'll still have a problem with spaces at the end of make-install process copying header files - consider another account
+    - In your new account edit .bash_profile, and add something that can get you to GHC and Cabal
+
+`if [ -d "/c/Program Files/Haskell Platform/8.0.2/bin/" ] ; then
+
+  PATH="/c/Program Files/Haskell Platform/8.0.2/bin/:${PATH}"
+
+fi
+
+if [ -d "/c/Program Files/Haskell Platform/8.0.2/lib/extralibs/bin/" ] ; then
+
+  PATH="/c/Program Files/Haskell Platform/8.0.2/lib/extralibs/bin/:${PATH}"
+
+fi
+`
+
 3. Update MSYS2 packages by running `pacman -Syu`
+    - May have to run this a few times, killing console window between runs until you see no action
 4. Install the needed tools with `pacman -S make binutils msys2-w32api-runtime mingw-w64-x86_64-gcc mingw-w64-x86_64-pkg-config mingw-w64-x86_64-libffi`.
 5. Clone the Idris repo in a place to your liking and cd to that directory.
 6. Say that you want libffi support by making a `custom.mk`containing `CABALFLAGS += -f FFI` in the Idris-dev directory. This flag enables use of the FFI from the REPL.
 7. Start the build with `make`
+    - If you have a space in your username, this will fail late in the build/install copying C header files to your windows account; but I think the initial and final EXE will have been built (really just dodge the account with the space).
 
 ### Note on building a 32-bit version
 
