@@ -21,18 +21,19 @@ The installation instructions assume that GHC has already been installed.
     - You'll still have a problem with spaces at the end of make-install process copying header files - consider another account
     - In your new account edit .bash_profile, and add something that can get you to GHC and Cabal
 
-`if [ -d "/c/Program Files/Haskell Platform/8.0.2/bin/" ] ; then
+        `
+        if [ -d "/c/Program Files/Haskell Platform/8.0.2/bin/" ] ; then
 
-  PATH="/c/Program Files/Haskell Platform/8.0.2/bin/:${PATH}"
+          PATH="/c/Program Files/Haskell Platform/8.0.2/bin/:${PATH}"
 
-fi
+        fi
 
-if [ -d "/c/Program Files/Haskell Platform/8.0.2/lib/extralibs/bin/" ] ; then
+        if [ -d "/c/Program Files/Haskell Platform/8.0.2/lib/extralibs/bin/" ] ; then
 
-  PATH="/c/Program Files/Haskell Platform/8.0.2/lib/extralibs/bin/:${PATH}"
+          PATH="/c/Program Files/Haskell Platform/8.0.2/lib/extralibs/bin/:${PATH}"
 
-fi
-`
+        fi
+        `
 
 3. Update MSYS2 packages by running `pacman -Syu`
     - May have to run this a few times, killing console window between runs until you see no action
