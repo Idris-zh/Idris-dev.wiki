@@ -4,9 +4,9 @@ For example:
 ## Libraries
 + Adding libraries and functions to the base package.
 + Low level bindings for various C APIs, including, but not limited to:
- + Network sockets
- + libgcrypt,
- + libSDL
+    + Network sockets
+    + libgcrypt
+    + libSDL
 + High level, more dependently typed bindings for the above.
 
 ## Documentation & Examples
