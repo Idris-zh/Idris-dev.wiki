@@ -16,7 +16,7 @@ Seems to work with 'Stack' now. The below was tested on a clean machine. Stack w
 2. Download and install [Haskell Platform FULL 64 bit](https://www.haskell.org/platform/windows.html) - you can follow the final instructions on the page (step 3 adding to cabal config file) but you're not using cabal for this example.
 3. Go someplace and clone `git clone https://github.com/idris-lang/Idris-dev.git`
 4. `cd idris-dev`
-5. `stack setup` - installs a stack-local GHC
+5. `stack setup`   (installs a stack-local GHC)
 6. `stack init`
 7. `stack exec -- pacman -Sy make` (need a make tool on your path half way through, this gives you one)
 8. `stack build` or `stack install`
