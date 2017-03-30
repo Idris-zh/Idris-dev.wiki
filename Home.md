@@ -5,7 +5,7 @@ Go ahead and start hacking! We're generally open to useful contributions.
 
 If you'd like an easy place to get started, issues tagged [low-hanging fruit](https://github.com/idris-lang/Idris-dev/labels/C-Low%20Hanging%20Fruit) in the issue tracker are those that we think will be fairly straightforward to implement, without requiring knowledge of the whole Idris system. Issues tagged [patches welcome!](https://github.com/idris-lang/Idris-dev/issues?labels=Patches+welcome!&page=1&state=open), or [FIXME/TODO](https://github.com/idris-lang/Idris-dev/labels/FIXME/TODO) are issues that are acknowledged, but are not priorities of the core developers at this time.
 
-There are also several [[Mini Projects]] that, if completed, would help as well. If you're in doubt, please ask a question on IRC or the [mailing list](http://groups.google.com/group/idris-lang).
+There are also several [[Contributions Needed]]. If you're in doubt, please ask a question on IRC or the [mailing list](http://groups.google.com/group/idris-lang).
 
 One of the best ways to get involved is writing documentation. That would be a highly valued contribution! The beginnings of a [user manual](https://idris.readthedocs.org/en/latest/) exist, and contributing to this is a great way to learn the language and associated tools.
 
