@@ -30,7 +30,7 @@ as a starting point seems a good idea.
 
 ## LLVM Code Generation
 
-Or, indeed, any form of code generation which aims at a fast run time.
+Or, indeed, any form of code generation which aims at a fast run time (such as via [Malfunction](https://github.com/stedolan/idris-malfunction)).
 The C back end is a useful reference back end because it's small, and doesn't
 introduce any complications with installation. However, there are several
 fundamental limitations with using C as a target language and so it would
