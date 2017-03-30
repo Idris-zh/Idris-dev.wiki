@@ -21,7 +21,7 @@ Community
 * [[The Zen of Idris]]
 
 Development
-* [[Mini Projects]], for those interested in contributing
+* [[Contributions Needed]]
 * [[Feature-proposals]]
 * [[Profiling]]
 * [[Issue Labelling System]]
