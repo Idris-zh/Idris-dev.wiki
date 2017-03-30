@@ -99,6 +99,10 @@ checker can be, unnecessarily.
 Many of the above things will help with work towards self hosting, but keeping
 it in mind as a goal will be a good idea.
 
+## Port the REPL to Idris
+
+Idris's interactive command-line interface is written in Haskell. A good start towards self-hosting would be to replace this with one written in Idris itself that communicates over the same protocol used by Emacs and Atom.
+
 ## More work on linear types
 
 There is an experimental implementation of linear types, but it's some way
