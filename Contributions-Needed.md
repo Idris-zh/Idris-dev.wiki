@@ -1,4 +1,5 @@
-
+If you’re interested in contributing to Idris, there are several jobs and mini-projects which would help.
+For example:
 
 ## Package Management and Libraries
 
@@ -105,8 +106,7 @@ from being usable in practice. Linear types would be useful for a number
 of reasons, in particular to allow precise control of memory management in
 low level situations.
 
-If you’re interested in contributing to Idris, there are several jobs and mini-projects which would help.
-For example:
+
 
 # Older suggestions
 
