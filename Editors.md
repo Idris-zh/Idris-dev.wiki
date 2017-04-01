@@ -5,3 +5,4 @@ Editor support generally consists of things like syntax highlighting, indentatio
    * Unicode symbols in vim: https://github.com/japesinator/vim-IdrisConceal
 * Sublime: https://github.com/idris-hackers/idris-sublime
 * Atom: https://github.com/idris-hackers/atom-language-idris
+* Visual Studio Code: https://github.com/zjhmale/vscode-idris
