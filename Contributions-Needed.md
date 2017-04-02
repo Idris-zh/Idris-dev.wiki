@@ -99,6 +99,10 @@ checker can be, unnecessarily.
 Many of the above things will help with work towards self hosting, but keeping
 it in mind as a goal will be a good idea.
 
+## Improving expression search
+
+The interactive expression search feature (for filling holes automatically in an editor) currently replaces a hole with the first result it finds via a brute force search. As useful as this can be, it would be much better if, instead, it presented a list of possible solutions in case the first result is not what's required. There are other possible improvments too: it's not good at finding recursive solutions except in some special circumstances because it doesn't try to work out what the valid recursive calls are; it would be nice to display multiple partial solutions if it can't find a complete solution; and (much harder!) it doesn't know about case splitting so it can't find complete function definitions even if there is one obvious one (e.g. it ought to be able to find append on vectors with one keystroke).
+
 ## Port the REPL to Idris
 
 Idris's interactive command-line interface is written in Haskell. A good start towards self-hosting would be to replace this with one written in Idris itself that communicates over the same protocol used by Emacs and Atom.
