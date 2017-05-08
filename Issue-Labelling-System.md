@@ -10,6 +10,7 @@ This category represents issues that are under consideration or actively worked 
 | A-Confirmed | Issue confirmed and needs to be fixed |
 | A-In Progress | Issue is actively being worked on, but not completed |
 | A-Under Review | Pull request is finished and waiting for review |
+| A-Paper Cut | Issues with non-surprising behaviour for developers, but may surprise or annoy users |
 
 ### C - Contribution
 (Colour: #006b75)
