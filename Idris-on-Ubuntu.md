@@ -30,3 +30,9 @@ If you run out of memory while attempting to link Idris, try using ld.gold, by d
 sudo apt-get install binutils-gold
 cabal install idris --with-ld=ld.gold
 ```
+
+If you get an error with zlib, `zlib-0.6.1.2 failed during the configure step. The exception was: ExitFailure 1`, add supporting packages:
+
+```bash
+sudo apt-get install zlibc zlib1g-dev
+``` 
