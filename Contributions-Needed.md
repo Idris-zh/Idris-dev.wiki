@@ -54,6 +54,8 @@ intermediate forms. Also, to show its value, what can we do with it? How about
 an Idris-like architecture for single page applications in Javascript? (Yes, a
 Framework :))
 
+In May 2017, a [new JS backend](https://github.com/idris-lang/Idris-dev/pull/3821) based on liftDecls was added by [rbarreiro](https://github.com/rbarreiro) and [be5invis](https://github.com/be5invis).
+
 ## Library Documentation Generation
 
 Again, this works, but it could use some attention. Most usefully, ordering
