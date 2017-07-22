@@ -120,7 +120,7 @@ low level situations.
 
 
 
-# Older suggestions
+# Other suggestions
 
 What follows is a list of smaller suggestions which used to be the content of this page. While a lot of this is subsumed by the ideas listed above, several may still inspire potential contributors:
 
@@ -167,6 +167,5 @@ What follows is a list of smaller suggestions which used to be the content of th
 ## Testing and Benchmarks
 
 + Create Idris versions of toy programs for [the benchmark game](http://benchmarksgame.alioth.debian.org/)
-+ Rewrite the test suite to use [HSpec](http://hspec.github.io) or similar to provide nice error reporting, categorization and modular integration of various testing tools.
-
++ Write a comprehensive suite for backends to test against that covers all primitives to ensure uniformity.
   
