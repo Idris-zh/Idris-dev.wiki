@@ -29,6 +29,7 @@ Here are some third-party libraries for Idris:
 | Package    | Description                   | Repository |
 | ---------- | ----------------------------- | ---------- |
 | QuickCheck | A port of QuickCheck to Idris | [david-christiansen/idris-quickcheck](https://github.com/david-christiansen/idris-quickcheck)
+| Specdris   | A test framework for Idris    | [pheymann/specdris](https://github.com/pheymann/specdris)
 
 ### Bindings
 
