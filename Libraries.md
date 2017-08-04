@@ -81,6 +81,7 @@ Here are some third-party libraries for Idris:
 | -------------------- | --------------------------------------------------- | ------------- |
 | Type providers demos | Demos of the type providers feature: CSV and SQLite | [david-christiansen/idris-type-providers](https://github.com/david-christiansen/idris-type-providers) |           
 | Quantities           | Type-safe physical computations and unit conversions| [timjb/quantities](https://github.com/timjb/quantities)   |
+| Dimensions           | Dimensions library in Idris                         | [writeoncereadmany/idris-dimensions](https://github.com/writeoncereadmany/idris-dimensions)
 | Command Arg Parser   | A rudimentary command args parser. |[jfdm/idris-args](https://github.com/jfdm/idris-argparse)|
 | Optparse Idris       | Mostly faithful port of Optparse Applicative |[HuwCampbell/optparse-idris](https://github.com/HuwCampbell/optparse-idris)|
 | Config File Parser   | Rudimentary config file parser. Parses INI, JSON, YAML and property files. | [jfdm/idris-config](https://github.com/jfdm/idris-config) |
