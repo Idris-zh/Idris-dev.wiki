@@ -4,7 +4,7 @@ There are several ways obtain Idris for Mac OS X, when not using Cabal.
 
 The first method uses an [official pkg file](http://www.idris-lang.org/pkgs/idris-current.pkg), hosted on the project website.
 
-## HomeBrew
+## Homebrew
 
 The second method requires use of the [Homebrew package manager](http://brew.sh). Homebrew provides a package manager and simple installation system for packages and libraries that don't come standard with OS X. Note, the Homebrew formulas are community contributed and not provided by those developing on Idris.
 
@@ -26,3 +26,5 @@ An alternate approach to obtaining Idris using Homebrew is to install using [cas
 brew tap caskroom/cask # If you haven't obtain cask.
 brew cask install idris
 ```
+
+*Note: this last method does not work as of August 2017, failing with the error: `Error: Cask 'idris' is unavailable: No Cask with this name exists.`*
