@@ -95,7 +95,9 @@ jdDoc = @"""
 In this case the compiler (with support for structured string literals) would automatically parse the literal to JSON and check that it is well structured.
 
 ## Resolution of Literals
+```
 helloWorld = """Hello
   World"""
+```
 
 now works.
