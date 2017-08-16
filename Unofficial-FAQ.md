@@ -1,5 +1,35 @@
 Based on conversations from the #idris IRC channel.
 
+## Table of Contents
+
+- [Where is the official FAQ?](#where-is-the-official-faq)
+- [Cabal complains about possible package breakage!](#cabal-complains-about-possible-package-breakage)
+- [Why isn't Idris lazy?](#why-isnt-idris-lazy)
+- [Can I have lazy evaluation if I want it?](#can-i-have-lazy-evaluation-if-i-want-it)
+- [How does the JavaScript back-end work?](#how-does-the-javascript-back-end-work)
+- [Is there some documentation for the standard lib? List of functions?](#is-there-some-documentation-for-the-standard-lib-list-of-functions)
+- [Scraping IRC for Documentation and Comments.](#scraping-irc-for-documentation-and-comments)
+- [Can I do type aliases in `Idris`?](#can-i-do-type-aliases-in-idris)
+- [Will there be support for Unicode characters for operators?](#will-there-be-support-for-unicode-characters-for-operators)
+- [What does `Incorrect ibc version -- please rebuild` warning mean?](#what-does-incorrect-ibc-version----please-rebuild-warning-mean)
+- [Where is Agda's () pattern and what is `impossible`?](#where-is-agdas--pattern-and-what-is-impossible)
+- [Can't propositional arguments be made implicit?](#cant-propositional-arguments-be-made-implicit)
+- [Why do we have `Float` and `Double` data types? Why not `Float32` and `Float64`?](#why-do-we-have-float-and-double-data-types-why-not-float32-and-float64)
+- [Why are there both Haskell-style and GADT/Agda-style `data` declarations? Doesn't the latter subsume the former?](#why-are-there-both-haskell-style-and-gadtagda-style-data-declarations-doesnt-the-latter-subsume-the-former)
+- [Why does my instance declaration give the error "Can't resolve instance"?](#why-does-my-instance-declaration-give-the-error-cant-resolve-instance)
+- [Does Idris work with Cygwin?](#does-idris-work-with-cygwin)
+- [Can I use `C` structs directly when binding functions through the FFI?](#can-i-use-c-structs-directly-when-binding-functions-through-the-ffi)
+- [Why is the module system so basic/limited?](#why-is-the-module-system-so-basiclimited)
+- [My proof works in the file, but not interactively. What gives?](#my-proof-works-in-the-file-but-not-interactively-what-gives)
+- [Where is mapM?](#where-is-mapm)
+- [Why can't I treat `(->)` as a function?](#why-cant-i-treat---as-a-function)
+- [Why do functions without accompanying definitions type check?](#why-do-functions-without-accompanying-definitions-type-check)
+- [Why do I have to use the `compute` tactic manually?](#why-do-i-have-to-use-the-compute-tactic-manually)
+- [What paper should I cite, if I want to reference Idris?](#what-paper-should-i-cite-if-i-want-to-reference-idris)
+- [Building Idris](#building-idris)
+  * [Cabal fails to install Idris, what could I do?](#cabal-fails-to-install-idris-what-could-i-do)
+  * [I have installed Idris into a cabal sandbox, but where is the executable?](#i-have-installed-idris-into-a-cabal-sandbox-but-where-is-the-executable)
+
 ## Where is the official FAQ?
 
 * http://docs.idris-lang.org/en/latest/faq/faq.html
