@@ -156,7 +156,7 @@ What follows is a list of smaller suggestions which used to be the content of th
 
 ## Bug Squashing
 
-+ Investigating and fixing the reports on the issue tracker (~~[low-hanging fruit](https://github.com/idris-lang/Idris-dev/issues?labels=C-Low+hanging+fruit&page=1&state=open)~~ [Hacktoberfest](https://github.com/idris-lang/Idris-dev/issues?labels=Hacktoberfest&page=1&state=open) designates issues that we believe to be easier than others)
++ Investigating and fixing the reports on the issue tracker ([low-hanging fruit](https://github.com/idris-lang/Idris-dev/issues?labels=C-Low+hanging+fruit&page=1&state=open) designates issues that we believe to be easier than others)
 
 ## Distribution
 
