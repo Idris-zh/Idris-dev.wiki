@@ -7,7 +7,7 @@ In a terminal. Note that this package is not necessarily the most up to date ver
 You may prefer to checkout nixpkgs from github and install the latest idris derivation. You can do it by simply running:
 
 ~~~
-git clone git@github.com:NixOS/nixpkgs.git \
+git clone https://github.com/NixOS/nixpkgs.git \
   && cd nixpkgs \
   && nix-env -f . -iA haskellPackages.idris
 ~~~
