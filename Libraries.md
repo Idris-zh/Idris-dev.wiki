@@ -12,7 +12,7 @@ Here are some third-party libraries for Idris:
 ### Pretty Printers
 | Package    |  Description                 | Repository          | 
 | ---------- | ---------------------------- | ------------------- |
-| wl-pprint  | Wadler/Leijen pretty printer | [shayan-najd/wl-pprint] (https://github.com/shayan-najd/wl-pprint) |
+| wl-pprint  | Wadler/Leijen pretty printer | [shayan-najd/wl-pprint](https://github.com/shayan-najd/wl-pprint) |
 
 ### Data
 
