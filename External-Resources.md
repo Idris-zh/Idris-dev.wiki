@@ -25,8 +25,9 @@ Things change, so please bear this in mind when consuming the material. Where po
 
 # Videos
 
-| Title                | Description                                         | Date | Version of Idris |
-| -------------------- | --------------------------------------------------- | ---- | ------------------| 
+| Title                     | Description                                         | Date | Version of Idris |
+| ------------------------- | --------------------------------------------------- | ---- | ------------------| 
+| Dependent Types in Idris | Lectures at [Oregon Programming Languages Summer School](https://www.cs.uoregon.edu/research/summerschool/summer17/): [Part 1](https://www.youtube.com/watch?v=zSsCLnLS1hg), [Part 2](https://www.youtube.com/watch?v=de5Mx4snoNM), [Part 3](https://www.youtube.com/watch?v=umiUJNcvPl0), [Part 4](https://www.youtube.com/watch?v=-TZn2npvY8A) | June-July, 2017 | 1.0 |
 |Type-Driven Development | Talk by @edwinbrady at [Big Techday 9](http://www.tngtech.com/en/big-techday/abstracts.html#c13833) | June, 2016 | ? |
 |[Type-Driven Development](https://www.youtube.com/watch?v=X36ye-1x_HQ)| Talk by @edwinbrady at Scala World 2015 | October, 2015| 0.9.20 |
 |[Coding for Types: The Universe Patern in Idris](https://www.youtube.com/watch?v=AWeT_G04a0A)| David Christiansen at Curry On | July 2015 | |
