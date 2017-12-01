@@ -60,6 +60,7 @@ Here are some third-party libraries for Idris:
 | Package              | Description                                         | Repository    |
 | -------------------- | --------------------------------------------------- | ------------- |
 | IdrisWeb             | A secure web framework, built in the Idris language.| [idris-hackers/IdrisWeb](https://github.com/idris-hackers/IdrisWeb) |
+| http4idris           | A Web Application Interface and HTTP Server, built in the Idris language.| [A1kmm/http4idris](https://github.com/A1kmm/http4idris/) |
 
 ### System Libraries
 
@@ -74,6 +75,8 @@ Here are some third-party libraries for Idris:
 | Protocols   | A DSL for describing and implementing communication protocols. | [edwinb/Protocols](https://github.com/edwinb/Protocols) |
 | IdrisNet2 | Verified networking using dependent types. | [SimonJF/IdrisNet2](https://github.com/SimonJF/IdrisNet2) |
 | idris-http | A library for making http requests written in idris. | [uwap/idris-http](https://github.com/uwap/idris-http) |
+| http4idris  | A Web Application Interface and HTTP Server, built in the Idris language.| [A1kmm/http4idris](https://github.com/A1kmm/http4idris/) |
+
 
 ### Miscellaneous
 
