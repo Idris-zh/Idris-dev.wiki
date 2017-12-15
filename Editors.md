@@ -15,65 +15,76 @@ Interactive editing commands in different editors:
       <th bgcolor="#FFFF00" scope="col">REPL</th>
       <th bgcolor="#FFFF00" scope="col">EMACS</th>
       <th bgcolor="#FFFF00" scope="col">ATOM</th>
+      <th bgcolor="#FFFF00" scope="col">VIM</th>
     </tr>
     <tr>
       <td>Add definition </td>
       <td>&nbsp;</td>
       <td>&nbsp;</td>
       <td>Cntl-Alt-A</td>
+      <td>LocalLeader d</td>
     </tr>
     <tr>
       <td>Case split </td>
       <td>&nbsp;</td>
       <td>C-c C-c</td>
       <td>Cntl-Alt-C</td>
+      <td>LocalLeader c</td>
     </tr>
     <tr>
       <td>Documentation</td>
       <td>:doc</td>
       <td>C-c C-d d </td>
       <td>Cntl-Alt-D</td>
+      <td>LocalLeader d</td>
     </tr>
     <tr>
       <td>Lift hole </td>
       <td>&nbsp;</td>
       <td>&nbsp;</td>
       <td>Cntl-Alt-L</td>
+      <td>LocalLeader l</td>
     </tr>
     <tr>
       <td>Match</td>
       <td>&nbsp;</td>
       <td>C-c C-s</td>
       <td>Cntl-Alt-M</td>
+      <td>LocalLeader mc</td>
     </tr>
     <tr>
       <td>Reload</td>
       <td>&nbsp;</td>
       <td>&nbsp;</td>
       <td>Cntl-Alt-R</td>
+      <td>LocalLeader r</td>
     </tr>
     <tr>
       <td>Search</td>
       <td>&nbsp;</td>
       <td>&nbsp;</td>
       <td>Cntl-Alt-S</td>
+      <td>LocalLeader p</td>
     </tr>
     <tr>
       <td>Type-check name </td>
       <td>:t</td>
       <td>C-c C-t</td>
       <td>Cntl-Alt-T</td>
+      <td>LocalLeader t</td>
     </tr>
     <tr>
       <td>'with' block insertion </td>
       <td>&nbsp;</td>
       <td>C-c C-w</td>
       <td>Cntl-Alt-W</td>
+      <td>LocalLeader w</td>
     </tr>
     <tr>
       <td>Attempt to solve hole </td>
       <td>&nbsp;</td>
       <td>C-c C-a</td>
+      <td>&nbsp;</td>
       <td>&nbsp;</td>
     </tr>
     <tr>
@@ -81,14 +92,17 @@ Interactive editing commands in different editors:
       <td>&nbsp;</td>
       <td>C-c C-e</td>
       <td>&nbsp;</td>
+      <td>&nbsp;</td>
     </tr>
     <tr>
       <td>Add missing pattern-match cases to an existing definition</td>
       <td>&nbsp;</td>
       <td>C-c C-m</td>
       <td>&nbsp;</td>
+      <td>&nbsp;</td>
     </tr>
     <tr>
+      <td>&nbsp;</td>
       <td>&nbsp;</td>
       <td>&nbsp;</td>
       <td>&nbsp;</td>
