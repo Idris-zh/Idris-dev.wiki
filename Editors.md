@@ -22,63 +22,63 @@ Interactive editing commands in different editors:
       <td>&nbsp;</td>
       <td>&nbsp;</td>
       <td>Cntl-Alt-A</td>
-      <td>LocalLeader d</td>
+      <td>LocalLeader&nbsp;d</td>
     </tr>
     <tr>
       <td>Case split </td>
       <td>&nbsp;</td>
       <td>C-c C-c</td>
       <td>Cntl-Alt-C</td>
-      <td>LocalLeader c</td>
+      <td>LocalLeader&nbsp;c</td>
     </tr>
     <tr>
       <td>Documentation</td>
       <td>:doc</td>
       <td>C-c C-d d </td>
       <td>Cntl-Alt-D</td>
-      <td>LocalLeader d</td>
+      <td>LocalLeader&nbsp;d</td>
     </tr>
     <tr>
       <td>Lift hole </td>
       <td>&nbsp;</td>
       <td>&nbsp;</td>
       <td>Cntl-Alt-L</td>
-      <td>LocalLeader l</td>
+      <td>LocalLeader&nbsp;l</td>
     </tr>
     <tr>
       <td>Match</td>
       <td>&nbsp;</td>
       <td>C-c C-s</td>
       <td>Cntl-Alt-M</td>
-      <td>LocalLeader mc</td>
+      <td>LocalLeader&nbsp;mc</td>
     </tr>
     <tr>
       <td>Reload</td>
       <td>&nbsp;</td>
       <td>&nbsp;</td>
       <td>Cntl-Alt-R</td>
-      <td>LocalLeader r</td>
+      <td>LocalLeader&nbsp;r</td>
     </tr>
     <tr>
       <td>Search</td>
       <td>&nbsp;</td>
       <td>&nbsp;</td>
       <td>Cntl-Alt-S</td>
-      <td>LocalLeader p</td>
+      <td>LocalLeader&nbsp;p</td>
     </tr>
     <tr>
       <td>Type-check name </td>
       <td>:t</td>
       <td>C-c C-t</td>
       <td>Cntl-Alt-T</td>
-      <td>LocalLeader t</td>
+      <td>LocalLeader&nbsp;t</td>
     </tr>
     <tr>
       <td>'with' block insertion </td>
       <td>&nbsp;</td>
       <td>C-c C-w</td>
       <td>Cntl-Alt-W</td>
-      <td>LocalLeader w</td>
+      <td>LocalLeader&nbsp;w</td>
     </tr>
     <tr>
       <td>Attempt to solve hole </td>
