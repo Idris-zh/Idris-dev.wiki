@@ -48,7 +48,7 @@ Here are some third-party libraries for Idris:
 | SQLIte | Bindings for SQLite | [IdrisSqlite](https://github.com/david-christiansen/IdrisSqlite)|
 | libmicrohttpd | Bindings for GNU libmicrohttpd | [Idris microhttpd](https://github.com/colin-adams/idris-libmicrohttpd)|
 | libwebsockets | Bindings for libwebsockets | [Idris libwebsockets](https://github.com/colin-adams/idris-libwebsockets)|
-| baseline | Bindings for Editline, to implement basic readline functionality. | [laserpants/baseline-idris](https://github.com/laserpants/baseline-idris)
+| baseline | Line-editing API (similar to readline) via FFI bindings to Editline. | [laserpants/baseline-idris](https://github.com/laserpants/baseline-idris)
 
 ### JavaScript
 
