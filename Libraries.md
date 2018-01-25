@@ -96,3 +96,4 @@ Here are some third-party libraries for Idris:
 | Probability          | Manipulation and display of probability distributions. Based on [Probabilistic Functional Programming](https://web.engr.oregonstate.edu/~erwig/pfp/). | [blackbrane/probability](https://github.com/blackbrane/probability)
 | Crypto               | Implementation of cryptographic primitives using Idris | [idris-hackers/idris-crypto](https://github.com/idris-hackers/idris-crypto)
 | Refined              | Port of Scala/Haskell Refined library to Idris | [janschultecom/idris-refined](https://github.com/janschultecom/idris-refined)
+| TMustache            | Total Logic-Less Templating Library using Type Providers | [gallais/idris-tmustache](https://github.com/gallais/idris-tmustache)
