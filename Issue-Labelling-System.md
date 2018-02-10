@@ -20,7 +20,7 @@ This category represents issues where external contributions are more than welco
 | Label | Description |
 |-------|-------------|
 | C-Low Hanging Fruit | Tasks which are especially suitable for new contributors |
-| C-Minor Effor | Tasks which are  uitable for contribution, and are not expected to require major effort |
+| C-Minor Effort | Tasks which are suitable for contribution, and are not expected to require major effort |
 | C-Moderate Effort   | Tasks which are suitable for contribution, with moderate effort required |
 | C-Major Effort | Tasks which require major work, often the size of a project |
 
