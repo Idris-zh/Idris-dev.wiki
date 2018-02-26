@@ -15,7 +15,7 @@ Based on conversations from the #idris IRC channel.
 - [Where is Agda's () pattern and what is `impossible`?](#where-is-agdas--pattern-and-what-is-impossible)
 - [Can't propositional arguments be made implicit?](#cant-propositional-arguments-be-made-implicit)
 - [Why do we have `Float` and `Double` data types? Why not `Float32` and `Float64`?](#why-do-we-have-float-and-double-data-types-why-not-float32-and-float64)
-- [Why isn't there a default `Cast ty ty` implementation?](#why-isnt-there-a-default-cast-ty-ti-implementation)
+- [Why isn't there a default `Cast ty ty` implementation?](#why-isnt-there-a-default-cast-ty-ty-implementation)
 - [Why are there both Haskell-style and GADT/Agda-style `data` declarations? Doesn't the latter subsume the former?](#why-are-there-both-haskell-style-and-gadtagda-style-data-declarations-doesnt-the-latter-subsume-the-former)
 - [Why does my instance declaration give the error "Can't resolve instance"?](#why-does-my-instance-declaration-give-the-error-cant-resolve-instance)
 - [Does Idris work with Cygwin?](#does-idris-work-with-cygwin)
